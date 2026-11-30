@@ -1,46 +1,37 @@
-# 驗收紀錄：wakkanai-transport（2026-11-01，已上線文章重寫一輪）
+# 驗收紀錄：wakkanai-transport（2026-11-30，交通頁範本的樣本）
 
-- 文章：`content-production/wakkanai-transport/reader-preview.md`
-- SHA-256（換行統一成 LF 後計算）：`28dff981b492aa7b1cee8ccce549653496cf2bbc44d1189c964cdc5ec1c4bb90`
-- 規則：`content-automation/rewrite-live.md`（重查、讀競品後重寫、先刪再調、意義比對、完整驗收）；重寫前的版本在 `pre-rewrite/`
-- 研究者：研究子代理（Opus 5.5，重查 48 筆會變資料，更正 F74、F194（夏季機場巴士已撤下，改冬季表 F198、F199）、F70、F190，新增 F198～F202；讀競品 5 篇）
-- 作者：作者子代理（Opus 5.5，讀競品後重寫；連結句照寫作指南第10條改寫 2 句，見 `link-sentences.json`）；驗收後修改也由作者處理（`revisions-round1.md`）
-- 潤稿者：潤稿子代理（Opus 5.5，先刪再調，沒寫過這篇）；意義比對 1 個子代理
-- 標題檢查：標題、SEO Title 沿用網站版本，沒改，沿用 `heading-review.json`
-- 事實查核：1 個子代理（Opus 5.5，沒參與寫作、潤稿與修改），共 2 輪
-- 讀者驗收：1 個子代理（沒寫過、潤過或查核過），第一階段只看大綱、文章與規則，第二階段才看研究記錄與事實查核
-- 協調：人工 session（Claude Code，Darren 2026-11-01 要求把剩下的文章全部重寫一輪）
+- 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌、旭川到稚內JR和巴士怎麼選、回程怎麼搭）
+- SHA-256（換行統一成 LF 後計算）：`8d342d5fc506c0118d2b3f97d1790f0d44c0b534e6dd73421b309bec5f82b43f`
+- 起因：交通頁還沒有範本，拿〈稚內交通〉當交通頁的樣本，照新寫法重寫。研究與提案在 `content-experiments/transport-page-study-2026-11-30/`（`03-proposal.md`）；舊版（2026-11-01 重寫一輪、線上現行版）備份在 `pre-transport-page/`。
+- 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；交通頁還沒有自己的寫法檔與流程檔，結構照 `03-proposal.md`，流程照 `content-automation/weather-writer.md`。規格 `spec.md`（H2 與大標題已同步成成稿現況）。
+- 研究：1 位研究者，重查並補事實（`reference-review.md`、`research-notes.md`、`gaps.md`）；地點事實表 `content-planning/hokkaido/places/wakkanai/facts.json`。
+- 寫作：1 位作者，事實只用本封包 `reference-review.md`；照偏好審查與讀者驗收改了 2 次（`revisions-round1.md`、`revisions-round2.md`，改前的版本在 `before-round1-*`、`before-round2-*`）。
+- 事實查核：1 個事實查核子代理（Opus 5.5，沒參與寫作、研究），實際打開來源，共 5 輪（含每次改句子後的複查）：第 1 輪 78 項裡 12 項沒過（10 unsupported、2 incorrect），第 2 輪 5 項、第 3 輪 3 項、第 4 輪 5 項，第 5 輪 56 項全部 verified。
+- 偏好審查：1 個審查子代理（Opus 5.5，不是作者、查核者、驗收者），拿 Darren 講過的話逐句審，3 輪（`preference-review.md`）：第 1 輪退回作者，第 2、3 輪 `pass`（附協調者要套用的詞級修改，套用的句子都送事實查核複查）。
+- 讀者驗收：1 個讀者驗收子代理（Opus 5.5，沒寫過、沒查核過、沒審查過），照 `03-proposal.md` 的讀者驗收八題驗收 2 次（`acceptance-transport.md`）：第 1 次 `revise`（三個行程兩個排不完、6 條一定要改），第 2 次小修兩條（周遊券結論句、三句超過 4 個逗號），驗收者寫明「套完即可，不必再驗收一輪」，已套用並送查核。
+- 標題檢查：1 個標題檢查子代理（Opus 5.5），`heading-review.json`，改動 0 個；有一條建議沒套用（見「待辦」）。
+- 原名括號：事實查核第 5 輪之後，協調者在正文加了「特急Sarobetsu號（サロベツ）」「野寒布岬（ノシャップ岬）」兩個原名括號。拿掉這兩個括號算出的 SHA-256 等於第 5 輪查核的版本（`10062dfe…cfe98`），其他文字沒有差異，所以 `fact-check.json` 的 `articleSha256` 改成上面的值，檔內 `articleSha256Note` 有註記。
+- 協調：人工 session（Claude Code）。Darren 還沒有看過這一版。
 
 ## 結果
 
 | 項目 | 結果 |
 |---|---|
 | 格式 | `mechanical_clear`（`audit_answer_first.py --article-type aspect-page`） |
-| 標題 | `acceptable`（標題沒改；讀者最終判定可接受） |
-| 讀者價值 | `acceptable`（讀者最終判定，第二階段必修 5 條都已解決） |
-| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，106 項 claim 全部 verified） |
-| 口吻與標點 | `check-voice.mjs --final` 通過（正文 4,010 字） |
-| 事實編號 | `tags_clear`（研究記錄 60 筆，正文用到 55 筆） |
-| 圖片 | 沿用線上的文內照片與嵌入 5 個（位置由換正文工具搬過去），沒有 AI 圖或自製示意圖 |
+| 標題 | `acceptable`（`heading_review.py` 改動 0 個；第 6 節 H2 沒有地名，建議交回協調者） |
+| 讀者價值 | `acceptable`（第 2 次驗收的兩條小修已套用，驗收者不要求再驗一輪） |
+| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，56 項 claim 全部 verified） |
+| 口吻與標點 | `check-voice.mjs --final` 通過（只量正文段落，1,179 字） |
+| 名字與表格連結 | `check-benchmark.mjs` 沒有錯誤；1 條提醒：「計程車」第一次出現沒附原文（ハイヤー） |
+| 篇幅 | 正文（段落、編號清單、看更多行，不含表格、表格標題、延伸資料、資料來源）約 2,667 字，比 spec 的 1,800～2,600 多一點；表格 4 張 |
+| 圖片 | 還沒選（照流程第 9 步另派） |
 
-**最終結果：`ready_for_user_preview`。** Darren 2026-11-01 要求重寫後換上網站。
+**最終結果：`ready_for_user_preview`。**
 
-## 經過
+## 待辦
 
-| 輪 | 做了什麼 | 結果 |
-|---|---|---|
-| 研究 | 重查 48 筆、讀競品 5 篇 | 更正 4 筆；2026 年度觀光巴士已結束 |
-| 寫作 | 讀競品後重排（高速巴士一節照上車→訂票→車資→下車排）、改寫 2 句連結句；先刪再調潤稿（刪 F55 公里數）；意義比對 | 四項檢查通過；0 不可接受、0 遺失 |
-| 1 | 事實查核第 1 輪（99 項） | 全部 verified |
-| 2 | 讀者驗收第一、二階段 | 必修 5 條：宗谷號旭川時刻、機場去兩個岬、渡輪站寄放行李、往機場巴士付款、「今年已結束」會過期 |
-| 3 | 作者照必修修改，新增 F203 | 三項檢查通過 |
-| 4 | 事實查核第 2 輪（106 項）；讀者最終判定 | 全部 verified；讀者價值與標題可接受、無剩餘必修 |
-
-## 查不到所以正文沒寫的
-
-- 旭川到稚內的 JR 票價、渡輪站幾點關門
-
-## 留給之後的事
-
-- F70、F74、F190、F194 更正與新增 F198～F203 要同步回地點事實表與 D1。
-- 2027 年度觀光巴士公布後更新。
+- 標題檢查的建議：第 6 節 H2「冬天遇到JR停駛怎麼辦？」沒有地名（`heading-style.md`「每個正文 H2 都帶本頁地名」），建議改成「稚內冬天遇到JR停駛怎麼辦？」。改了要重產 `reader-preview.md`、更新 `heading-review.json` 並重跑 `heading_review.py`，本檔與 `fact-check.json` 的 SHA-256 也要跟著改。
+- 大綱（`hokkaido-wakkanai-outline.json`）的 H1、headings 與連結句要同步成新版。
+- 新事實還沒登記 D1。
+- `gaps.md` 的到期重查：機場巴士 2027-02 以後、JR 2027 年 3 月改正、Heartland Ferry 2027 年時刻、夜班巴士恢復日。
+- 照片與嵌入、上線、登記成交通頁範本都還沒做（範本要 Darren 親口說）。
