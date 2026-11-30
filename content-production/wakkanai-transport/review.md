@@ -1,7 +1,7 @@
 # 驗收紀錄：wakkanai-transport（2026-11-30，交通頁範本的樣本）
 
 - 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌、旭川到稚內JR和巴士怎麼選、回程怎麼搭）
-- SHA-256（換行統一成 LF 後計算）：`8d342d5fc506c0118d2b3f97d1790f0d44c0b534e6dd73421b309bec5f82b43f`
+- SHA-256（換行統一成 LF 後計算）：`a7ee0b2dd65b2d4d5a0a29ce0a6df766bc7347a1a6a8b3d87441dac0ab1df8d8`
 - 起因：交通頁還沒有範本，拿〈稚內交通〉當交通頁的樣本，照新寫法重寫。研究與提案在 `content-experiments/transport-page-study-2026-11-30/`（`03-proposal.md`）；舊版（2026-11-01 重寫一輪、線上現行版）備份在 `pre-transport-page/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；交通頁還沒有自己的寫法檔與流程檔，結構照 `03-proposal.md`，流程照 `content-automation/weather-writer.md`。規格 `spec.md`（H2 與大標題已同步成成稿現況）。
 - 研究：1 位研究者，重查並補事實（`reference-review.md`、`research-notes.md`、`gaps.md`）；地點事實表 `content-planning/hokkaido/places/wakkanai/facts.json`。
@@ -11,6 +11,7 @@
 - 讀者驗收：1 個讀者驗收子代理（Opus 5.5，沒寫過、沒查核過、沒審查過），照 `03-proposal.md` 的讀者驗收八題驗收 2 次（`acceptance-transport.md`）：第 1 次 `revise`（三個行程兩個排不完、6 條一定要改），第 2 次小修兩條（周遊券結論句、三句超過 4 個逗號），驗收者寫明「套完即可，不必再驗收一輪」，已套用並送查核。
 - 標題檢查：1 個標題檢查子代理（Opus 5.5），`heading-review.json`，改動 0 個；有一條建議沒套用（見「待辦」）。
 - 原名括號：事實查核第 5 輪之後，協調者在正文加了「特急Sarobetsu號（サロベツ）」「野寒布岬（ノシャップ岬）」兩個原名括號。拿掉這兩個括號算出的 SHA-256 等於第 5 輪查核的版本（`10062dfe…cfe98`），其他文字沒有差異，所以 `fact-check.json` 的 `articleSha256` 改成上面的值，檔內 `articleSha256Note` 有註記。
+- 連結行說明：Darren 定了「看更多」說明的新規則（只寫目標頁小標題裡真的有的事、不重講前一句、15 字內），協調者改了住宿、宗谷岬交通、景點、天氣四行說明；事實查核第 6 輪打開線上目標頁逐行對過小標題，四行都 verified，和前一版（`8d342d5f…b43f`）比只有這四行不同，SHA-256 同步成上面的值。
 - 協調：人工 session（Claude Code）。Darren 還沒有看過這一版。
 
 ## 結果
