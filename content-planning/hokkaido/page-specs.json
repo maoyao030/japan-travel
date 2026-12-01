@@ -104,26 +104,29 @@
       "decision": "keep",
       "pageType": "aspect-page",
       "aspect": "transport",
-      "planningTitle": "稚內交通，飛機、JR 特急宗谷、高速巴士與市內移動",
+      "planningTitle": "稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動",
       "primaryQuery": "稚內交通",
       "secondaryQueries": [
         "札幌到稚內",
         "稚內機場",
         "旭川到稚內",
-        "稚內車站",
-        "稚內租車"
+        "稚內站",
+        "稚內的路線巴士",
+        "稚內租自行車",
+        "稚內的定期觀光巴士"
       ],
       "targetPath": "/places/wakkanai/transport/",
       "routeDecision": "resolved",
       "routeMode": "parent-direct-article",
       "primaryHubId": "hub-places-wakkanai",
-      "contentBoundary": "從札幌、旭川、羽田到稚內，以及機場、車站、渡輪站之間的移動；宗谷岬交通另有頁，渡輪另有頁。",
+      "contentBoundary": "從札幌、旭川、羽田、新千歲到稚內，以及到了稚內不開車怎麼移動（走路、路線巴士、自行車、定期觀光巴士、計程車、一天的排法與票券）；宗谷岬的完整班次另有頁，渡輪另有頁，景點下車後怎麼走在景點頁。",
       "readerTaskContract": {
-        "primaryTask": "讓旅客決定怎麼到稚內（飛機、JR 或巴士），並在機場、車站、渡輪站之間移動。",
+        "primaryTask": "讓旅客排得出到稚內的去程與回程，並在稚內不開車排得出每一趟移動。",
         "mustAnswer": [
-          "札幌到稚內 JR 與巴士要多久、要不要訂位",
-          "機場巴士只收現金或 PayPay、班機取消時停駛",
-          "JR 稚內站、巴士總站、渡輪站的位置關係"
+          "札幌、旭川到稚內搭 JR、高速巴士、飛機各要多久、多少錢、要不要先訂，去程回程搭哪一班",
+          "錯過 17:44 的特急、接不上船或機場巴士時會怎樣、還有什麼辦法",
+          "到了稚內不開車可以怎麼移動（走路、路線巴士、自行車、定期觀光巴士、計程車），夏天冬天差在哪",
+          "路線巴士在哪搭、末班幾點、一天怎麼排、買哪種票、怎麼付錢"
         ],
         "sharedGuides": []
       },

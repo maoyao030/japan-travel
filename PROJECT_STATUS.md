@@ -2711,3 +2711,26 @@ Darren：「還剩很多TOKEN 今天先一直寫直到把TOKEN 用完」。寫�
 - 尚未完成：`wakkanai-sights/heading-review.json` 是舊紀錄（和現在的標題對不上，這次沒有動標題所以沒處理）；兩頁的 `draft-tagged.md` 是潤稿前的版本、和線上措辭不同（這次兩份各自改）。其餘照前幾段。
 - 測試：`npm test`、`planning:check` 通過。
 - 唯一下一步：Darren 看線上稚內群的幾頁；之後要做哪一種頁型的範本由他決定（還沒有範本的是交通、景點總覽、單一景點、美食、步道與登山、跨地點）。
+
+## 2026-12-01 交通頁的寫法、〈稚內交通〉照新寫法換上線（Claude Code）
+
+- Darren：「做交通頁範本」。分支 `claude/transport-model`。研究在 `content-experiments/transport-page-study-2026-11-30/`（線上八篇哪裡不行、讀者怎麼搜與別站怎麼寫、結構提案與四段補充）。
+- 已完成：
+  - 〈稚內交通〉照新寫法重寫並換上線（`replace-article-body.mjs --retitle`，索引狀態不動）。H1「稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動」；7 個 H2、16 個 H3、7 張表、正文約 3,800 字。事實查核 18 輪、96 條全數 verified；偏好審查 6 輪；讀者驗收 7 輪（夏、冬兩個情境）；逐塊單獨讀 1 輪；`gates_clear`。
+  - 線上原有的 3 張文內照片與 2 個影片搬到新的小標題底下：上傳工具新增 `media-moves.json`（`scripts/replace-body.mjs` 的 `mediaMoves`），小標題改名時指定照片與嵌入的新位置。
+  - 規則檔：寫作 Skill `references/transport-page.md`、驗收 Skill `references/transport-acceptance.md`、流程檔 `content-automation/transport-writer.md`，`local-writer.md` 加上交通頁的分流。
+  - Darren 這次講的全站規則：連結行的說明怎麼寫（11-30）；每個小標題底下那一塊要單獨讀得懂（12-01，`core-style.md` 第 2 節、偏好審查 P 題）。只對交通頁講的：當地怎麼移動要寫足、所有移動方式都要交代、用 H3／列點／表格切塊但脈絡句要留。
+  - 稚內事實表新增 F1013～F1072，更正 F45、F69、F904、F1038、F1044、F1045、F1066、F1067；大綱、頁面規格、文章清單已同步；`ops-facts sync` 已跑。
+  - Cowork 與 Claude Code 寫作比較（`content-experiments/cowork-compare-2026-12-01/`）：一節、一位評審，Cowork 初稿必改 6 處、Code 初稿 12 處；Cowork 用的模型不明，換模型的對照測試 Darren 還沒說要不要做。
+- 已決定（Darren）：「可以，寫成規則並上線」。
+- 尚未完成：
+  - **還沒登記成交通頁的頁型範本**（要 Darren 親口說可以當範本）；在那之前自動寫作挑到交通頁仍然跳過。
+  - 最後 34 處補名字的修改之後，偏好審查與讀者驗收沒有重跑（事實查核有）。
+  - 沒有新選照片與嵌入：沿用線上原有的 3 張照片與 2 個影片，當地移動兩節沒有新照片；圖片封包 `image-plan.json`、`embed-plan.json` 裡的小標題還是舊的。
+  - 寫法只在這一篇驗證過：只有一條巴士的地方（層雲峽、宗谷岬）、島上交通、旭川這種轉運站怎麼套還沒試。模型（作者 Sonnet 5.5、其餘 Opus 5.5）是預設，Darren 沒有親口定。
+  - 這次發現別頁對不上、還沒改：〈宗谷岬交通〉是舊時刻（12/1 起回程末班 19:16）；〈稚內景點〉寫童夢沒有巴士、野寒布岬末班不同；有頁面寫渡輪站有餐廳；Sarobetsu 3、4 號冬天不是每天開。
+  - 已上線頁面還沒照「連結行說明」「每一塊單獨讀得懂」兩條重查。
+  - 會過期的時刻：機場巴士與班機到 2027-01-31、JR 到 2027 年 2 月、市內巴士冬季時刻到 2027 年 3 月、渡輪是 2026 年船班。
+- 測試：`npm test`（246 項）、`planning:check`、`queue:validate` 通過。
+- 唯一下一步：Darren 看線上的〈稚內交通〉，決定可不可以當交通頁的範本。
+

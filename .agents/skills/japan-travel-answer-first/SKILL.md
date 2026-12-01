@@ -85,6 +85,8 @@ description: Research and write one Traditional Chinese article for the Japan tr
 
 **祭典頁（一頁寫一個祭典）照 [祭典頁的寫法](references/festival-page.md) 寫**（Darren 2026-11-27 同意）：替讀者做決定（值不值得專程去、哪天幾點去、當天來回還是住一晚）；大標題帶當屆年份；每年會變的數字只放開頭一句與當屆資訊表；正文寫近幾屆都一樣的事、強度照事實；轉車照順序一步一步講；冷不冷拿寒流這種台灣人經歷過的基準比。流程在 `content-automation/festival-writer.md`。一頁寫好幾個活動的祭典頁（稚內、利尻島、禮文島）照 [references/festival-calendar-page.md](references/festival-calendar-page.md)（Darren 2026-11-27 定方向：平鋪直敘，有哪些、什麼時候、逐個介紹特色、配圖片或 IG；範本〈禮文島祭典〉2026-11-28 上線）。
 
+**交通頁（`aspect-page`、主題 `transport`）照 [交通頁的寫法](references/transport-page.md) 寫**（Darren 2026-12-01 同意）：做兩件事，怎麼到這個地方、到了之後不開車怎麼移動（走路、路線巴士、自行車、觀光巴士、計程車都要交代）；選擇表、每種走法一節把去程和回程配好、錯過的後果講出來；每個 H2 底下用問句 H3 切塊、規格放列點或表格、每塊開頭留原因句；每一塊單獨讀得懂；全年讀得通（結構寫正文，當季時刻放表裡並標季節與查核日）。流程在 `content-automation/transport-writer.md`，讀者驗收照驗收 Skill 的 `references/transport-acceptance.md`。寫法只在〈稚內交通〉一篇樣本驗證過，還沒登記成範本。
+
 **每一頁的開頭都先介紹這個地方，再帶進這頁的主題**（Darren 2026-11-26：「先介紹這個地方，然後再帶入這個主題…我說的內容應該都是這樣子」）：第一段一兩句先講讓人想去的事、再講位置，第一次出現的地名直接連回地點主頁，不另寫「可以先看…」的指路句；第二段用事實接到主題。寫法見 `weather-page.md`「開頭先介紹這個地方，再帶進主題」，所有子頁都適用。
 
 列出旅館時，每間寫清楚：區域、離車站或港口多遠、接駁、營業期間、訂房管道（官網、Trip.com、Agoda）。不寫價格，含餐只在影響選擇時寫（Darren 2026-10-26，細節見 [頁型與分工](references/page-types.md)）。住宿比較表多一欄「連結」放官網與 Google 地圖（寫作指南第12條）；只有官網能訂的旅館放官網連結。查核日期寫在 `## 資料來源` 第一行。Trip.com 與 Agoda 的連結怎麼放、連結文字怎麼寫、揭露句放哪裡，照 [分潤連結與推廣工具](references/affiliate-links.md)。其他頁型（交通、景點、天氣季節）跟主題有關時也可以放分潤連結，哪種頁放什麼見同一份檔案。

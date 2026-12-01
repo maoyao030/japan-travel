@@ -275,7 +275,7 @@ JR稚內站、站前巴士總站和商店都在同一棟KITAcolor（キタカラ
 - [絶景スポットやサイクリング、カーリング体験も！ 稚内をアクティブに遊び尽くそう｜稚内観光協会](https://www.north-hokkaido.com/feature/wakkanai)
 - [ご予約方法とのりば｜宗谷バス](http://www.soyabus.co.jp/teikan/teikan_information/)
 - [2026年定期観光バス時刻表（PDF）｜宗谷バス](http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf)
-- [定期観光バス コース一覧｜宗谷バス（2024年6月の保存ページ）](https://web.archive.org/web/20240615205319id_/http://www.soyabus.co.jp/teikan/course)
+- [定期観光バス コース一覧｜宗谷バス（2024年6月の保存ページ）](https://web.archive.org/web/20240615205319id_/www.soyabus.co.jp/teikan/course)
 - [稚内A｜日本巴士e路通（Japan Bus Online）](https://japanbusonline.com/zh-tw/CourseDetail/index/10100410010)
 - [稚内市内線時刻表 2026年4月5日改正｜宗谷バス](http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_0405.pdf)
 - [定期バス時刻表 2026年4月5日改正｜宗谷バス](http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_0405.pdf)

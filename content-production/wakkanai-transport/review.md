@@ -1,7 +1,7 @@
 # 驗收紀錄：wakkanai-transport（2026-11-30，交通頁範本的樣本）
 
 - 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動）
-- SHA-256（換行統一成 LF 後計算）：`684a4e9e7ba62b740ba0f95d7cc174cf2951ad8687c549c5777a0336edd0fa96`
+- SHA-256（換行統一成 LF 後計算）：`a73fca03f1a0847cb8f1009dc45a1be3ac41feab98803579ac6ff6d53e6711d1`
 - 起因：交通頁還沒有範本，拿〈稚內交通〉當交通頁的樣本，照新寫法重寫。研究與提案在 `content-experiments/transport-page-study-2026-11-30/`（`03-proposal.md`）；舊版（2026-11-01 重寫一輪、線上現行版）備份在 `pre-transport-page/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；交通頁還沒有自己的寫法檔與流程檔，結構照 `03-proposal.md`，流程照 `content-automation/weather-writer.md`。規格 `spec.md`（H2 與大標題已同步成成稿現況）。
 - 研究：1 位研究者，重查並補事實（`reference-review.md`、`research-notes.md`、`gaps.md`）；地點事實表 `content-planning/hokkaido/places/wakkanai/facts.json`。
@@ -53,3 +53,4 @@
 - 照片與嵌入、上線、登記成交通頁範本都還沒做（範本要 Darren 親口說）。
 - 每一塊單獨讀得懂（2026-12-01）：Darren 問「泡童夢是什麼」，並說「你被引用的時候，那個 AI 不一定會看到你的上下文啊，所以這個內容都要寫清楚」。協調者做了兩批最小修改（21 處、13 處：寫全名、交代設施是什麼、指代寫出指誰、時刻標明哪一季），第二批依一位只讀成品、逐塊單獨讀的助手列的 10 處。事實查核第 17、18 輪逐處對過，96 條全數 verified，其餘正文逐字沒動。前一版 SHA-256 是 `75c4c158…9d5b`。偏好審查與讀者驗收沒有重跑（改動只補名字與出處，不改結構與判斷）。
   - 沒補的：北防波堤穹頂、宗谷岬是什麼樣的地方，這一頁沒有交代（留給景點頁）。
+- 上線前（2026-12-01）：資料來源裡網頁存檔的網址改成不帶協定的寫法（`…id_/www.soyabus.co.jp/teikan/course`），原寫法會被網站的轉換程式弄壞。只改這一個網址，正文與主張沒動，SHA-256 由協調者同步（第 18 輪查核的版本是 `684a4e9e…fa96`）。
