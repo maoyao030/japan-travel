@@ -1,7 +1,7 @@
 # 驗收紀錄：wakkanai-transport（2026-11-30，交通頁範本的樣本）
 
 - 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動）
-- SHA-256（換行統一成 LF 後計算）：`14d6ed249d2caf51506c98a7ed879802366970fa5e7a1c5ff29ce67f7679ab86`
+- SHA-256（換行統一成 LF 後計算）：`e47f0db1c33b514b236c343cb2d2ff0c53b7801eb9387940201cdade8dafc56e`
 - 起因：交通頁還沒有範本，拿〈稚內交通〉當交通頁的樣本，照新寫法重寫。研究與提案在 `content-experiments/transport-page-study-2026-11-30/`（`03-proposal.md`）；舊版（2026-11-01 重寫一輪、線上現行版）備份在 `pre-transport-page/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；交通頁還沒有自己的寫法檔與流程檔，結構照 `03-proposal.md`，流程照 `content-automation/weather-writer.md`。規格 `spec.md`（H2 與大標題已同步成成稿現況）。
 - 研究：1 位研究者，重查並補事實（`reference-review.md`、`research-notes.md`、`gaps.md`）；地點事實表 `content-planning/hokkaido/places/wakkanai/facts.json`。
@@ -17,6 +17,11 @@
   - 偏好審查第 4 輪、讀者驗收第 3、4 次：意見已由作者與協調者套用（`preference-review.md`、`acceptance-transport.md`），套用的句子都送事實查核複查。
   - 標題：H1 與第5節 H2 改了，`heading-review.json` 已同步，`heading_review.py` 為 `headings_applied`；`spec.md` 的大標題與第5節 H2 已同步。
   - SHA-256 同步成上面的值（第 9 輪查核的版本）。
+- 移動方式與巴士兩節（2026-12-01）：Darren 說「那一節只有巴士、沒有腳踏車」。研究者補 F1054～F1065，再補夏季時刻 F1066～F1072（`research-local-transport.md`）；作者新寫第5節「到了稚內不開車，可以怎麼移動？」，原第5節改成第6節「稚內的路線巴士怎麼搭，一天怎麼排？」（`revisions-round5.md`、`revisions-round6.md`，改前版本在 `before-round5-*`、`before-round6-*`）；之後協調者套用查核、偏好審查與驗收的最小改法。
+  - 事實查核第 10～13 輪：第 10 輪 94 項裡 2 項沒過（「路很平坦」接在高台上的稚內公園後面、資料來源 5 條標題與 3 條漏列）；第 11 輪 97 項裡 8 項沒過（夏季班次並沒有比較多、宗谷岬一趟 2 個半到 3 小時只對 9:30／13:30 兩班、童夢 20:01 那班回不來、自行車與觀光巴士價錢沒寫「起」與年份、PDF 標題）；第 12 輪 94 項裡 2 項沒過（「最適合騎車」說過頭、3 條來源刪句後用不到）；第 13 輪 93 項全部 verified。事實表 F1066、F1067 的班數由查核者更正成 39、37 班（`facts.json`、`reference-review.md`、`research-local-transport.md`），`npm run planning:check` 通過。
+  - 偏好審查第 5 輪、讀者驗收第 5、6 次（`preference-review.md`、`acceptance-transport.md`）：意見已由作者與協調者套用，套用的句子都送事實查核複查。
+  - 標題：第5節 H2、新增第6節 H2 已同步到 `spec.md` 與 `heading-review.json`，`heading_review.py` 為 `headings_applied`。
+  - SHA-256 同步成上面的值（第 13 輪查核的版本）。
 - 協調：人工 session（Claude Code）。Darren 還沒有看過這一版。
 
 ## 結果
@@ -26,17 +31,17 @@
 | 格式 | `mechanical_clear`（`audit_answer_first.py --article-type aspect-page`） |
 | 標題 | `acceptable`（`heading_review.py` 改動 0 個；第 6 節 H2 沒有地名，建議交回協調者） |
 | 讀者價值 | `acceptable`（第 2 次驗收的兩條小修已套用，驗收者不要求再驗一輪） |
-| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，第 9 輪 77 項 claim 全部 verified） |
+| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，第 13 輪 93 項 claim 全部 verified） |
 | 口吻與標點 | `check-voice.mjs --final` 通過（只量正文段落，1,179 字） |
 | 名字與表格連結 | `check-benchmark.mjs` 沒有錯誤；1 條提醒：「計程車」第一次出現沒附原文（ハイヤー） |
-| 篇幅 | 正文（段落、編號清單、看更多行，不含表格、表格標題、延伸資料、資料來源）約 2,667 字，比 spec 的 1,800～2,600 多一點；表格 4 張 |
+| 篇幅 | 2026-12-01 重量：正文（段落與編號清單，不含標題、表格、表格標題、看更多行、延伸資料、資料來源）3,792 字，比 spec 原訂的 1,800～2,600 多，原因是 Darren 要求補市內移動（第5、6節）；表格 6 張 |
 | 圖片 | 還沒選（照流程第 9 步另派） |
 
 **最終結果：`ready_for_user_preview`。**
 
 ## 待辦
 
-- 標題檢查的建議：第 6 節 H2「冬天遇到JR停駛怎麼辦？」沒有地名（`heading-style.md`「每個正文 H2 都帶本頁地名」），建議改成「稚內冬天遇到JR停駛怎麼辦？」。改了要重產 `reader-preview.md`、更新 `heading-review.json` 並重跑 `heading_review.py`，本檔與 `fact-check.json` 的 SHA-256 也要跟著改。
+- 標題檢查的建議：第 7 節 H2「冬天遇到JR停駛怎麼辦？」沒有地名（`heading-style.md`「每個正文 H2 都帶本頁地名」），建議改成「稚內冬天遇到JR停駛怎麼辦？」。改了要重產 `reader-preview.md`、更新 `heading-review.json` 並重跑 `heading_review.py`，本檔與 `fact-check.json` 的 SHA-256 也要跟著改。
 - 大綱（`hokkaido-wakkanai-outline.json`）的 H1、headings 與連結句要同步成新版。
 - 新事實還沒登記 D1。
 - `gaps.md` 的到期重查：機場巴士 2027-02 以後、JR 2027 年 3 月改正、Heartland Ferry 2027 年時刻、夜班巴士恢復日。
