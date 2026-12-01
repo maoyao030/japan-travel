@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "articleId": "wakkanai-transport",
-  "articleSha256": "75c4c1583cc90fb2ee8de76b2345f74deb3938350c2e0e5037a69b6e54a59d5b",
-  "checker": "事實查核 agent（Claude Opus 5.5 子代理，非作者、非研究者；第16輪：用第15輪 SHA 反推確認差異只有票的表第二列與付錢情境句）",
+  "articleSha256": "684a4e9e7ba62b740ba0f95d7cc174cf2951ad8687c549c5777a0336edd0fa96",
+  "checker": "事實查核 agent（Claude Opus 5.5 子代理，非作者、非研究者；第18輪：對 before-round10-draft-tagged.md diff，13處補全名、補時刻版本、拆句逐處比對事實表）",
   "checkedAt": "2026-12-01",
-  "round": 16,
+  "round": 18,
   "claims": [
     {
       "claimId": "C1",
@@ -178,13 +178,13 @@
     },
     {
       "claimId": "C18",
-      "articleExcerpt": "冬季（11月到4月下旬，照2026年的船班），巴士接不上下午往利尻島、禮文島的船，想當天上島要搭7:30的直達特急",
+      "articleExcerpt": "冬季（11月到4月下旬，照2026年的船班），從札幌來的高速巴士接不上下午往利尻島、禮文島的船，想當天上島要搭札幌7:30開的直達特急",
       "sourceUrl": "https://heartlandferry.jp/timetable/",
       "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
       "sourceQuote": "1/1～4/27、11/1～12/31：稚內→鴛泊 14:00、→香深 14:10；2等 40 分前；巴士 13:30 到；JR 12:42 到稚內、渡輪站走 15 分",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第5輪改成「照2026年的船班」，標法清楚。7:30 直達的時刻確認到 2027-02-28，3、4 月看 JR 3 月時刻改正，在「照2026年」的前提下可接受。"
+      "notes": "第5輪改成「照2026年的船班」，標法清楚。7:30 直達的時刻確認到 2027-02-28，3、4 月看 JR 3 月時刻改正，在「照2026年」的前提下可接受。 第18輪：補「從札幌來的高速巴士」與「札幌7:30開」，事實不變（F1035、F55）。 第18輪："
     },
     {
       "claimId": "C19",
@@ -198,13 +198,13 @@
     },
     {
       "claimId": "C20",
-      "articleExcerpt": "除了7:30的直達車，其他班次都要在旭川轉特急Sarobetsu號，轉車的時候不出剪票口，車資跟直達一樣",
+      "articleExcerpt": "除了札幌7:30開往稚內、稚內17:44開往札幌這兩班直達的宗谷號，其他班次都要在旭川轉特急Sarobetsu號（サロベツ），轉車的時候不出剪票口，車資跟直達一樣",
       "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
       "sourceTitle": "時刻表（宗谷本線 下り）｜JR北海道",
       "sourceQuote": "旭川駅で改札を出ないで特急列車どうしを乗り継ぐ場合に限り、通しの料金",
       "verdict": "verified",
       "status": "verified",
-      "notes": ""
+      "notes": "第18輪：兩班直達都是特急宗谷（F55、F919 的 51D／52D，F1015「17:44 稚内 … 特急宗谷 22:56 札幌」）；其他四班：去程 12:00 轉サロベツ1號（F57）、18:30 轉サロベツ3號（F1014），回程 6:36 サロベツ2號、13:01 サロベツ4號（F1015），都在旭川轉。補上 F1015 標記正確。"
     },
     {
       "claimId": "C21",
@@ -218,13 +218,13 @@
     },
     {
       "claimId": "C22",
-      "articleExcerpt": "JR第1步：特急每個座位都是指定席；乘車日1個月前的日本時間10:00開賣，也就是台灣時間9:00；買好的票上車前要到車站的指定席售票機領；兌換券要在乘車日前兩天的23:50前劃好位，前一天的21:00前把票領出來",
+      "articleExcerpt": "JR第1步：特急每個座位都是指定席；乘車日1個月前的日本時間10:00開賣，也就是台灣時間9:00；買好的票上車前要到車站的指定席售票機領；旅行社買的北海道鐵路周遊券兌換券要在乘車日前兩天的23:50前劃好位，前一天的21:00前把票領出來",
       "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html",
       "sourceTitle": "Train Reservation | Rail Passes & Tickets | JR北海道",
       "sourceQuote": "10 am (JST) one month before the boarding date／Please receive the tickets you purchased and reserved before boarding.／until 11:50 pm (JST) on the two days before the boarding date／by 9 pm (JST) on the day before",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第5輪只斷句。"
+      "notes": "第5輪只斷句。 第18輪：補周遊券全名；F905 寫旅行社買的周遊券（北海道鐵路周遊券等）兌換券。"
     },
     {
       "claimId": "C23",
@@ -308,13 +308,13 @@
     },
     {
       "claimId": "C31",
-      "articleExcerpt": "H3：札幌當天來回，能順便去宗谷岬嗎？；12:42到站以後接13:30的巴士，搭15:20的車回來，還趕得上17:44的特急，只是在岬上只有大約1小時",
+      "articleExcerpt": "H3：札幌當天來回，能順便去宗谷岬嗎？；札幌當天來回也去得了宗谷岬，只是在岬上只有大約1小時。搭札幌7:30的直達特急，12:42到稚內站以後，在站前巴士總站1號乘車處接13:30往宗谷岬的巴士。15:20從宗谷岬搭回來，16:18回到稚內站前，還趕得上17:44回札幌的特急",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
       "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
       "sourceQuote": "13:30→14:20 宗谷岬；15:20→16:18 稚内駅前ターミナル",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪改寫，時刻不變（14:20 到、15:20 開＝1 小時；16:18 回站前）。"
+      "notes": "第15輪改寫，時刻不變（14:20 到、15:20 開＝1 小時；16:18 回站前）。 第18輪：拆成三句、補出發地與乘車處：7:30→12:42（F55）；1號乘車處（F1042）；13:30 開、14:20 到、15:20 開、16:18 到站前（F1023，時刻表也註明這兩班接特急宗谷）；17:44 回札幌（F1015）。岬上 14:20～15:20 約 1 小時。"
     },
     {
       "claimId": "C32",
@@ -328,23 +328,23 @@
     },
     {
       "claimId": "C33",
-      "articleExcerpt": "H3：稚內號怎麼訂、在哪裡上車？；高速巴士是完全預約制，所以出發前要先訂位；1. e路通繁中頁、刷信用卡、電子車票給司機看；網路折扣只有部分座位、訂了不能改；2. 札幌只有大通巴士中心1樓上車",
+      "articleExcerpt": "H3：高速巴士稚內號怎麼訂、在哪裡上車？；高速巴士是完全預約制，所以出發前要先訂位；1. e路通繁中頁、刷信用卡、電子車票給司機看；網路折扣只有部分座位、訂了不能改；2. 札幌只有大通巴士中心1樓上車",
       "sourceUrl": "https://japanbusonline.com/zh-tw/FAQ",
       "sourceTitle": "常見問題｜日本巴士e路通",
       "sourceQuote": "我們接受信用卡付款…／請出示您的電子車票…；可訂 11/30～01/30；発地 全便、大通バスセンター（1階）のみ",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪加 H3 與情境句（F63「完全予約制」），刪「約兩個月內」，其餘不變。"
+      "notes": "第15輪加 H3 與情境句（F63「完全予約制」），刪「約兩個月內」，其餘不變。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C34",
-      "articleExcerpt": "H3：札幌搭高速巴士到稚內，要當天上島搭哪一班？；要看巴士幾點到渡輪站，時刻在下面的表；1. 要當天搭船上島，就搭7:40那班，13:30到渡輪站。照2026年的船班，4月底到10月來得及搭下午的船。冬季就不行了…兩邊都來不及。",
+      "articleExcerpt": "H3：札幌搭高速巴士到稚內，要當天上島搭哪一班？；要當天搭船去利尻島或禮文島的話，要看高速巴士幾點到稚內的渡輪站，時刻在下面的表；1. 要當天搭船上島，就搭7:40那班，13:30到渡輪站。照2026年的船班，4月底到10月來得及搭下午的船。冬季就不行了…兩邊都來不及。",
       "sourceUrl": "https://heartlandferry.jp/timetable/",
       "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
       "sourceQuote": "4/28～5/31・10月 →鴛泊 14:30、→香深 14:45；6/1～9/30 →香深 14:50、→鴛泊 16:40；冬季 14:00、14:10；2等 40 分前",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪刪「去程早上兩班到渡輪站，下午三班到站前巴士總站」（表上有下車地點），「照2026年的船班」條件還在。"
+      "notes": "第15輪刪「去程早上兩班到渡輪站，下午三班到站前巴士總站」（表上有下車地點），「照2026年的船班」條件還在。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 第18輪：下方表格標題改成「高速巴士稚內號白天班（2026年11月30日查）」，只補名稱。"
     },
     {
       "claimId": "C35",
@@ -378,13 +378,13 @@
     },
     {
       "claimId": "C38",
-      "articleExcerpt": "H3：稚內機場的巴士怎麼搭、怎麼付錢？；飛稚內的是ANA的班機，羽田10:40起飛，新千歲10:15跟15:30起飛，要先訂機票",
+      "articleExcerpt": "H3：稚內機場的巴士怎麼搭、怎麼付錢？；飛稚內的是ANA的班機，照2026年10月25日到2027年1月31日的時刻，羽田10:40起飛，新千歲10:15跟15:30起飛，要先訂機票",
       "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
       "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA（2/1～3/27 版相同）",
       "sourceQuote": "東京（羽田）→稚内 NH0571 10:40 12:30；札幌（新千歳）→稚内 NH4841 10:15 11:15、NH4843 15:30 16:30（2027/2/1～3/27 版相同）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪改成段落。"
+      "notes": "第15輪改成段落。 第18輪：補時刻期間，和 F193 PDF 的期間一致（timetable_hokkaido_20261025_20270131）。"
     },
     {
       "claimId": "C39",
@@ -398,13 +398,13 @@
     },
     {
       "claimId": "C40",
-      "articleExcerpt": "H3：到了機場，要接船或租車怎麼辦？；1. 巴士不會配合開船的時間。羽田班機接的那班巴士13:20到渡輪站，2026年冬季往利尻島的船卻是14:00開…所以很趕。怕趕不上的話，落地後直接搭計程車去渡輪站，大約30分鐘、5,000日圓左右",
+      "articleExcerpt": "H3：到了稚內機場，要接船或租車怎麼辦？；1. 機場巴士不會配合開船的時間。羽田班機接的那班巴士13:20到渡輪站，2026年冬季往利尻島的船卻是14:00開…所以很趕。怕趕不上的話，落地後直接搭計程車去渡輪站，大約30分鐘、5,000日圓左右",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
       "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
       "sourceQuote": "フェリーターミナル 到着 13:20；稚內→鴛泊 14:00（2026 冬季）；2等 40 分前；稚内空港よりタクシーで約30分 (約5,000円)",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪移到新 H3，「2026年冬季」條件還在。"
+      "notes": "第15輪移到新 H3，「2026年冬季」條件還在。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C41",
@@ -458,23 +458,23 @@
     },
     {
       "claimId": "C46",
-      "articleExcerpt": "表 走路｜副港市場、港之湯、渡輪站｜全年｜免費",
+      "articleExcerpt": "表 走路｜副港市場、溫泉港之湯、渡輪站｜全年｜免費",
       "sourceUrl": "https://heartlandferry.jp/rishiri/",
       "sourceTitle": "アクセス・乗り場案内（利尻島） | ハートランドフェリー",
       "sourceQuote": "JR稚内駅より徒歩約15分；港のゆ 徒歩で約13分",
       "verdict": "verified",
       "status": "verified",
-      "notes": ""
+      "notes": "第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C47",
-      "articleExcerpt": "表 路線巴士｜野寒布岬、童夢、宗谷岬｜全年｜250到1,600日圓",
+      "articleExcerpt": "表 路線巴士｜野寒布岬、稚內溫泉童夢、宗谷岬｜全年｜250到1,600日圓",
       "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
       "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
       "sourceQuote": "ノシャップ 250；稚内温泉前 330；宗谷岬 1,600",
       "verdict": "verified",
       "status": "verified",
-      "notes": "未改。"
+      "notes": "未改。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C48",
@@ -508,13 +508,13 @@
     },
     {
       "claimId": "C51",
-      "articleExcerpt": "車站附近的北防波堤穹頂、副港市場跟渡輪站都走得到。從車站走過去，北防波堤穹頂大約5分鐘，副港市場跟港之湯大約13分鐘，渡輪站15分鐘",
+      "articleExcerpt": "車站附近的北防波堤穹頂、副港市場跟渡輪站都走得到。從車站走過去，北防波堤穹頂大約5分鐘，副港市場跟裡面的溫泉港之湯大約13分鐘，渡輪站15分鐘",
       "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1075.html",
       "sourceTitle": "稚内港北防波堤ドーム｜稚内観光協会（另見 港のゆ detail_1382、Heartland 利尻島頁）",
       "sourceQuote": "●徒歩：JR稚内駅から約5分（ドーム）；徒歩で約13分（港のゆ）；JR稚内駅より徒歩約15分（Heartland）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第14輪 C53 已照改法改。"
+      "notes": "第14輪 C53 已照改法改。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C52",
@@ -558,13 +558,13 @@
     },
     {
       "claimId": "C56",
-      "articleExcerpt": "從車站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘，沿海岸的路大多平坦，稚內公園在高台上，騎電動車比較輕鬆",
+      "articleExcerpt": "從稚內站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘，沿海岸的路大多平坦，稚內公園在高台上，騎電動車比較輕鬆",
       "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
       "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
       "sourceQuote": "氷雪の門 2.1km 約10分；ノシャップ岬 5.4km 約20分／5.0km 約30分；平たんな道が多い；高台にある稚内公園；電動アシストで稚内公園へ",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪只加原名。"
+      "notes": "第15輪只加原名。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C57",
@@ -578,13 +578,13 @@
     },
     {
       "claimId": "C58",
-      "articleExcerpt": "從車站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘…宗谷岬單程要兩個多小時…7月是一年裡風最小的月份，騎車比較舒服",
+      "articleExcerpt": "從稚內站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘…宗谷岬單程要兩個多小時…7月是一年裡風最小的月份，騎車比較舒服",
       "sourceUrl": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=11&block_no=47401&year=&month=&day=&view=",
       "sourceTitle": "気象庁｜過去の気象データ検索（稚内 平年値）",
       "sourceQuote": "平均風速 7月 3.9（全年最小）、8月 4.0；平均気温 7月 17.2℃、8月 19.5℃；日最大風速≧10m/s 日數 7月 3.5、8月 3.1（view=a3）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪只加原名。"
+      "notes": "第15輪只加原名。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C59",
@@ -638,23 +638,23 @@
     },
     {
       "claimId": "C64",
-      "articleExcerpt": "H3：自行車、觀光巴士、路線巴士怎麼選？；三個地方想一天去完：搭觀光巴士A線最省事，一趟繞完",
+      "articleExcerpt": "H3：在稚內，自行車、觀光巴士、路線巴士怎麼選？；稚內公園、野寒布岬、宗谷岬想一天去完：搭定期觀光巴士A線最省事，上午8:00出發，一趟繞完",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
       "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
       "sourceQuote": "稚内Aコース 大人 3,600円（2026年）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪刪價錢，A 線繞稚內公園、野寒布岬、宗谷岬，對。"
+      "notes": "第15輪刪價錢，A 線繞稚內公園、野寒布岬、宗谷岬，對。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 第18輪：F105、F1070：A 線 8:00 從站前巴士總站出發。"
     },
     {
       "claimId": "C65",
-      "articleExcerpt": "想慢慢逛：騎自行車去稚內公園跟野寒布岬，宗谷岬再搭巴士，一般車加紀念來回券共4,880日圓，比觀光巴士貴，但在哪裡待多久可以自己決定；冬天去：沒有這兩種，就搭路線巴士",
+      "articleExcerpt": "想慢慢逛：騎自行車去稚內公園跟野寒布岬，宗谷岬再搭巴士，一般車加往宗谷岬巴士的紀念來回券共4,880日圓，比觀光巴士貴，但在哪裡待多久可以自己決定；冬天去：沒有自行車跟觀光巴士，就搭路線巴士",
       "sourceUrl": "https://www.north-hokkaido.com/feature/detail_89.html",
       "sourceTitle": "レンタサイクルで稚内の大自然を感じよう！｜稚内観光協会",
       "sourceQuote": "1日利用 一般車 2,000円；記念往復乗車券 2,880円；稚内Aコース 3,600円、Bコース 3,900円（2026年）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "2,000＋2,880＝4,880，比 A 線 3,600、B 線 3,900（2026年）都貴，對。"
+      "notes": "2,000＋2,880＝4,880，比 A 線 3,600、B 線 3,900（2026年）都貴，對。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 第18輪：補「往宗谷岬巴士的」，F1042 的記念往復乘車券就是站前↔宗谷岬。"
     },
     {
       "claimId": "C66",
@@ -668,43 +668,43 @@
     },
     {
       "claimId": "C67",
-      "articleExcerpt": "往宗谷岬的巴士一年到頭時刻都一樣，野寒布岬跟童夢的巴士夏天跟冬天只差幾分鐘，下面的表跟排法用的是冬季時刻。1月1日市內路線巴士全部停駛，往宗谷岬的天北宗谷岬線跟機場巴士照開",
+      "articleExcerpt": "往宗谷岬的巴士一年到頭時刻都一樣，野寒布岬跟稚內溫泉童夢（稚内温泉童夢）的巴士夏天跟冬天只差幾分鐘，下面的表跟排法用的是冬季時刻。1月1日市內路線巴士全部停駛，往宗谷岬的天北宗谷岬線跟機場巴士照開",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_0405.pdf",
       "sourceTitle": "稚内市内線時刻表 2026年4月5日改正｜宗谷バス",
       "sourceQuote": "夏季（4/5改正）平日：ノシャップ行 45 本中路線番号17・22 の 6 本は駅前止まり → 39 本到ノシャップ；土日祝 37 本；冬季（12/1改正）平日 39、土日祝 37。間隔 夏 10～23 分、冬 10～30 分；末班回程 夏 平日 20:34・土日祝 20:40，冬 20:34・20:49。童夢 夏 平日 12・土日祝 11、冬 12・11。天北宗谷岬線のみ平日・休日問わず通年ダイヤ（稚内エリア頁）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪改寫。「一年到頭時刻都一樣」：天北宗谷岬線不分平日假日、全年同一份（稚内エリア頁）。「只差幾分鐘」：夏冬到野寒布岬班數相同（平日 39、假日 37），各班差幾分鐘（如 9:20／9:24），末班回程平日都是 20:34、假日 20:40／20:49；童夢班數相同，末班平日都是 20:28。夏季班距較密（10～23 分對 10～30 分）這點這句沒提，不構成錯。1/1 那句從第6節最後搬來。"
+      "notes": "第15輪改寫。「一年到頭時刻都一樣」：天北宗谷岬線不分平日假日、全年同一份（稚内エリア頁）。「只差幾分鐘」：夏冬到野寒布岬班數相同（平日 39、假日 37），各班差幾分鐘（如 9:20／9:24），末班回程平日都是 20:34、假日 20:40／20:49；童夢班數相同，末班平日都是 20:28。夏季班距較密（10～23 分對 10～30 分）這點這句沒提，不構成錯。1/1 那句從第6節最後搬來。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C68",
-      "articleExcerpt": "往宗谷岬的巴士一天只有4個來回，搭9:30或13:30的車去、待一下再搭回來，一趟下來要花2個半小時到將近3個小時，所以先把這一趟定下來，其他地方往空檔塞",
+      "articleExcerpt": "從稚內站前巴士總站往宗谷岬的巴士一天只有4個來回，搭9:30或13:30的車去、待一下再搭回來，一趟下來要花2個半小時到將近3個小時，所以先把這一趟定下來，其他地方往空檔塞",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
       "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
       "sourceQuote": "9:30 → 宗谷岬 10:20、11:04 → 駅前 12:04（2 小時 34 分）；13:30 → 14:20、15:20 → 16:18（2 小時 48 分）；16:12 → 17:02、19:16 → 20:16（4 小時 4 分）；19:30 → 20:20 後當天沒有回程",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪移到 H3「野寒布岬、宗谷岬一天怎麼排？」底下，條件還在。"
+      "notes": "第15輪移到 H3「野寒布岬、宗谷岬一天怎麼排？」底下，條件還在。 第18輪：F1023：站前發 9:30、13:30、16:12、19:30，宗谷岬發 7:21、11:04、15:20、19:16，4 個來回。"
     },
     {
       "claimId": "C69",
-      "articleExcerpt": "野寒布岬平日大約每10到30分鐘一班，稚內溫泉童夢（稚内温泉童夢）平日一天12班，比較好排",
+      "articleExcerpt": "野寒布岬平日大約每10到30分鐘一班，稚內溫泉童夢平日一天12班，比較好排",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
       "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
       "sourceQuote": "市内線（潮見５～駅前ターミナル～ノシャップ）○始発から終発までは10分～30分間隔で運行（平日面）；稚内温泉前行き 平日 7:19…20:01 共 12 班、土日祝 7:11…19:36 共 11 班",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第14輪改「比較好排」：和宗谷岬一天 4 個來回比，對。"
+      "notes": "第14輪改「比較好排」：和宗谷岬一天 4 個來回比，對。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C70",
-      "articleExcerpt": "H3：稚內的巴士在哪搭、末班幾點？；去野寒布岬、童夢跟宗谷岬都從站前巴士總站出發，乘車處不一樣",
+      "articleExcerpt": "H3：稚內的巴士在哪搭、末班幾點？；去野寒布岬、稚內溫泉童夢跟宗谷岬都從站前巴士總站出發，乘車處不一樣",
       "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
       "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
       "sourceQuote": "宗谷岬：「稚内駅前ターミナル」の「１番のりば」；野寒布岬、稚内温泉前：駅前ターミナル②（市内線、定期バス時刻表）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "新寫。對；野寒布岬和童夢都在 2 號、宗谷岬在 1 號，「乘車處不一樣」指宗谷岬和另外兩處不同，下面表格寫清楚了。"
+      "notes": "新寫。對；野寒布岬和童夢都在 2 號、宗谷岬在 1 號，「乘車處不一樣」指宗谷岬和另外兩處不同，下面表格寫清楚了。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C71",
@@ -728,13 +728,13 @@
     },
     {
       "claimId": "C73",
-      "articleExcerpt": "表 童夢｜2號乘車處搭富士見線或坂之下線，17分鐘｜330日圓｜平日20:28、假日20:43",
+      "articleExcerpt": "表 稚內溫泉童夢｜2號乘車處搭富士見線或坂之下線，17分鐘｜330日圓｜平日20:28、假日20:43",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
       "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
       "sourceQuote": "駅前ターミナル② 7:19 → 稚内温泉前 7:36；稚内温泉前 末班 平日 20:28、土日祝 20:43；坂の下線運賃表 稚内駅前ターミナル→富士見5丁目 330（指定停留所 稚内温泉前）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第9輪列名縮成「童夢」，原名在第5節第二段第一次出現。數字不變。"
+      "notes": "第9輪列名縮成「童夢」，原名在第5節第二段第一次出現。數字不變。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C74",
@@ -748,13 +748,13 @@
     },
     {
       "claimId": "C75",
-      "articleExcerpt": "H3：野寒布岬、宗谷岬一天怎麼排？；平日上午先去野寒布岬，下午去宗谷岬；第1步9:24→9:37（週六日跟假日是9:15開、9:28到）；第2步11:19→11:33（週六日跟假日是11:22開、11:35到）",
+      "articleExcerpt": "H3：野寒布岬、宗谷岬一天怎麼排？；下面用的是2026年12月1日起的冬季時刻，平日上午先去野寒布岬，下午去宗谷岬；第1步9:24→9:37（週六日跟假日是9:15開、9:28到）；第2步11:19→11:33回到稚內站前（週六日跟假日是11:22開、11:35到）",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
       "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
       "sourceQuote": "平日 9:24→9:37、ノシャップ 11:19→駅前 11:33；土日祝 9:15→9:28、11:22→11:35",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪 H3 底下多了宗谷岬那段（見上一條），步驟不變。"
+      "notes": "第15輪 H3 底下多了宗谷岬那段（見上一條），步驟不變。 第18輪：補時刻版本（F1022）。市內線是 12/1 冬季版（F1037），天北宗谷岬線 PDF 也是 2026-12-01 改正（F1023），上一節已寫往宗谷岬全年同一份，不矛盾。 第18輪："
     },
     {
       "claimId": "C76",
@@ -798,43 +798,43 @@
     },
     {
       "claimId": "C80",
-      "articleExcerpt": "H3：晚上泡童夢，末班車幾點？；傍晚16點以後從站前2號乘車處出發的巴士：平日 16:22、17:22、19:01／週六日跟假日 16:35、18:07、19:36；平日20:01也有一班，但到了童夢以後，回站前的末班20:28就開了，搭這班去的話回程只能叫計程車",
+      "articleExcerpt": "H3：晚上去稚內溫泉童夢泡湯，末班車幾點？；傍晚16點以後從稚內站前巴士總站2號乘車處出發的巴士，用的是2026年12月1日起的冬季時刻：平日 16:22、17:22、19:01／週六日跟假日 16:35、18:07、19:36；平日20:01也有一班，但到了童夢以後，回站前的末班20:28就開了，搭這班去的話回程只能叫計程車",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
       "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
       "sourceQuote": "平日 駅前② 16:22、17:22、19:01、20:01（20:01 → 稚内温泉前 20:16）；稚内温泉前 回程末班 20:28；土日祝 16:35、18:07、19:36",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪把 20:01 移出列點寫成段落，提醒還在。"
+      "notes": "第15輪把 20:01 移出列點寫成段落，提醒還在。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 小標題改成「去稚內溫泉童夢泡湯」。 第18輪：F1039、F1040 都是 2026-12-01 改正冬季時刻；F1022。"
     },
     {
       "claimId": "C81",
-      "articleExcerpt": "童夢開到22:00，末班巴士卻比關門早一個多小時就開了，泡太晚就只能叫計程車",
+      "articleExcerpt": "這裡開到22:00，末班巴士卻比關門早一個多小時就開了，泡太晚就只能叫計程車",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
       "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
       "sourceQuote": "稚内温泉前 末班 平日 20:28、土日祝 20:43；童夢 9:45～22:00 最終受付21:30（detail_1102）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "移到列點前，文字不變。"
+      "notes": "移到列點前，文字不變。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C82",
-      "articleExcerpt": "不想看末班車的話，副港市場裡的港之湯走路13分鐘就到，也開到22:00",
+      "articleExcerpt": "不想看末班車的話，副港市場裡的溫泉港之湯從稚內站走路13分鐘就到，也開到22:00",
       "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1382.html",
       "sourceTitle": "ヤムワッカナイ温泉 港のゆ｜稚内観光協会",
       "sourceQuote": "稚内副港市場2階に、「ヤムワッカナイ温泉 港のゆ」…営業時間 10:00～22:00 休業日 不定休 ※臨時休館する場合もあり／JR稚内駅から…徒歩で約13分（1.1km）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "改回段落。"
+      "notes": "改回段落。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 2026-12-01 重開觀光協會頁：「ヤムワッカナイ温泉 港のゆ」在副港市場2樓、溫泉類，JR稚內站走路約13分（1.1km）、10:00～22:00，「溫泉港之湯」「從稚內站」都對得上。"
     },
     {
       "claimId": "C83",
-      "articleExcerpt": "往宗谷岬單程就要1,600日圓，所以要去宗谷岬的話，先看要不要買這兩種票：紀念來回券（記念往復券）跟一日券（一日乗車券）",
+      "articleExcerpt": "從稚內站前搭宗谷巴士往宗谷岬，單程就要1,600日圓，所以要去宗谷岬的話，先看要不要買這兩種票：紀念來回券（記念往復券）跟一日券（一日乗車券）",
       "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
       "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
       "sourceQuote": "片道1,600円です…記念往復乗車券（2,880円）；一日乗車券 3,300円（稚内エリア頁）",
       "verdict": "verified",
       "status": "verified",
-      "notes": "新寫，對。"
+      "notes": "新寫，對。 第18輪：F1042：駅前ターミナル⇔宗谷岬 片道1,600円。"
     },
     {
       "claimId": "C84",
@@ -848,13 +848,13 @@
     },
     {
       "claimId": "C85",
-      "articleExcerpt": "表 宗谷岬加野寒布岬｜一日券｜3,300日圓，比紀念來回券加野寒布岬來回便宜80日圓；表 再加童夢｜一日券｜3,300日圓，比單買至少省440日圓",
+      "articleExcerpt": "表 宗谷岬加野寒布岬｜一日券｜3,300日圓，比紀念來回券加野寒布岬來回便宜80日圓；表 再加稚內溫泉童夢｜一日券｜3,300日圓，比單買至少省440日圓",
       "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/fare/21_wakkanai_sakanoshita-line_fare.pdf",
       "sourceTitle": "普通旅客運賃表 坂の下線(1) 潮見5丁目(ノシャップ・坂の下経由)駅前ターミナル間｜宗谷バス",
       "sourceQuote": "宗谷岬 片道1,600円、記念往復 2,880円；市内線 250円；一日乗車券 3,300円",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第15輪改法已套用：2,880＋250×2＝3,380，一日券便宜 80；第三列照單程算省 760、照紀念來回券算省 440，「至少」成立。"
+      "notes": "第15輪改法已套用：2,880＋250×2＝3,380，一日券便宜 80；第三列照單程算省 760、照紀念來回券算省 440，「至少」成立。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C86",
@@ -908,13 +908,13 @@
     },
     {
       "claimId": "C91",
-      "articleExcerpt": "H2：冬天遇到JR停駛怎麼辦？；冬天遇到暴風雪，JR宗谷本線可能停駛大半天，所以從稚內回札幌那天，最好不要直接接回台灣的班機，行程最後多留一天。出發前一晚，也記得再看一次JR北海道的停駛公告。",
+      "articleExcerpt": "H2：冬天往稚內的JR停駛怎麼辦？；冬天遇到暴風雪，JR宗谷本線可能停駛大半天，所以從稚內回札幌那天，最好不要直接接回台灣的班機，行程最後多留一天。出發前一晚，也記得再看一次JR北海道的停駛公告。",
       "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260205_HP_AS_asahikawaunkyuu.pdf",
       "sourceTitle": "暴風雪予報に伴う旭川支社管内の運行計画について（2026年2月5日）｜JR北海道旭川支社",
       "sourceQuote": "名寄～稚内間 始発から２１時頃まで運転見合わせ；2/4 先公告計画運休",
       "verdict": "verified",
       "status": "verified",
-      "notes": "第13輪：結論句標記改成 [F1020]，1/28、29 例子已刪。"
+      "notes": "第13輪：結論句標記改成 [F1020]，1/28、29 例子已刪。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
     },
     {
       "claimId": "C92",
@@ -955,10 +955,20 @@
       "verdict": "verified",
       "status": "verified",
       "notes": "刪掉ニッポンレンタカー、トヨタレンタカー兩條（F1047、F1048 已不用）；其餘 51 條逐條對過事實標記都用得到，沒有漏列。"
+    },
+    {
+      "claimId": "C96",
+      "articleExcerpt": "稚內溫泉童夢是稚內的溫泉設施，露天浴池看得到利尻島、禮文島跟夕陽",
+      "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1102.html",
+      "sourceTitle": "稚内温泉 童夢｜稚内観光協会",
+      "sourceQuote": "稚内西海岸に面する日帰り専用温泉。／露天風呂から眺める利尻・礼文の島影や黄金色の夕景は絶景です。",
+      "verdict": "verified",
+      "status": "verified",
+      "notes": "第17輪新增句（F100）。2026-12-01 重開觀光協會頁確認；官方是「夕景」，寫成「夕陽」可接受。"
     }
   ],
   "summary": {
-    "verified": 95,
+    "verified": 96,
     "incorrect": 0,
     "unsupported": 0,
     "outdated": 0,
@@ -966,16 +976,16 @@
     "not-stated": 0
   },
   "statusSummary": {
-    "verified": 95,
+    "verified": 96,
     "needs_fix": 0,
     "unverifiable": 0,
     "unreachable": 0
   },
-  "round15Followup": {
-    "票的表第二列": "fixed",
-    "付錢情境句": "fixed"
-  },
   "result": "verified",
+  "articleSha256Note": "照驗證程式算法（CRLF 換成 LF 後）計算。",
+  "round17Followup": {
+    "每一塊單獨讀得懂（13處）": "verified，無新增錯誤事實"
+  },
   "history": [
     {
       "round": 1,
@@ -13423,6 +13433,1974 @@
         "市區的景點大多可以走過去": "fixed"
       },
       "result": "reject"
+    },
+    {
+      "schemaVersion": 1,
+      "articleId": "wakkanai-transport",
+      "articleSha256": "75c4c1583cc90fb2ee8de76b2345f74deb3938350c2e0e5037a69b6e54a59d5b",
+      "checker": "事實查核 agent（Claude Opus 5.5 子代理，非作者、非研究者；第16輪：用第15輪 SHA 反推確認差異只有票的表第二列與付錢情境句）",
+      "checkedAt": "2026-12-01",
+      "round": 16,
+      "claims": [
+        {
+          "claimId": "C1",
+          "articleExcerpt": "H1／seoTitle：稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "第1～4節回答札幌（與旭川、東京、新千歲）到稚內；第5節回答到了不開車怎麼移動",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第8輪新標題，正文有回應。旭川從標題拿掉，正文仍有，不算錯。"
+        },
+        {
+          "claimId": "C2",
+          "articleExcerpt": "seoDescription：札幌直達稚內的特急一天只有早上7:30一班，回札幌最晚17:44。到了稚內不開車，夏天可以騎自行車、搭定期觀光巴士，冬天靠路線巴士，一天怎麼排一次看完。",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会（Bókun 預約頁）",
+          "sourceQuote": "自行車 5月～10月下旬；定期観光バス 夏季限定；第6節路線巴士與排法",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第10輪改寫，正文第5、6節都有。"
+        },
+        {
+          "claimId": "C3",
+          "articleExcerpt": "摘要：回札幌的特急最晚是傍晚17:44，錯過就得在稚內多住一晚。",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2891",
+          "sourceTitle": "時刻表（宗谷本線(稚内―名寄―旭川) 上り）｜JR北海道",
+          "sourceQuote": "52D 17:44；夜行便 2026/12/1～2027/3/19 休止",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第8輪改寫，12～2 月成立。"
+        },
+        {
+          "claimId": "C4",
+          "articleExcerpt": "摘要：到了稚內不開車的話，5月到10月下旬可以租自行車騎去野寒布岬，冬天就只剩走路、路線巴士跟計程車，往宗谷岬的巴士一天只有4個來回。",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会（Bókun 預約頁）",
+          "sourceQuote": "天北宗谷岬線 4 往復；自行車【期間】5月1日～10月下旬；野寒布岬 約20分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪改寫，對。"
+        },
+        {
+          "claimId": "C5",
+          "articleExcerpt": "開頭：稚內在北海道的北端，有日本最北端的車站，站前立著「日本最北端的線路」紀念碑[F927,F1036]",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1069.html",
+          "sourceTitle": "キタカラ（KITAcolor）｜稚内観光協会",
+          "sourceQuote": "日本最北端の駅「稚内駅」の駅前にあるモニュメント／北海道で114番目に誕生した日本最北の道の駅",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪補了 F1036（日本最北的道之驛），「北端」有依據。"
+        },
+        {
+          "claimId": "C6",
+          "articleExcerpt": "開頭：出站走5分鐘就到北防波堤穹頂。要去宗谷岬、搭船上利尻島跟禮文島的人，也都從這裡出發。",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1075.html",
+          "sourceTitle": "稚内港北防波堤ドーム｜稚内観光協会",
+          "sourceQuote": "●徒歩：JR稚内駅から約5分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C7",
+          "articleExcerpt": "開頭：從札幌直達稚內的特急，一天只有早上7:30這一班，要坐5小時12分，比從台北搭高鐵到左營來回一趟還久",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "7:30→12:42 5 時間 12 分；高鐵團體優惠車次表 台北→左營 1:59～2:14",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C8",
+          "articleExcerpt": "開頭：如果想當天來回，在稚內只能待5小時左右，所以多半會住一晚。",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2891",
+          "sourceTitle": "時刻表（宗谷本線(稚内―名寄―旭川) 上り）｜JR北海道",
+          "sourceQuote": "12:42 到、17:44 開",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "刪了後半句。"
+        },
+        {
+          "claimId": "C9",
+          "articleExcerpt": "第1節：從札幌出發的話，JR特急最好排，想省錢就搭高速巴士，從東京或新千歲過來的人可以搭飛機。",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "判斷句",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "拿掉「不開車的人」。"
+        },
+        {
+          "claimId": "C10",
+          "articleExcerpt": "選擇表 表頭：各種走法（JR是2026年12月到2027年2月的班次，2026年11月30日查）",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261022_KO_2026winter.pdf",
+          "sourceTitle": "特急列車の運転計画について（12～２月分）｜JR北海道",
+          "sourceQuote": "サロベツ 12/1-31,1/1-31,2/1-28",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C11",
+          "articleExcerpt": "選擇表 札幌｜JR特急｜5小時12分到5小時25分｜11,420日圓｜3班，直達只有1班",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "5:12／5:25／5:17；11,420 円；直達只有 7:30",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C12",
+          "articleExcerpt": "選擇表 旭川｜JR特急｜3小時41分到3小時50分｜9,220日圓｜3班",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%97%AD%E5%B7%9D&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "旭川→稚内 乗換案内｜JR北海道",
+          "sourceQuote": "3:42／3:50／3:41；9,220 円；9:00、13:35、20:06",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C13",
+          "articleExcerpt": "選擇表 札幌｜高速巴士｜5小時50分｜6,700日圓（網路折扣6,030日圓）｜白天5班",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "101便 7：40 ⇒ 13：30；大人 6,700円；6,030円；101～109便",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C14",
+          "articleExcerpt": "選擇表 東京羽田｜飛機｜1小時50分｜1班；新千歲機場｜飛機｜1小時｜2班",
+          "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
+          "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA（2/1～3/27 版相同）",
+          "sourceQuote": "NH0571 10:40→12:30；NH4841 10:15→11:15、NH4843 15:30→16:30",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C15",
+          "articleExcerpt": "選擇表 飛機兩列「大人單程」格：—",
+          "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
+          "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA",
+          "sourceQuote": "（格子留空，沒有事實主張；表後「飛機要先買機票」）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第4輪 C15 照改法 (b) 改回「—」。"
+        },
+        {
+          "claimId": "C16",
+          "articleExcerpt": "搭直達的JR中午就到稚內，下午還來得及去宗谷岬",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "12:42 稚內著；13:30 稚内駅前ターミナル發",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C17",
+          "articleExcerpt": "5天的北海道鐵路周遊券出發前買是22,000日圓，光是札幌來回稚內一趟，就比分開買JR車資的22,840日圓便宜。到了車站才買要23,000日圓，反而比較貴，所以記得出發前先買。",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+          "sourceTitle": "What is the Hokkaido Rail Pass?｜JR北海道",
+          "sourceQuote": "Consecutive 5-day Pre-purchase ￥22,000／Purchase at station ￥23,000；unlimited rides on all JR Hokkaido Lines (except Hokkaido Shinkansen)；You can take reserved and non-reserved seats in ordinary cars on limited express trains；*When the number of reserved seats for rail pass users is limited, you may not be able to use a reserved seat depending on the train and section even if it is not occupied.",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪改寫。22,000＜22,840＜23,000，「光是來回一趟就便宜」「車站買反而比較貴」都對（23,000 比 22,840 貴 160）。驗收者問的兩件事：(1) 持周遊券可以劃宗谷號等特急普通車的指定席，不另收費；(2) 期間內 JR 北海道全線（新幹線除外）不限次數，劃位也沒有次數上限。官網唯一的限制是「給周遊券的指定席有限，即使有空位，有些班次、區間可能劃不到」；劃不到時宗谷號、Sarobetsu 號可以只拿周遊券站著搭（綠色車廂除外，F1018）。這不改變「出發前先買」的結論，不必改；想補的話可加半句「持周遊券劃特急座位不用另外付錢、次數不限，只是給周遊券的座位有限，客滿時宗谷號可以站著搭」。"
+        },
+        {
+          "claimId": "C18",
+          "articleExcerpt": "冬季（11月到4月下旬，照2026年的船班），巴士接不上下午往利尻島、禮文島的船，想當天上島要搭7:30的直達特急",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "1/1～4/27、11/1～12/31：稚內→鴛泊 14:00、→香深 14:10；2等 40 分前；巴士 13:30 到；JR 12:42 到稚內、渡輪站走 15 分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪改成「照2026年的船班」，標法清楚。7:30 直達的時刻確認到 2027-02-28，3、4 月看 JR 3 月時刻改正，在「照2026年」的前提下可接受。"
+        },
+        {
+          "claimId": "C19",
+          "articleExcerpt": "H2：札幌、旭川到稚內的JR特急，去程跟回程怎麼搭？",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "（結構）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C20",
+          "articleExcerpt": "除了7:30的直達車，其他班次都要在旭川轉特急Sarobetsu號，轉車的時候不出剪票口，車資跟直達一樣",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
+          "sourceTitle": "時刻表（宗谷本線 下り）｜JR北海道",
+          "sourceQuote": "旭川駅で改札を出ないで特急列車どうしを乗り継ぐ場合に限り、通しの料金",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C21",
+          "articleExcerpt": "H3：札幌到稚內的JR，怎麼劃位、在哪領票？；特急每個座位都是指定席，所以出發前要先劃位；1. 人在台灣的話，用海外訂位網站JR-EAST Train Reservation訂，JR北海道的宗谷號跟Sarobetsu號也訂得到",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html",
+          "sourceTitle": "Train Reservation | Rail Passes & Tickets | JR北海道",
+          "sourceQuote": "Limited express trains (Hokuto, Suzuran, Ozora, Tokachi, Lilac, Kamui, Okhotsk, Soya, Sarobetsu)／*Among the JR-EAST Train Reservation services, only the information related to JR Hokkaido is mentioned here.",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改成 H3 加編號步驟，內容不變。"
+        },
+        {
+          "claimId": "C22",
+          "articleExcerpt": "JR第1步：特急每個座位都是指定席；乘車日1個月前的日本時間10:00開賣，也就是台灣時間9:00；買好的票上車前要到車站的指定席售票機領；兌換券要在乘車日前兩天的23:50前劃好位，前一天的21:00前把票領出來",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html",
+          "sourceTitle": "Train Reservation | Rail Passes & Tickets | JR北海道",
+          "sourceQuote": "10 am (JST) one month before the boarding date／Please receive the tickets you purchased and reserved before boarding.／until 11:50 pm (JST) on the two days before the boarding date／by 9 pm (JST) on the day before",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪只斷句。"
+        },
+        {
+          "claimId": "C23",
+          "articleExcerpt": "H3：札幌、旭川到稚內，去程跟回程搭哪一班？；去程跟回程各有三班可以挑，時刻在下面的表；1. 去程最省事的是7:30的直達車",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
+          "sourceTitle": "時刻表（宗谷本線 下り）｜JR北海道",
+          "sourceQuote": "去：7:30、12:00、18:30；回：6:36、13:01、17:44（2026年12月～2027年2月，サロベツ3・4号 12/1-2/28 毎日）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新寫「去程跟回程各有三班可以挑」：12～2 月去回各 3 班，對；表頭已標 2026年12月到2027年2月。"
+        },
+        {
+          "claimId": "C24",
+          "articleExcerpt": "JR第2步：12:00出發要在旭川轉車，傍晚才到。18:30那班半夜才到，要先跟旅館講好晚到",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "12:00→17:25；18:30→23:47；３号 旭川 20:06 稚内 23:47 12/1-31, 1/1-31, 2/1-28",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪刪掉「在2026年12月到2027年2月每天都有開」。風險低：這班列在表頭標「2026年12月到2027年2月」的 JR 時刻表與選擇表（表前也標期間）裡，讀者看得到適用期間；3 月以後要看 JR 下一份運轉計畫（gaps 已記）。"
+        },
+        {
+          "claimId": "C25",
+          "articleExcerpt": "JR第3步：回程最省事的是傍晚17:44的特急宗谷號，直達札幌。早上6:36跟下午13:01的車要在旭川轉車",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E7%A8%9A%E5%86%85&arv_node=%E6%9C%AD%E5%B9%8C&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "稚内→札幌 乗換案内｜JR北海道",
+          "sourceQuote": "17:44→22:56 直達；6:36、13:01 經旭川；４号 稚内 13:01 12/1-31,1/1-31,2/1-28",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪刪掉 13:01 的期間，理由同 18:30。"
+        },
+        {
+          "claimId": "C26",
+          "articleExcerpt": "JR第3步：從島上回來想接17:44的話，照2026年冬季的船班，只有早上到港的船（利尻島10:45、禮文島10:55）趕得上，下午的船19:00以後才到",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "冬季 鴛泊→稚內 09:05～10:45、17:30～19:10；香深→稚內 09:00～10:55、17:05～19:00",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪標了年份。"
+        },
+        {
+          "claimId": "C27",
+          "articleExcerpt": "JR第4步：17:44是當天最後一班回札幌的車，錯過就只能在稚內住一晚，隔天6:36再走。JR稚內站的窗口跟指定席售票機只開到17:45，早上6:10才開，車站也沒有能刷IC卡的剪票口。所以最好先在網路上劃好位，到了稚內以後，趁窗口跟售票機還開著，先把紙本車票領出來。",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/network/station/station.html#4515",
+          "sourceTitle": "駅の情報検索（時刻表・バリアフリー）｜JR北海道（station.csv 稚内 4515）",
+          "sourceQuote": "みどりの窓口 6：10～17：45；指定席券売機の稼働時間 6：10～17：45；Kitaca対応改札機 ×；52D 17:44 最終",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪斷句、補「到了稚內以後」，事實不變。"
+        },
+        {
+          "claimId": "C28",
+          "articleExcerpt": "看更多：稚內住宿｜住站前還是南稚內、搭早班船住哪裡",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/stay/",
+          "sourceTitle": "稚內住宿（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內住宿要住稚內站前還是南稚內？」「稚內搭早班渡輪要住哪裡？」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第6輪新說明。2026-11-30 打開線上頁，兩件事都是該頁 H2。說明含頓號 16 字、不含標點 15 字。"
+        },
+        {
+          "claimId": "C29",
+          "articleExcerpt": "JR去回時刻表（6列）",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "7:30→(9:00)→12:42；12:00→13:25/13:35→17:25；18:30→19:55/20:06→23:47；6:36→10:19/10:30→11:55；13:01→16:45/17:00→18:25；17:44→(21:26)→22:56",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C30",
+          "articleExcerpt": "從旭川出發的話，搭9:00去、17:44回的宗谷號，當天就回得到旭川",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2891",
+          "sourceTitle": "時刻表（宗谷本線(稚内―名寄―旭川) 上り）｜JR北海道",
+          "sourceQuote": "51D 旭川 900；52D 旭川 2126",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C31",
+          "articleExcerpt": "H3：札幌當天來回，能順便去宗谷岬嗎？；12:42到站以後接13:30的巴士，搭15:20的車回來，還趕得上17:44的特急，只是在岬上只有大約1小時",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "13:30→14:20 宗谷岬；15:20→16:18 稚内駅前ターミナル",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改寫，時刻不變（14:20 到、15:20 開＝1 小時；16:18 回站前）。"
+        },
+        {
+          "claimId": "C32",
+          "articleExcerpt": "H2：札幌到稚內的高速巴士，去程跟回程怎麼搭？；高速巴士叫稚內號（わっかない号），全是對號座",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "101～109便；完全予約制・全席指定席",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪縮短，拿掉「白天從札幌開5班」（表上有）。"
+        },
+        {
+          "claimId": "C33",
+          "articleExcerpt": "H3：稚內號怎麼訂、在哪裡上車？；高速巴士是完全預約制，所以出發前要先訂位；1. e路通繁中頁、刷信用卡、電子車票給司機看；網路折扣只有部分座位、訂了不能改；2. 札幌只有大通巴士中心1樓上車",
+          "sourceUrl": "https://japanbusonline.com/zh-tw/FAQ",
+          "sourceTitle": "常見問題｜日本巴士e路通",
+          "sourceQuote": "我們接受信用卡付款…／請出示您的電子車票…；可訂 11/30～01/30；発地 全便、大通バスセンター（1階）のみ",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪加 H3 與情境句（F63「完全予約制」），刪「約兩個月內」，其餘不變。"
+        },
+        {
+          "claimId": "C34",
+          "articleExcerpt": "H3：札幌搭高速巴士到稚內，要當天上島搭哪一班？；要看巴士幾點到渡輪站，時刻在下面的表；1. 要當天搭船上島，就搭7:40那班，13:30到渡輪站。照2026年的船班，4月底到10月來得及搭下午的船。冬季就不行了…兩邊都來不及。",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "4/28～5/31・10月 →鴛泊 14:30、→香深 14:45；6/1～9/30 →香深 14:50、→鴛泊 16:40；冬季 14:00、14:10；2等 40 分前",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪「去程早上兩班到渡輪站，下午三班到站前巴士總站」（表上有下車地點），「照2026年的船班」條件還在。"
+        },
+        {
+          "claimId": "C35",
+          "articleExcerpt": "巴士第3步：冬季想當天上島的話，可以改搭7:30的直達特急，12:42到站以後走15分鐘到渡輪站，趕得上辦手續。不然就先在稚內住一晚，搭隔天早上往禮文島6:35、往利尻島6:55的船。",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "冬季 稚內→香深 06:35、稚內→鴛泊 06:55（2026 年）；JR 12:42 稚內著；JR稚内駅より徒歩約15分；2等 40 分前（13:20／13:30）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪寫明 6:35 往禮文島、6:55 往利尻島，和 F3、F7 一致；12:42＋15 分＝12:57，早於 13:20／13:30。"
+        },
+        {
+          "claimId": "C36",
+          "articleExcerpt": "巴士第2、3步：從島上回來訂渡輪站開的三班；2026年12月到2027年3月中旬沒有23:00的夜班，回札幌最晚就是渡輪站16:40開的那班",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "6.8.10便はフェリーターミナル発；夜行便 2026/12/1～2027/3/19 休止；駅前ターミナル 日中6:00～17:00（12/1～）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪站前窗口 17:00 那半句，剩下的不變。"
+        },
+        {
+          "claimId": "C37",
+          "articleExcerpt": "巴士表（新格式，10列，欄名「去／回｜出發｜到達」）",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "101便 7：40⇒13：30、103便 10：30⇒16：20（フェリーターミナル着）；105/107/109便 13:00⇒18:50、15:00⇒20:50、17:00⇒22:50（駅前バスターミナル着）；2便 6：30⇒12：20、4便 8：30⇒14：20（駅前発）；6/8/10便 11：30⇒17：20、13：00⇒18：50、16：40⇒22：30（フェリーターミナル発）；到着時刻は大通バスセンター",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪欄名「開車」改「出發」，內容不變，逐格對過。"
+        },
+        {
+          "claimId": "C38",
+          "articleExcerpt": "H3：稚內機場的巴士怎麼搭、怎麼付錢？；飛稚內的是ANA的班機，羽田10:40起飛，新千歲10:15跟15:30起飛，要先訂機票",
+          "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
+          "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA（2/1～3/27 版相同）",
+          "sourceQuote": "東京（羽田）→稚内 NH0571 10:40 12:30；札幌（新千歳）→稚内 NH4841 10:15 11:15、NH4843 15:30 16:30（2027/2/1～3/27 版相同）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改成段落。"
+        },
+        {
+          "claimId": "C39",
+          "articleExcerpt": "飛機第2步：機場巴士約30分到站前、35分到渡輪站；等行李才開；800日圓、現金或PayPay、不收信用卡跟IC卡、機場沒有售票機",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
+          "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
+          "sourceQuote": "11:25→11:55→12:00；乗務員がお客様の荷物受け取り状況を確認してから出発；現金 または PayPay",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改成段落，內容不變。"
+        },
+        {
+          "claimId": "C40",
+          "articleExcerpt": "H3：到了機場，要接船或租車怎麼辦？；1. 巴士不會配合開船的時間。羽田班機接的那班巴士13:20到渡輪站，2026年冬季往利尻島的船卻是14:00開…所以很趕。怕趕不上的話，落地後直接搭計程車去渡輪站，大約30分鐘、5,000日圓左右",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
+          "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
+          "sourceQuote": "フェリーターミナル 到着 13:20；稚內→鴛泊 14:00（2026 冬季）；2等 40 分前；稚内空港よりタクシーで約30分 (約5,000円)",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪移到新 H3，「2026年冬季」條件還在。"
+        },
+        {
+          "claimId": "C41",
+          "articleExcerpt": "2. 要開車的話，稚內機場裡有租車櫃台，當天也租得到，不過各家17:00前後就打烊。搭16:30落地的新千歲班機的話，只剩半小時，最好先訂好車",
+          "sourceUrl": "https://www.hokkaido-airports.com/ja/wakkanai/access/",
+          "sourceTitle": "交通アクセス｜稚内空港",
+          "sourceQuote": "受付カウンターは、ターミナルビル1階の到着ロビー総合案内所となり／当日使用も受付しています／営業時間 10:00〜17:00、9:00～17:00 等；ニッポンレンタカー稚内駅前 2026年11月1日～12月30日 08:30～18:00、1月2日～3月31日 08:30～18:00；トヨタ稚内店 9:00～18:00(11/1～12/30、1/5～3/31)",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪掉站前租車半句（來源也刪了），H3「到了機場，要接船或租車怎麼辦？」底下的兩點都對得上標題。"
+        },
+        {
+          "claimId": "C42",
+          "articleExcerpt": "機場巴士表（新格式，6列）：去 新千歲11:15落地｜機場11:25→站前巴士總站11:55→渡輪站12:00 …；回 新千歲11:45起飛｜渡輪站10:20→站前巴士總站10:25→機場10:55 …",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
+          "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
+          "sourceQuote": "NH4841 11:25/11:55/12:00；NH0571 12:45/13:15/13:20；NH4843 16:40/17:10/17:15；NH4842 10:20/10:25/10:55；NH0572 11:35/11:40/12:10；NH4844 15:40/15:45/16:15",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新格式逐格重對，6 列箭頭方向和時刻全對；表頭期間對。 第9輪提醒：第5節「機場巴士不能從車站搭到渡輪站」刪掉後，全頁只剩這張表，表上往市區的車寫「機場→站前巴士總站→渡輪站」，讀者可能以為能在站前上車去渡輪站。官方寫往市區的車「空港以外の停留所では乗車できません」。建議在第4節第2步或表頭補半句「往市區的機場巴士只能在機場上車」（F909、F73），非必改（正文沒有寫錯的句子）。"
+        },
+        {
+          "claimId": "C43",
+          "articleExcerpt": "H2：到了稚內不開車，可以怎麼移動？",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "（結構）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C44",
+          "articleExcerpt": "JR稚內站、站前巴士總站和商店都在同一棟KITAcolor（キタカラ）裡，下了火車就能直接轉搭巴士",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1069.html",
+          "sourceTitle": "キタカラ（KITAcolor）｜稚内観光協会",
+          "sourceQuote": "物販・飲食店舗やJR稚内駅、バスターミナルが併設",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "從第6節搬來。"
+        },
+        {
+          "claimId": "C45",
+          "articleExcerpt": "夏天跟冬天能用的方式差很多，5月到9月多了自行車跟定期觀光巴士，冬天就只剩走路、路線巴士跟計程車",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "【期間】5月1日～10月下旬；定期観光バス 5月3日～5月5日、5月20日～9月30日（夏季限定）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪只調語句。"
+        },
+        {
+          "claimId": "C46",
+          "articleExcerpt": "表 走路｜副港市場、港之湯、渡輪站｜全年｜免費",
+          "sourceUrl": "https://heartlandferry.jp/rishiri/",
+          "sourceTitle": "アクセス・乗り場案内（利尻島） | ハートランドフェリー",
+          "sourceQuote": "JR稚内駅より徒歩約15分；港のゆ 徒歩で約13分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C47",
+          "articleExcerpt": "表 路線巴士｜野寒布岬、童夢、宗谷岬｜全年｜250到1,600日圓",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "ノシャップ 250；稚内温泉前 330；宗谷岬 1,600",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C48",
+          "articleExcerpt": "表 自行車｜稚內公園、野寒布岬｜每年5月到10月下旬｜一天2,000日圓起",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "【期間】5月1日～10月下旬；1日利用 一般車 2,000円、電動 3,000円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪改法已套用。"
+        },
+        {
+          "claimId": "C49",
+          "articleExcerpt": "表 定期觀光巴士｜稚內公園、野寒布岬、宗谷岬｜5月到9月，要預約｜3,600日圓起（2026年）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "2026年5月3日～5月5日、5月20日～9月30日まで；稚内Aコース 大人3,600円、稚内Bコース 大人3,900円；定期観光バスは予約制です",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪改法已套用。表格「什麼時候有」一欄看得出 10 月只剩自行車；5 月上半的空檔（2026 年自行車 5/11 起、觀光巴士 5/6～5/19 停）用月份概略寫，不擋。"
+        },
+        {
+          "claimId": "C50",
+          "articleExcerpt": "表 計程車｜末班巴士以後、趕船｜全年｜起跳700到750日圓",
+          "sourceUrl": "https://wwwtb.mlit.go.jp/hokkaido/content/000362037.pdf",
+          "sourceTitle": "一般乗用旅客自動車運送事業（タクシー）の自動認可運賃等について｜北海道運輸局",
+          "sourceQuote": "旭川地区 稚内圏 ③ 普通車 上限運賃1.31km 750 円 … 下限運賃1.31km 700 円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "同上一輪判斷。"
+        },
+        {
+          "claimId": "C51",
+          "articleExcerpt": "車站附近的北防波堤穹頂、副港市場跟渡輪站都走得到。從車站走過去，北防波堤穹頂大約5分鐘，副港市場跟港之湯大約13分鐘，渡輪站15分鐘",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1075.html",
+          "sourceTitle": "稚内港北防波堤ドーム｜稚内観光協会（另見 港のゆ detail_1382、Heartland 利尻島頁）",
+          "sourceQuote": "●徒歩：JR稚内駅から約5分（ドーム）；徒歩で約13分（港のゆ）；JR稚内駅より徒歩約15分（Heartland）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪 C53 已照改法改。"
+        },
+        {
+          "claimId": "C52",
+          "articleExcerpt": "行李多的話，搭計程車到渡輪站大約2分鐘、720日圓左右",
+          "sourceUrl": "https://heartlandferry.jp/rishiri/",
+          "sourceTitle": "アクセス・乗り場案内（利尻島） | ハートランドフェリー",
+          "sourceQuote": "JR稚内駅よりタクシーで約2分 (約720円)／JR稚内駅より徒歩約15分；港のゆ 徒歩で約13分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪拆句。"
+        },
+        {
+          "claimId": "C53",
+          "articleExcerpt": "看更多：稚內到利尻島、禮文島渡輪｜各季節船班、票價與網路訂票",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/ferry/",
+          "sourceTitle": "稚內到利尻島、禮文島渡輪（offpathnotes.com 線上頁）",
+          "sourceQuote": "（連結行，未改）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C54",
+          "articleExcerpt": "5月到10月下旬天氣好的話，不想配合巴士班次的人可以租自行車，在哪裡待多久都自己決定",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "【期間】5月1日～10月下旬（気象状況により変動あり）；悪天候等による…催行中止",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改寫。「在哪裡待多久都自己決定」在 9:30～17:00 的出租時間內成立，不擋。"
+        },
+        {
+          "claimId": "C55",
+          "articleExcerpt": "自行車列點：在哪借 JR稚內站裡KITAcolor1樓的觀光案內所／時間 9:30開始借，當天17:00前要還／價錢 一般車一天2,000日圓，電動車一天3,000日圓／要帶 護照／付款 可以刷卡或用交通IC卡／想確定借得到 前一天17:00前在觀光協會官網預約",
+          "sourceUrl": "https://www.north-hokkaido.com/feature/detail_89.html",
+          "sourceTitle": "レンタサイクルで稚内の大自然を感じよう！｜稚内観光協会",
+          "sourceQuote": "キタカラ１Fにある「稚内観光案内所」（貸出時間：9:30～17:00）；1日利用 3,000円／2,000円；身分証明書のご提示；現金／クレジットカード／コード決済／交通系IC；前日17時までにお申込み",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改「想確定借得到」，對（線上預約前一天 17:00 截止，當天到案內所借也可以）。"
+        },
+        {
+          "claimId": "C56",
+          "articleExcerpt": "從車站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘，沿海岸的路大多平坦，稚內公園在高台上，騎電動車比較輕鬆",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "氷雪の門 2.1km 約10分；ノシャップ岬 5.4km 約20分／5.0km 約30分；平たんな道が多い；高台にある稚内公園；電動アシストで稚内公園へ",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪只加原名。"
+        },
+        {
+          "claimId": "C57",
+          "articleExcerpt": "宗谷岬單程要兩個多小時，來回就是一整天，體力好又天氣好的人才建議騎，其他人搭巴士50分鐘就到",
+          "sourceUrl": "https://www.north-hokkaido.com/feature/wakkanai",
+          "sourceTitle": "絶景スポットやサイクリング、カーリング体験も！ 稚内をアクティブに遊び尽くそう｜稚内観光協会",
+          "sourceQuote": "片道約2時間；31Km 約2時間30分；バス約50分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C58",
+          "articleExcerpt": "從車站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘…宗谷岬單程要兩個多小時…7月是一年裡風最小的月份，騎車比較舒服",
+          "sourceUrl": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=11&block_no=47401&year=&month=&day=&view=",
+          "sourceTitle": "気象庁｜過去の気象データ検索（稚内 平年値）",
+          "sourceQuote": "平均風速 7月 3.9（全年最小）、8月 4.0；平均気温 7月 17.2℃、8月 19.5℃；日最大風速≧10m/s 日數 7月 3.5、8月 3.1（view=a3）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪只加原名。"
+        },
+        {
+          "claimId": "C59",
+          "articleExcerpt": "看更多：宗谷岬交通｜白色道路沒車怎麼去",
+          "sourceUrl": "https://offpathnotes.com/places/cape-soya/transport/",
+          "sourceTitle": "宗谷岬交通（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「宗谷岬白色道路沒車怎麼辦？」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "作者加回。說明對得上目標頁 H2；留不留由偏好審查決定。"
+        },
+        {
+          "claimId": "C60",
+          "articleExcerpt": "H3：稚內的定期觀光巴士，一趟能去哪些地方？；不想自己配班次的人，5月到9月可以搭定期觀光巴士，從站前巴士總站1號乘車處出發",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "稚内定期観光（稚内駅前ターミナル）… のりば①；2026年5月3日～5月5日、5月20日～9月30日まで；2022、2024 年存檔同（F1065）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪 H3 改成問句。"
+        },
+        {
+          "claimId": "C61",
+          "articleExcerpt": "A線（上午）：8:00出發，大約4小時，繞稚內公園、野寒布岬、宗谷岬，3,600日圓（2026年）；B線（下午）：14:00出發（9月是13:45），多一個百年紀念塔，3,900日圓（2026年）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "稚内Aコース 所要時間／3時間50分 8:00～11:50；稚内Bコース 所要時間／4時間15分 (5/3～8/31) 14:00～18:15、(9/1～9/30) 13:45～18:00；A：稚内公園、ノシャップ岬、宗谷岬；B：百年記念塔 加上同三處（F1070）；稚内Aコース 大人3,600円、稚内Bコース 大人3,900円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，B 線價錢 3,900 日圓（2026年）是加回的，時刻表 PDF「稚内Bコース 大人3,900円」，對。"
+        },
+        {
+          "claimId": "C62",
+          "articleExcerpt": "先訂：日本巴士e路通的繁體中文頁，跟訂高速巴士是同一個網站，付款後給司機看電子車票就可以",
+          "sourceUrl": "https://japanbusonline.com/zh-tw/CourseDetail/index/10100410010",
+          "sourceTitle": "稚內A：日本最北端和北海道歷史遺產之旅｜日本巴士e路通",
+          "sourceQuote": "稚內A：日本最北端和北海道歷史遺產之旅 … 出發日前2個月開始接受預約 … 宗谷巴士 … 3,600日圓（B 線 /10100410020 同）；FAQ：請出示您的電子車票列印本，或從行動裝置中出示",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，內容不變。"
+        },
+        {
+          "claimId": "C63",
+          "articleExcerpt": "當天買：站前巴士總站的窗口，要有空位，只收現金或PayPay",
+          "sourceUrl": "http://www.soyabus.co.jp/teikan/teikan_information/",
+          "sourceTitle": "ご予約方法とのりば | 宗谷バス株式会社",
+          "sourceQuote": "空席があれば、当日でもご乗車いただくことが出来ますが…；現地の販売窓口でチケットをご購入ください。（現金払い又はPayPay決済が可能です。クレジットカードは対応しておりません。）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，三個條件都在。"
+        },
+        {
+          "claimId": "C64",
+          "articleExcerpt": "H3：自行車、觀光巴士、路線巴士怎麼選？；三個地方想一天去完：搭觀光巴士A線最省事，一趟繞完",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "稚内Aコース 大人 3,600円（2026年）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪價錢，A 線繞稚內公園、野寒布岬、宗谷岬，對。"
+        },
+        {
+          "claimId": "C65",
+          "articleExcerpt": "想慢慢逛：騎自行車去稚內公園跟野寒布岬，宗谷岬再搭巴士，一般車加紀念來回券共4,880日圓，比觀光巴士貴，但在哪裡待多久可以自己決定；冬天去：沒有這兩種，就搭路線巴士",
+          "sourceUrl": "https://www.north-hokkaido.com/feature/detail_89.html",
+          "sourceTitle": "レンタサイクルで稚内の大自然を感じよう！｜稚内観光協会",
+          "sourceQuote": "1日利用 一般車 2,000円；記念往復乗車券 2,880円；稚内Aコース 3,600円、Bコース 3,900円（2026年）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "2,000＋2,880＝4,880，比 A 線 3,600、B 線 3,900（2026年）都貴，對。"
+        },
+        {
+          "claimId": "C66",
+          "articleExcerpt": "H2：稚內的路線巴士怎麼搭，一天怎麼排？",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "（結構）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第10輪改名，成為第6節。"
+        },
+        {
+          "claimId": "C67",
+          "articleExcerpt": "往宗谷岬的巴士一年到頭時刻都一樣，野寒布岬跟童夢的巴士夏天跟冬天只差幾分鐘，下面的表跟排法用的是冬季時刻。1月1日市內路線巴士全部停駛，往宗谷岬的天北宗谷岬線跟機場巴士照開",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_0405.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年4月5日改正｜宗谷バス",
+          "sourceQuote": "夏季（4/5改正）平日：ノシャップ行 45 本中路線番号17・22 の 6 本は駅前止まり → 39 本到ノシャップ；土日祝 37 本；冬季（12/1改正）平日 39、土日祝 37。間隔 夏 10～23 分、冬 10～30 分；末班回程 夏 平日 20:34・土日祝 20:40，冬 20:34・20:49。童夢 夏 平日 12・土日祝 11、冬 12・11。天北宗谷岬線のみ平日・休日問わず通年ダイヤ（稚内エリア頁）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改寫。「一年到頭時刻都一樣」：天北宗谷岬線不分平日假日、全年同一份（稚内エリア頁）。「只差幾分鐘」：夏冬到野寒布岬班數相同（平日 39、假日 37），各班差幾分鐘（如 9:20／9:24），末班回程平日都是 20:34、假日 20:40／20:49；童夢班數相同，末班平日都是 20:28。夏季班距較密（10～23 分對 10～30 分）這點這句沒提，不構成錯。1/1 那句從第6節最後搬來。"
+        },
+        {
+          "claimId": "C68",
+          "articleExcerpt": "往宗谷岬的巴士一天只有4個來回，搭9:30或13:30的車去、待一下再搭回來，一趟下來要花2個半小時到將近3個小時，所以先把這一趟定下來，其他地方往空檔塞",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "9:30 → 宗谷岬 10:20、11:04 → 駅前 12:04（2 小時 34 分）；13:30 → 14:20、15:20 → 16:18（2 小時 48 分）；16:12 → 17:02、19:16 → 20:16（4 小時 4 分）；19:30 → 20:20 後當天沒有回程",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪移到 H3「野寒布岬、宗谷岬一天怎麼排？」底下，條件還在。"
+        },
+        {
+          "claimId": "C69",
+          "articleExcerpt": "野寒布岬平日大約每10到30分鐘一班，稚內溫泉童夢（稚内温泉童夢）平日一天12班，比較好排",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "市内線（潮見５～駅前ターミナル～ノシャップ）○始発から終発までは10分～30分間隔で運行（平日面）；稚内温泉前行き 平日 7:19…20:01 共 12 班、土日祝 7:11…19:36 共 11 班",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改「比較好排」：和宗谷岬一天 4 個來回比，對。"
+        },
+        {
+          "claimId": "C70",
+          "articleExcerpt": "H3：稚內的巴士在哪搭、末班幾點？；去野寒布岬、童夢跟宗谷岬都從站前巴士總站出發，乘車處不一樣",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "宗谷岬：「稚内駅前ターミナル」の「１番のりば」；野寒布岬、稚内温泉前：駅前ターミナル②（市内線、定期バス時刻表）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新寫。對；野寒布岬和童夢都在 2 號、宗谷岬在 1 號，「乘車處不一樣」指宗谷岬和另外兩處不同，下面表格寫清楚了。"
+        },
+        {
+          "claimId": "C71",
+          "articleExcerpt": "表頭：到了稚內怎麼去（宗谷巴士2026年12月1日起的冬季時刻，2026年11月30日查）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "2026年12月1日改正",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C72",
+          "articleExcerpt": "表 野寒布岬｜2號乘車處搭市內線，13分鐘｜250日圓｜平日20:34、假日20:49",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "駅前ターミナル② 9:24 → ノシャップ 9:37；ノシャップ 末班 平日 20:34（駅前 20:45）、土日祝 20:49（21:00）；市內線任兩站 250",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "列名拿掉原名（原名第一次出現改在自行車段）。"
+        },
+        {
+          "claimId": "C73",
+          "articleExcerpt": "表 童夢｜2號乘車處搭富士見線或坂之下線，17分鐘｜330日圓｜平日20:28、假日20:43",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "駅前ターミナル② 7:19 → 稚内温泉前 7:36；稚内温泉前 末班 平日 20:28、土日祝 20:43；坂の下線運賃表 稚内駅前ターミナル→富士見5丁目 330（指定停留所 稚内温泉前）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪列名縮成「童夢」，原名在第5節第二段第一次出現。數字不變。"
+        },
+        {
+          "claimId": "C74",
+          "articleExcerpt": "表 宗谷岬｜1號乘車處搭天北宗谷岬線，50分鐘｜1,600日圓｜每天19:16",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "「１番のりば」…所要時間は約50分／片道1,600円；宗谷岬 19:16 發（天北宗谷岬線時刻表，平日休日同一份）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "「每天」：天北宗谷岬線不分平日假日，1/1 也照開，對。"
+        },
+        {
+          "claimId": "C75",
+          "articleExcerpt": "H3：野寒布岬、宗谷岬一天怎麼排？；平日上午先去野寒布岬，下午去宗谷岬；第1步9:24→9:37（週六日跟假日是9:15開、9:28到）；第2步11:19→11:33（週六日跟假日是11:22開、11:35到）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "平日 9:24→9:37、ノシャップ 11:19→駅前 11:33；土日祝 9:15→9:28、11:22→11:35",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪 H3 底下多了宗谷岬那段（見上一條），步驟不變。"
+        },
+        {
+          "claimId": "C76",
+          "articleExcerpt": "第3、4步：13:30在1號乘車處搭天北宗谷岬線，14:20到宗谷岬；15:20從宗谷岬搭回來，16:18回到站前，錯過這班就要等到19:16的末班",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "13:30 → 宗谷岬 14:20；宗谷岬 15:20 → 稚内駅前ターミナル 16:18；宗谷岬發 7:21、11:04、15:20、19:16（19:16 是末班）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪加「錯過這班就要等到19:16的末班」，對。"
+        },
+        {
+          "claimId": "C77",
+          "articleExcerpt": "看更多：宗谷岬交通｜巴士班次與末班、計程車與自駕",
+          "sourceUrl": "https://offpathnotes.com/places/cape-soya/transport/",
+          "sourceTitle": "宗谷岬交通（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內到宗谷岬巴士的班次與末班」「稚內宗谷岬交通的其他方式，計程車與自駕」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第2節那一行已刪，全頁剩這一行。"
+        },
+        {
+          "claimId": "C78",
+          "articleExcerpt": "夏天：照同樣的排法就好。7月的野寒布岬19點多才日落，看完夕陽還搭得上晚上8點半左右的末班",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_0405.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年4月5日改正｜宗谷バス",
+          "sourceQuote": "夏季平日 駅前② 9:20 → ノシャップ 9:34、ノシャップ 11:19 → 駅前 11:32；末班回程 平日 20:34、土日祝 20:40；ノシャップ岬 日の入り 7月 19:25～19:04（detail_1082）；天北宗谷岬線 13:30／15:20 夏冬相同",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪「往野寒布岬的車時刻差幾分鐘」，改由第6節開頭「夏天跟冬天只差幾分鐘」交代；夏季去程 9:20（冬季 9:24）。"
+        },
+        {
+          "claimId": "C79",
+          "articleExcerpt": "12月想看夕陽：野寒布岬不到16點就日落，順序要反過來。平日上午9:30搭天北宗谷岬線去宗谷岬，11:04搭回來，傍晚再從站前搭15:22的市內線，15:35就到野寒布岬",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "ノシャップ岬 日の入り 12月 15:51～15:59（觀光協會 detail_1082）；天北宗谷岬線 9:30 → 宗谷岬 10:20、宗谷岬 11:04 → 駅前 12:04；市内線平日 駅前ターミナル② 15:22 → ノシャップ 15:35；平日ノシャップ發（往站前）15:39、16:00、16:19、16:39、16:59、17:19、17:39、18:09",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，「平日」條件還在。"
+        },
+        {
+          "claimId": "C80",
+          "articleExcerpt": "H3：晚上泡童夢，末班車幾點？；傍晚16點以後從站前2號乘車處出發的巴士：平日 16:22、17:22、19:01／週六日跟假日 16:35、18:07、19:36；平日20:01也有一班，但到了童夢以後，回站前的末班20:28就開了，搭這班去的話回程只能叫計程車",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "平日 駅前② 16:22、17:22、19:01、20:01（20:01 → 稚内温泉前 20:16）；稚内温泉前 回程末班 20:28；土日祝 16:35、18:07、19:36",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪把 20:01 移出列點寫成段落，提醒還在。"
+        },
+        {
+          "claimId": "C81",
+          "articleExcerpt": "童夢開到22:00，末班巴士卻比關門早一個多小時就開了，泡太晚就只能叫計程車",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "稚内温泉前 末班 平日 20:28、土日祝 20:43；童夢 9:45～22:00 最終受付21:30（detail_1102）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "移到列點前，文字不變。"
+        },
+        {
+          "claimId": "C82",
+          "articleExcerpt": "不想看末班車的話，副港市場裡的港之湯走路13分鐘就到，也開到22:00",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1382.html",
+          "sourceTitle": "ヤムワッカナイ温泉 港のゆ｜稚内観光協会",
+          "sourceQuote": "稚内副港市場2階に、「ヤムワッカナイ温泉 港のゆ」…営業時間 10:00～22:00 休業日 不定休 ※臨時休館する場合もあり／JR稚内駅から…徒歩で約13分（1.1km）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "改回段落。"
+        },
+        {
+          "claimId": "C83",
+          "articleExcerpt": "往宗谷岬單程就要1,600日圓，所以要去宗谷岬的話，先看要不要買這兩種票：紀念來回券（記念往復券）跟一日券（一日乗車券）",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "片道1,600円です…記念往復乗車券（2,880円）；一日乗車券 3,300円（稚内エリア頁）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新寫，對。"
+        },
+        {
+          "claimId": "C84",
+          "articleExcerpt": "表 只去宗谷岬｜紀念來回券｜2,880日圓，比兩趟單程省320日圓",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "片道1,600円…記念往復乗車券（2,880円）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "原名移到前一句。"
+        },
+        {
+          "claimId": "C85",
+          "articleExcerpt": "表 宗谷岬加野寒布岬｜一日券｜3,300日圓，比紀念來回券加野寒布岬來回便宜80日圓；表 再加童夢｜一日券｜3,300日圓，比單買至少省440日圓",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/fare/21_wakkanai_sakanoshita-line_fare.pdf",
+          "sourceTitle": "普通旅客運賃表 坂の下線(1) 潮見5丁目(ノシャップ・坂の下経由)駅前ターミナル間｜宗谷バス",
+          "sourceQuote": "宗谷岬 片道1,600円、記念往復 2,880円；市内線 250円；一日乗車券 3,300円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改法已套用：2,880＋250×2＝3,380，一日券便宜 80；第三列照單程算省 760、照紀念來回券算省 440，「至少」成立。"
+        },
+        {
+          "claimId": "C86",
+          "articleExcerpt": "兩種票都在站前巴士總站的窗口買，窗口17:00就關，搭車那天早上先去買",
+          "sourceUrl": "http://www.soyabus.co.jp/archives/8735",
+          "sourceTitle": "営業時間変更のお知らせ | 宗谷バス",
+          "sourceQuote": "2026年12月1日(火)より 稚内駅前ターミナル 日中6:00～17:00；一日乗車券【販売場所】稚内駅前ターミナル窓口",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪改寫。窗口 12/1 起 6:00～17:00，早上 6 點就開，比市內線首班 6:38、宗谷岬首班 9:30 都早，「搭車那天早上先去買」站得住。"
+        },
+        {
+          "claimId": "C87",
+          "articleExcerpt": "2. 上車時在入口拿整理券；3. 下車照整理券上的號碼付錢",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/howto",
+          "sourceTitle": "路線バスの乗り方 | 宗谷バス",
+          "sourceQuote": "入口にある整理券をお取りください。…整理券番号と照らし合わせて運賃を確認します。…運賃表示機と整理券番号を確認して、お金と整理券を運賃箱に入れてください。",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪調順序，F81 標記對。"
+        },
+        {
+          "claimId": "C88",
+          "articleExcerpt": "稚內的路線巴士跟台灣的公車不一樣，上車不用刷卡，下車才付錢",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/howto",
+          "sourceTitle": "路線バスの乗り方 | 宗谷バス",
+          "sourceQuote": "入口にある整理券をお取りください。…整理券番号と照らし合わせて運賃を確認します；市內線運賃表「割増区間 なし」任兩站 250 円（F1044）；お支払いは現金又はPayPay（交通系IC 不可）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改法已套用：宗谷巴士只收現金或 PayPay、下車時照整理券號碼付（路線バスの乗り方）。「跟台灣的公車不一樣」是一般比較，不擋。"
+        },
+        {
+          "claimId": "C89",
+          "articleExcerpt": "1. 上車前先準備好硬幣或千圓鈔，路線巴士只收現金或PayPay，不找零，車上的兌幣機也只換千圓鈔",
+          "sourceUrl": "http://www.soyabus.co.jp/qa",
+          "sourceTitle": "よくあるご質問 | 宗谷バス",
+          "sourceQuote": "現金又は…PayPay；両替可能な紙幣は千円札のみ…硬貨または千円札のご用意",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪併成第 1 步，F79、F81、F80 標記對。"
+        },
+        {
+          "claimId": "C90",
+          "articleExcerpt": "看更多：稚內景點｜沒車怎麼去、冬天能去哪裡",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/sights/",
+          "sourceTitle": "稚內景點（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內景點沒車怎麼去？」「稚內冬天景點」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C91",
+          "articleExcerpt": "H2：冬天遇到JR停駛怎麼辦？；冬天遇到暴風雪，JR宗谷本線可能停駛大半天，所以從稚內回札幌那天，最好不要直接接回台灣的班機，行程最後多留一天。出發前一晚，也記得再看一次JR北海道的停駛公告。",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260205_HP_AS_asahikawaunkyuu.pdf",
+          "sourceTitle": "暴風雪予報に伴う旭川支社管内の運行計画について（2026年2月5日）｜JR北海道旭川支社",
+          "sourceQuote": "名寄～稚内間 始発から２１時頃まで運転見合わせ；2/4 先公告計画運休",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第13輪：結論句標記改成 [F1020]，1/28、29 例子已刪。"
+        },
+        {
+          "claimId": "C92",
+          "articleExcerpt": "2026年2月6日，名寄到稚內之間從首班車停到晚上9點左右，停駛的列車沒有安排替代交通",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260205_HP_AS_asahikawaunkyuu.pdf",
+          "sourceTitle": "暴風雪予報に伴う旭川支社管内の運行計画について（2026年2月5日）／宗谷線暴風雪予報に伴う旭川支社管内の計画運休について（2026年2月4日）",
+          "sourceQuote": "始発から２１時頃まで運転見合わせ／※運休する列車に対する代行輸送は行いません。／※２月５日 17 時現在の情報",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪刪掉 2/4、2/5 公告那句；資料來源的 2/4 公告也已刪。"
+        },
+        {
+          "claimId": "C93",
+          "articleExcerpt": "看更多：稚內天氣｜各月氣溫、強風與冬天穿著",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/weather/",
+          "sourceTitle": "稚內天氣（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內各月氣溫」「稚內一年到頭都在吹的強風」「稚內冬天要穿什麼？」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第6輪新說明。三件事都是該頁 H2。"
+        },
+        {
+          "claimId": "C94",
+          "articleExcerpt": "延伸資料四條",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
+          "sourceTitle": "（四個網址）",
+          "sourceQuote": "都回 200",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C95",
+          "articleExcerpt": "資料來源說明與清單（51條）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "51 條都回 200",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "刪掉ニッポンレンタカー、トヨタレンタカー兩條（F1047、F1048 已不用）；其餘 51 條逐條對過事實標記都用得到，沒有漏列。"
+        }
+      ],
+      "summary": {
+        "verified": 95,
+        "incorrect": 0,
+        "unsupported": 0,
+        "outdated": 0,
+        "unreachable": 0,
+        "not-stated": 0
+      },
+      "statusSummary": {
+        "verified": 95,
+        "needs_fix": 0,
+        "unverifiable": 0,
+        "unreachable": 0
+      },
+      "round15Followup": {
+        "票的表第二列": "fixed",
+        "付錢情境句": "fixed"
+      },
+      "result": "verified"
+    },
+    {
+      "schemaVersion": 1,
+      "articleId": "wakkanai-transport",
+      "articleSha256": "f8b07bda5c11b9a42428e4e2a71cddd9383119ff47d4355fe533a8986534a0aa",
+      "checker": "事實查核 agent（Claude Opus 5.5 子代理，非作者、非研究者；第17輪：對 before-round9-draft-tagged.md diff，21處寫全名、補主語、改小標題逐處比對，重開觀光協會童夢、港之湯兩頁）",
+      "checkedAt": "2026-12-01",
+      "round": 17,
+      "claims": [
+        {
+          "claimId": "C1",
+          "articleExcerpt": "H1／seoTitle：稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "第1～4節回答札幌（與旭川、東京、新千歲）到稚內；第5節回答到了不開車怎麼移動",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第8輪新標題，正文有回應。旭川從標題拿掉，正文仍有，不算錯。"
+        },
+        {
+          "claimId": "C2",
+          "articleExcerpt": "seoDescription：札幌直達稚內的特急一天只有早上7:30一班，回札幌最晚17:44。到了稚內不開車，夏天可以騎自行車、搭定期觀光巴士，冬天靠路線巴士，一天怎麼排一次看完。",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会（Bókun 預約頁）",
+          "sourceQuote": "自行車 5月～10月下旬；定期観光バス 夏季限定；第6節路線巴士與排法",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第10輪改寫，正文第5、6節都有。"
+        },
+        {
+          "claimId": "C3",
+          "articleExcerpt": "摘要：回札幌的特急最晚是傍晚17:44，錯過就得在稚內多住一晚。",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2891",
+          "sourceTitle": "時刻表（宗谷本線(稚内―名寄―旭川) 上り）｜JR北海道",
+          "sourceQuote": "52D 17:44；夜行便 2026/12/1～2027/3/19 休止",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第8輪改寫，12～2 月成立。"
+        },
+        {
+          "claimId": "C4",
+          "articleExcerpt": "摘要：到了稚內不開車的話，5月到10月下旬可以租自行車騎去野寒布岬，冬天就只剩走路、路線巴士跟計程車，往宗谷岬的巴士一天只有4個來回。",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会（Bókun 預約頁）",
+          "sourceQuote": "天北宗谷岬線 4 往復；自行車【期間】5月1日～10月下旬；野寒布岬 約20分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪改寫，對。"
+        },
+        {
+          "claimId": "C5",
+          "articleExcerpt": "開頭：稚內在北海道的北端，有日本最北端的車站，站前立著「日本最北端的線路」紀念碑[F927,F1036]",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1069.html",
+          "sourceTitle": "キタカラ（KITAcolor）｜稚内観光協会",
+          "sourceQuote": "日本最北端の駅「稚内駅」の駅前にあるモニュメント／北海道で114番目に誕生した日本最北の道の駅",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪補了 F1036（日本最北的道之驛），「北端」有依據。"
+        },
+        {
+          "claimId": "C6",
+          "articleExcerpt": "開頭：出站走5分鐘就到北防波堤穹頂。要去宗谷岬、搭船上利尻島跟禮文島的人，也都從這裡出發。",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1075.html",
+          "sourceTitle": "稚内港北防波堤ドーム｜稚内観光協会",
+          "sourceQuote": "●徒歩：JR稚内駅から約5分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C7",
+          "articleExcerpt": "開頭：從札幌直達稚內的特急，一天只有早上7:30這一班，要坐5小時12分，比從台北搭高鐵到左營來回一趟還久",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "7:30→12:42 5 時間 12 分；高鐵團體優惠車次表 台北→左營 1:59～2:14",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C8",
+          "articleExcerpt": "開頭：如果想當天來回，在稚內只能待5小時左右，所以多半會住一晚。",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2891",
+          "sourceTitle": "時刻表（宗谷本線(稚内―名寄―旭川) 上り）｜JR北海道",
+          "sourceQuote": "12:42 到、17:44 開",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "刪了後半句。"
+        },
+        {
+          "claimId": "C9",
+          "articleExcerpt": "第1節：從札幌出發的話，JR特急最好排，想省錢就搭高速巴士，從東京或新千歲過來的人可以搭飛機。",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "判斷句",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "拿掉「不開車的人」。"
+        },
+        {
+          "claimId": "C10",
+          "articleExcerpt": "選擇表 表頭：各種走法（JR是2026年12月到2027年2月的班次，2026年11月30日查）",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261022_KO_2026winter.pdf",
+          "sourceTitle": "特急列車の運転計画について（12～２月分）｜JR北海道",
+          "sourceQuote": "サロベツ 12/1-31,1/1-31,2/1-28",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C11",
+          "articleExcerpt": "選擇表 札幌｜JR特急｜5小時12分到5小時25分｜11,420日圓｜3班，直達只有1班",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "5:12／5:25／5:17；11,420 円；直達只有 7:30",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C12",
+          "articleExcerpt": "選擇表 旭川｜JR特急｜3小時41分到3小時50分｜9,220日圓｜3班",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%97%AD%E5%B7%9D&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "旭川→稚内 乗換案内｜JR北海道",
+          "sourceQuote": "3:42／3:50／3:41；9,220 円；9:00、13:35、20:06",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C13",
+          "articleExcerpt": "選擇表 札幌｜高速巴士｜5小時50分｜6,700日圓（網路折扣6,030日圓）｜白天5班",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "101便 7：40 ⇒ 13：30；大人 6,700円；6,030円；101～109便",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C14",
+          "articleExcerpt": "選擇表 東京羽田｜飛機｜1小時50分｜1班；新千歲機場｜飛機｜1小時｜2班",
+          "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
+          "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA（2/1～3/27 版相同）",
+          "sourceQuote": "NH0571 10:40→12:30；NH4841 10:15→11:15、NH4843 15:30→16:30",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "逐格重對。"
+        },
+        {
+          "claimId": "C15",
+          "articleExcerpt": "選擇表 飛機兩列「大人單程」格：—",
+          "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
+          "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA",
+          "sourceQuote": "（格子留空，沒有事實主張；表後「飛機要先買機票」）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第4輪 C15 照改法 (b) 改回「—」。"
+        },
+        {
+          "claimId": "C16",
+          "articleExcerpt": "搭直達的JR中午就到稚內，下午還來得及去宗谷岬",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "12:42 稚內著；13:30 稚内駅前ターミナル發",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C17",
+          "articleExcerpt": "5天的北海道鐵路周遊券出發前買是22,000日圓，光是札幌來回稚內一趟，就比分開買JR車資的22,840日圓便宜。到了車站才買要23,000日圓，反而比較貴，所以記得出發前先買。",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/railpass/index.html",
+          "sourceTitle": "What is the Hokkaido Rail Pass?｜JR北海道",
+          "sourceQuote": "Consecutive 5-day Pre-purchase ￥22,000／Purchase at station ￥23,000；unlimited rides on all JR Hokkaido Lines (except Hokkaido Shinkansen)；You can take reserved and non-reserved seats in ordinary cars on limited express trains；*When the number of reserved seats for rail pass users is limited, you may not be able to use a reserved seat depending on the train and section even if it is not occupied.",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪改寫。22,000＜22,840＜23,000，「光是來回一趟就便宜」「車站買反而比較貴」都對（23,000 比 22,840 貴 160）。驗收者問的兩件事：(1) 持周遊券可以劃宗谷號等特急普通車的指定席，不另收費；(2) 期間內 JR 北海道全線（新幹線除外）不限次數，劃位也沒有次數上限。官網唯一的限制是「給周遊券的指定席有限，即使有空位，有些班次、區間可能劃不到」；劃不到時宗谷號、Sarobetsu 號可以只拿周遊券站著搭（綠色車廂除外，F1018）。這不改變「出發前先買」的結論，不必改；想補的話可加半句「持周遊券劃特急座位不用另外付錢、次數不限，只是給周遊券的座位有限，客滿時宗谷號可以站著搭」。"
+        },
+        {
+          "claimId": "C18",
+          "articleExcerpt": "冬季（11月到4月下旬，照2026年的船班），巴士接不上下午往利尻島、禮文島的船，想當天上島要搭7:30的直達特急",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "1/1～4/27、11/1～12/31：稚內→鴛泊 14:00、→香深 14:10；2等 40 分前；巴士 13:30 到；JR 12:42 到稚內、渡輪站走 15 分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪改成「照2026年的船班」，標法清楚。7:30 直達的時刻確認到 2027-02-28，3、4 月看 JR 3 月時刻改正，在「照2026年」的前提下可接受。"
+        },
+        {
+          "claimId": "C19",
+          "articleExcerpt": "H2：札幌、旭川到稚內的JR特急，去程跟回程怎麼搭？",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "（結構）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C20",
+          "articleExcerpt": "除了7:30的直達車，其他班次都要在旭川轉特急Sarobetsu號，轉車的時候不出剪票口，車資跟直達一樣",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
+          "sourceTitle": "時刻表（宗谷本線 下り）｜JR北海道",
+          "sourceQuote": "旭川駅で改札を出ないで特急列車どうしを乗り継ぐ場合に限り、通しの料金",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C21",
+          "articleExcerpt": "H3：札幌到稚內的JR，怎麼劃位、在哪領票？；特急每個座位都是指定席，所以出發前要先劃位；1. 人在台灣的話，用海外訂位網站JR-EAST Train Reservation訂，JR北海道的宗谷號跟Sarobetsu號也訂得到",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html",
+          "sourceTitle": "Train Reservation | Rail Passes & Tickets | JR北海道",
+          "sourceQuote": "Limited express trains (Hokuto, Suzuran, Ozora, Tokachi, Lilac, Kamui, Okhotsk, Soya, Sarobetsu)／*Among the JR-EAST Train Reservation services, only the information related to JR Hokkaido is mentioned here.",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改成 H3 加編號步驟，內容不變。"
+        },
+        {
+          "claimId": "C22",
+          "articleExcerpt": "JR第1步：特急每個座位都是指定席；乘車日1個月前的日本時間10:00開賣，也就是台灣時間9:00；買好的票上車前要到車站的指定席售票機領；兌換券要在乘車日前兩天的23:50前劃好位，前一天的21:00前把票領出來",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/global/english/ticket/reservation/index.html",
+          "sourceTitle": "Train Reservation | Rail Passes & Tickets | JR北海道",
+          "sourceQuote": "10 am (JST) one month before the boarding date／Please receive the tickets you purchased and reserved before boarding.／until 11:50 pm (JST) on the two days before the boarding date／by 9 pm (JST) on the day before",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪只斷句。"
+        },
+        {
+          "claimId": "C23",
+          "articleExcerpt": "H3：札幌、旭川到稚內，去程跟回程搭哪一班？；去程跟回程各有三班可以挑，時刻在下面的表；1. 去程最省事的是7:30的直達車",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
+          "sourceTitle": "時刻表（宗谷本線 下り）｜JR北海道",
+          "sourceQuote": "去：7:30、12:00、18:30；回：6:36、13:01、17:44（2026年12月～2027年2月，サロベツ3・4号 12/1-2/28 毎日）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新寫「去程跟回程各有三班可以挑」：12～2 月去回各 3 班，對；表頭已標 2026年12月到2027年2月。"
+        },
+        {
+          "claimId": "C24",
+          "articleExcerpt": "JR第2步：12:00出發要在旭川轉車，傍晚才到。18:30那班半夜才到，要先跟旅館講好晚到",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "12:00→17:25；18:30→23:47；３号 旭川 20:06 稚内 23:47 12/1-31, 1/1-31, 2/1-28",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪刪掉「在2026年12月到2027年2月每天都有開」。風險低：這班列在表頭標「2026年12月到2027年2月」的 JR 時刻表與選擇表（表前也標期間）裡，讀者看得到適用期間；3 月以後要看 JR 下一份運轉計畫（gaps 已記）。"
+        },
+        {
+          "claimId": "C25",
+          "articleExcerpt": "JR第3步：回程最省事的是傍晚17:44的特急宗谷號，直達札幌。早上6:36跟下午13:01的車要在旭川轉車",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E7%A8%9A%E5%86%85&arv_node=%E6%9C%AD%E5%B9%8C&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "稚内→札幌 乗換案内｜JR北海道",
+          "sourceQuote": "17:44→22:56 直達；6:36、13:01 經旭川；４号 稚内 13:01 12/1-31,1/1-31,2/1-28",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪刪掉 13:01 的期間，理由同 18:30。"
+        },
+        {
+          "claimId": "C26",
+          "articleExcerpt": "JR第3步：從島上回來想接17:44的話，照2026年冬季的船班，只有早上到港的船（利尻島10:45、禮文島10:55）趕得上，下午的船19:00以後才到",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "冬季 鴛泊→稚內 09:05～10:45、17:30～19:10；香深→稚內 09:00～10:55、17:05～19:00",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪標了年份。"
+        },
+        {
+          "claimId": "C27",
+          "articleExcerpt": "JR第4步：17:44是當天最後一班回札幌的車，錯過就只能在稚內住一晚，隔天6:36再走。JR稚內站的窗口跟指定席售票機只開到17:45，早上6:10才開，車站也沒有能刷IC卡的剪票口。所以最好先在網路上劃好位，到了稚內以後，趁窗口跟售票機還開著，先把紙本車票領出來。",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/network/station/station.html#4515",
+          "sourceTitle": "駅の情報検索（時刻表・バリアフリー）｜JR北海道（station.csv 稚内 4515）",
+          "sourceQuote": "みどりの窓口 6：10～17：45；指定席券売機の稼働時間 6：10～17：45；Kitaca対応改札機 ×；52D 17:44 最終",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪斷句、補「到了稚內以後」，事實不變。"
+        },
+        {
+          "claimId": "C28",
+          "articleExcerpt": "看更多：稚內住宿｜住站前還是南稚內、搭早班船住哪裡",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/stay/",
+          "sourceTitle": "稚內住宿（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內住宿要住稚內站前還是南稚內？」「稚內搭早班渡輪要住哪裡？」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第6輪新說明。2026-11-30 打開線上頁，兩件事都是該頁 H2。說明含頓號 16 字、不含標點 15 字。"
+        },
+        {
+          "claimId": "C29",
+          "articleExcerpt": "JR去回時刻表（6列）",
+          "sourceUrl": "https://jrhokkaidonorikae.com/pc/cgi/result.cgi?search_target=route&search_way=time&sum_target=7&faretype=2&jr=on&privately=on&dep_node=%E6%9C%AD%E5%B9%8C&arv_node=%E7%A8%9A%E5%86%85&via_node01=&via_node02=&via_node03=&year=2026&month=12&day=10&hour=06&minute=00&search_type=departure&sort=time&max_route=5&sprexprs=on&utrexprs=on&exprs=on&slputr=on&slpexprs=on&sprnozomi=on&transfer=normal",
+          "sourceTitle": "札幌→稚内 乗換案内｜JR北海道（2026-12-10 出發查詢）",
+          "sourceQuote": "7:30→(9:00)→12:42；12:00→13:25/13:35→17:25；18:30→19:55/20:06→23:47；6:36→10:19/10:30→11:55；13:01→16:45/17:00→18:25；17:44→(21:26)→22:56",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C30",
+          "articleExcerpt": "從旭川出發的話，搭9:00去、17:44回的宗谷號，當天就回得到旭川",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2891",
+          "sourceTitle": "時刻表（宗谷本線(稚内―名寄―旭川) 上り）｜JR北海道",
+          "sourceQuote": "51D 旭川 900；52D 旭川 2126",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C31",
+          "articleExcerpt": "H3：札幌當天來回，能順便去宗谷岬嗎？；12:42到站以後接13:30的巴士，搭15:20的車回來，還趕得上17:44的特急，只是在岬上只有大約1小時",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "13:30→14:20 宗谷岬；15:20→16:18 稚内駅前ターミナル",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改寫，時刻不變（14:20 到、15:20 開＝1 小時；16:18 回站前）。"
+        },
+        {
+          "claimId": "C32",
+          "articleExcerpt": "H2：札幌到稚內的高速巴士，去程跟回程怎麼搭？；高速巴士叫稚內號（わっかない号），全是對號座",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "101～109便；完全予約制・全席指定席",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪縮短，拿掉「白天從札幌開5班」（表上有）。"
+        },
+        {
+          "claimId": "C33",
+          "articleExcerpt": "H3：高速巴士稚內號怎麼訂、在哪裡上車？；高速巴士是完全預約制，所以出發前要先訂位；1. e路通繁中頁、刷信用卡、電子車票給司機看；網路折扣只有部分座位、訂了不能改；2. 札幌只有大通巴士中心1樓上車",
+          "sourceUrl": "https://japanbusonline.com/zh-tw/FAQ",
+          "sourceTitle": "常見問題｜日本巴士e路通",
+          "sourceQuote": "我們接受信用卡付款…／請出示您的電子車票…；可訂 11/30～01/30；発地 全便、大通バスセンター（1階）のみ",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪加 H3 與情境句（F63「完全予約制」），刪「約兩個月內」，其餘不變。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C34",
+          "articleExcerpt": "H3：札幌搭高速巴士到稚內，要當天上島搭哪一班？；要當天搭船去利尻島或禮文島的話，要看高速巴士幾點到稚內的渡輪站，時刻在下面的表；1. 要當天搭船上島，就搭7:40那班，13:30到渡輪站。照2026年的船班，4月底到10月來得及搭下午的船。冬季就不行了…兩邊都來不及。",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "4/28～5/31・10月 →鴛泊 14:30、→香深 14:45；6/1～9/30 →香深 14:50、→鴛泊 16:40；冬季 14:00、14:10；2等 40 分前",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪「去程早上兩班到渡輪站，下午三班到站前巴士總站」（表上有下車地點），「照2026年的船班」條件還在。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C35",
+          "articleExcerpt": "巴士第3步：冬季想當天上島的話，可以改搭7:30的直達特急，12:42到站以後走15分鐘到渡輪站，趕得上辦手續。不然就先在稚內住一晚，搭隔天早上往禮文島6:35、往利尻島6:55的船。",
+          "sourceUrl": "https://heartlandferry.jp/timetable/",
+          "sourceTitle": "時刻表 日本語(稚内-鴛泊) | ハートランドフェリー（2026年1月1日～12月31日）",
+          "sourceQuote": "冬季 稚內→香深 06:35、稚內→鴛泊 06:55（2026 年）；JR 12:42 稚內著；JR稚内駅より徒歩約15分；2等 40 分前（13:20／13:30）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪寫明 6:35 往禮文島、6:55 往利尻島，和 F3、F7 一致；12:42＋15 分＝12:57，早於 13:20／13:30。"
+        },
+        {
+          "claimId": "C36",
+          "articleExcerpt": "巴士第2、3步：從島上回來訂渡輪站開的三班；2026年12月到2027年3月中旬沒有23:00的夜班，回札幌最晚就是渡輪站16:40開的那班",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "6.8.10便はフェリーターミナル発；夜行便 2026/12/1～2027/3/19 休止；駅前ターミナル 日中6:00～17:00（12/1～）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪站前窗口 17:00 那半句，剩下的不變。"
+        },
+        {
+          "claimId": "C37",
+          "articleExcerpt": "巴士表（新格式，10列，欄名「去／回｜出發｜到達」）",
+          "sourceUrl": "http://www.soyabus.co.jp/highway/wakkanai-hamanasu",
+          "sourceTitle": "わっかない号（稚内～札幌） | 宗谷バス株式会社",
+          "sourceQuote": "101便 7：40⇒13：30、103便 10：30⇒16：20（フェリーターミナル着）；105/107/109便 13:00⇒18:50、15:00⇒20:50、17:00⇒22:50（駅前バスターミナル着）；2便 6：30⇒12：20、4便 8：30⇒14：20（駅前発）；6/8/10便 11：30⇒17：20、13：00⇒18：50、16：40⇒22：30（フェリーターミナル発）；到着時刻は大通バスセンター",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第5輪欄名「開車」改「出發」，內容不變，逐格對過。"
+        },
+        {
+          "claimId": "C38",
+          "articleExcerpt": "H3：稚內機場的巴士怎麼搭、怎麼付錢？；飛稚內的是ANA的班機，羽田10:40起飛，新千歲10:15跟15:30起飛，要先訂機票",
+          "sourceUrl": "https://www.ana.co.jp/guide/plan/airinfo/dom-timetable/pdf/timetable_hokkaido_20261025_20270131.pdf",
+          "sourceTitle": "国内線時刻表 2026/10/25~2027/1/31｜ANA（2/1～3/27 版相同）",
+          "sourceQuote": "東京（羽田）→稚内 NH0571 10:40 12:30；札幌（新千歳）→稚内 NH4841 10:15 11:15、NH4843 15:30 16:30（2027/2/1～3/27 版相同）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改成段落。"
+        },
+        {
+          "claimId": "C39",
+          "articleExcerpt": "飛機第2步：機場巴士約30分到站前、35分到渡輪站；等行李才開；800日圓、現金或PayPay、不收信用卡跟IC卡、機場沒有售票機",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
+          "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
+          "sourceQuote": "11:25→11:55→12:00；乗務員がお客様の荷物受け取り状況を確認してから出発；現金 または PayPay",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改成段落，內容不變。"
+        },
+        {
+          "claimId": "C40",
+          "articleExcerpt": "H3：到了稚內機場，要接船或租車怎麼辦？；1. 機場巴士不會配合開船的時間。羽田班機接的那班巴士13:20到渡輪站，2026年冬季往利尻島的船卻是14:00開…所以很趕。怕趕不上的話，落地後直接搭計程車去渡輪站，大約30分鐘、5,000日圓左右",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
+          "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
+          "sourceQuote": "フェリーターミナル 到着 13:20；稚內→鴛泊 14:00（2026 冬季）；2等 40 分前；稚内空港よりタクシーで約30分 (約5,000円)",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪移到新 H3，「2026年冬季」條件還在。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C41",
+          "articleExcerpt": "2. 要開車的話，稚內機場裡有租車櫃台，當天也租得到，不過各家17:00前後就打烊。搭16:30落地的新千歲班機的話，只剩半小時，最好先訂好車",
+          "sourceUrl": "https://www.hokkaido-airports.com/ja/wakkanai/access/",
+          "sourceTitle": "交通アクセス｜稚内空港",
+          "sourceQuote": "受付カウンターは、ターミナルビル1階の到着ロビー総合案内所となり／当日使用も受付しています／営業時間 10:00〜17:00、9:00～17:00 等；ニッポンレンタカー稚内駅前 2026年11月1日～12月30日 08:30～18:00、1月2日～3月31日 08:30～18:00；トヨタ稚内店 9:00～18:00(11/1～12/30、1/5～3/31)",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪掉站前租車半句（來源也刪了），H3「到了機場，要接船或租車怎麼辦？」底下的兩點都對得上標題。"
+        },
+        {
+          "claimId": "C42",
+          "articleExcerpt": "機場巴士表（新格式，6列）：去 新千歲11:15落地｜機場11:25→站前巴士總站11:55→渡輪站12:00 …；回 新千歲11:45起飛｜渡輪站10:20→站前巴士總站10:25→機場10:55 …",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/airport/Airport_2026_1025-2027_0131_02.pdf",
+          "sourceTitle": "稚内空港連絡バス 時刻表 2026年10月25日～2027年1月31日まで｜宗谷バス",
+          "sourceQuote": "NH4841 11:25/11:55/12:00；NH0571 12:45/13:15/13:20；NH4843 16:40/17:10/17:15；NH4842 10:20/10:25/10:55；NH0572 11:35/11:40/12:10；NH4844 15:40/15:45/16:15",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新格式逐格重對，6 列箭頭方向和時刻全對；表頭期間對。 第9輪提醒：第5節「機場巴士不能從車站搭到渡輪站」刪掉後，全頁只剩這張表，表上往市區的車寫「機場→站前巴士總站→渡輪站」，讀者可能以為能在站前上車去渡輪站。官方寫往市區的車「空港以外の停留所では乗車できません」。建議在第4節第2步或表頭補半句「往市區的機場巴士只能在機場上車」（F909、F73），非必改（正文沒有寫錯的句子）。"
+        },
+        {
+          "claimId": "C43",
+          "articleExcerpt": "H2：到了稚內不開車，可以怎麼移動？",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "（結構）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C44",
+          "articleExcerpt": "JR稚內站、站前巴士總站和商店都在同一棟KITAcolor（キタカラ）裡，下了火車就能直接轉搭巴士",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1069.html",
+          "sourceTitle": "キタカラ（KITAcolor）｜稚内観光協会",
+          "sourceQuote": "物販・飲食店舗やJR稚内駅、バスターミナルが併設",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "從第6節搬來。"
+        },
+        {
+          "claimId": "C45",
+          "articleExcerpt": "夏天跟冬天能用的方式差很多，5月到9月多了自行車跟定期觀光巴士，冬天就只剩走路、路線巴士跟計程車",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "【期間】5月1日～10月下旬；定期観光バス 5月3日～5月5日、5月20日～9月30日（夏季限定）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪只調語句。"
+        },
+        {
+          "claimId": "C46",
+          "articleExcerpt": "表 走路｜副港市場、溫泉港之湯、渡輪站｜全年｜免費",
+          "sourceUrl": "https://heartlandferry.jp/rishiri/",
+          "sourceTitle": "アクセス・乗り場案内（利尻島） | ハートランドフェリー",
+          "sourceQuote": "JR稚内駅より徒歩約15分；港のゆ 徒歩で約13分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C47",
+          "articleExcerpt": "表 路線巴士｜野寒布岬、稚內溫泉童夢、宗谷岬｜全年｜250到1,600日圓",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "ノシャップ 250；稚内温泉前 330；宗谷岬 1,600",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C48",
+          "articleExcerpt": "表 自行車｜稚內公園、野寒布岬｜每年5月到10月下旬｜一天2,000日圓起",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "【期間】5月1日～10月下旬；1日利用 一般車 2,000円、電動 3,000円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪改法已套用。"
+        },
+        {
+          "claimId": "C49",
+          "articleExcerpt": "表 定期觀光巴士｜稚內公園、野寒布岬、宗谷岬｜5月到9月，要預約｜3,600日圓起（2026年）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "2026年5月3日～5月5日、5月20日～9月30日まで；稚内Aコース 大人3,600円、稚内Bコース 大人3,900円；定期観光バスは予約制です",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪改法已套用。表格「什麼時候有」一欄看得出 10 月只剩自行車；5 月上半的空檔（2026 年自行車 5/11 起、觀光巴士 5/6～5/19 停）用月份概略寫，不擋。"
+        },
+        {
+          "claimId": "C50",
+          "articleExcerpt": "表 計程車｜末班巴士以後、趕船｜全年｜起跳700到750日圓",
+          "sourceUrl": "https://wwwtb.mlit.go.jp/hokkaido/content/000362037.pdf",
+          "sourceTitle": "一般乗用旅客自動車運送事業（タクシー）の自動認可運賃等について｜北海道運輸局",
+          "sourceQuote": "旭川地区 稚内圏 ③ 普通車 上限運賃1.31km 750 円 … 下限運賃1.31km 700 円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "同上一輪判斷。"
+        },
+        {
+          "claimId": "C51",
+          "articleExcerpt": "車站附近的北防波堤穹頂、副港市場跟渡輪站都走得到。從車站走過去，北防波堤穹頂大約5分鐘，副港市場跟裡面的溫泉港之湯大約13分鐘，渡輪站15分鐘",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1075.html",
+          "sourceTitle": "稚内港北防波堤ドーム｜稚内観光協会（另見 港のゆ detail_1382、Heartland 利尻島頁）",
+          "sourceQuote": "●徒歩：JR稚内駅から約5分（ドーム）；徒歩で約13分（港のゆ）；JR稚内駅より徒歩約15分（Heartland）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪 C53 已照改法改。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C52",
+          "articleExcerpt": "行李多的話，搭計程車到渡輪站大約2分鐘、720日圓左右",
+          "sourceUrl": "https://heartlandferry.jp/rishiri/",
+          "sourceTitle": "アクセス・乗り場案内（利尻島） | ハートランドフェリー",
+          "sourceQuote": "JR稚内駅よりタクシーで約2分 (約720円)／JR稚内駅より徒歩約15分；港のゆ 徒歩で約13分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪拆句。"
+        },
+        {
+          "claimId": "C53",
+          "articleExcerpt": "看更多：稚內到利尻島、禮文島渡輪｜各季節船班、票價與網路訂票",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/ferry/",
+          "sourceTitle": "稚內到利尻島、禮文島渡輪（offpathnotes.com 線上頁）",
+          "sourceQuote": "（連結行，未改）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C54",
+          "articleExcerpt": "5月到10月下旬天氣好的話，不想配合巴士班次的人可以租自行車，在哪裡待多久都自己決定",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "【期間】5月1日～10月下旬（気象状況により変動あり）；悪天候等による…催行中止",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改寫。「在哪裡待多久都自己決定」在 9:30～17:00 的出租時間內成立，不擋。"
+        },
+        {
+          "claimId": "C55",
+          "articleExcerpt": "自行車列點：在哪借 JR稚內站裡KITAcolor1樓的觀光案內所／時間 9:30開始借，當天17:00前要還／價錢 一般車一天2,000日圓，電動車一天3,000日圓／要帶 護照／付款 可以刷卡或用交通IC卡／想確定借得到 前一天17:00前在觀光協會官網預約",
+          "sourceUrl": "https://www.north-hokkaido.com/feature/detail_89.html",
+          "sourceTitle": "レンタサイクルで稚内の大自然を感じよう！｜稚内観光協会",
+          "sourceQuote": "キタカラ１Fにある「稚内観光案内所」（貸出時間：9:30～17:00）；1日利用 3,000円／2,000円；身分証明書のご提示；現金／クレジットカード／コード決済／交通系IC；前日17時までにお申込み",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改「想確定借得到」，對（線上預約前一天 17:00 截止，當天到案內所借也可以）。"
+        },
+        {
+          "claimId": "C56",
+          "articleExcerpt": "從稚內站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘，沿海岸的路大多平坦，稚內公園在高台上，騎電動車比較輕鬆",
+          "sourceUrl": "https://widgets.bokun.io/online-sales/7352c18a-f0b1-423b-8471-f7ac9350918a/experience/911268",
+          "sourceTitle": "【1日利用（4時間～）】レンタサイクル（クロスバイク）前日17時まで予約OK！！！｜稚内観光協会",
+          "sourceQuote": "氷雪の門 2.1km 約10分；ノシャップ岬 5.4km 約20分／5.0km 約30分；平たんな道が多い；高台にある稚内公園；電動アシストで稚内公園へ",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪只加原名。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C57",
+          "articleExcerpt": "宗谷岬單程要兩個多小時，來回就是一整天，體力好又天氣好的人才建議騎，其他人搭巴士50分鐘就到",
+          "sourceUrl": "https://www.north-hokkaido.com/feature/wakkanai",
+          "sourceTitle": "絶景スポットやサイクリング、カーリング体験も！ 稚内をアクティブに遊び尽くそう｜稚内観光協会",
+          "sourceQuote": "片道約2時間；31Km 約2時間30分；バス約50分",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C58",
+          "articleExcerpt": "從稚內站騎到稚內公園大約10分鐘，到野寒布岬（ノシャップ岬）大約20到30分鐘…宗谷岬單程要兩個多小時…7月是一年裡風最小的月份，騎車比較舒服",
+          "sourceUrl": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=11&block_no=47401&year=&month=&day=&view=",
+          "sourceTitle": "気象庁｜過去の気象データ検索（稚内 平年値）",
+          "sourceQuote": "平均風速 7月 3.9（全年最小）、8月 4.0；平均気温 7月 17.2℃、8月 19.5℃；日最大風速≧10m/s 日數 7月 3.5、8月 3.1（view=a3）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪只加原名。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C59",
+          "articleExcerpt": "看更多：宗谷岬交通｜白色道路沒車怎麼去",
+          "sourceUrl": "https://offpathnotes.com/places/cape-soya/transport/",
+          "sourceTitle": "宗谷岬交通（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「宗谷岬白色道路沒車怎麼辦？」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "作者加回。說明對得上目標頁 H2；留不留由偏好審查決定。"
+        },
+        {
+          "claimId": "C60",
+          "articleExcerpt": "H3：稚內的定期觀光巴士，一趟能去哪些地方？；不想自己配班次的人，5月到9月可以搭定期觀光巴士，從站前巴士總站1號乘車處出發",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "稚内定期観光（稚内駅前ターミナル）… のりば①；2026年5月3日～5月5日、5月20日～9月30日まで；2022、2024 年存檔同（F1065）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪 H3 改成問句。"
+        },
+        {
+          "claimId": "C61",
+          "articleExcerpt": "A線（上午）：8:00出發，大約4小時，繞稚內公園、野寒布岬、宗谷岬，3,600日圓（2026年）；B線（下午）：14:00出發（9月是13:45），多一個百年紀念塔，3,900日圓（2026年）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "稚内Aコース 所要時間／3時間50分 8:00～11:50；稚内Bコース 所要時間／4時間15分 (5/3～8/31) 14:00～18:15、(9/1～9/30) 13:45～18:00；A：稚内公園、ノシャップ岬、宗谷岬；B：百年記念塔 加上同三處（F1070）；稚内Aコース 大人3,600円、稚内Bコース 大人3,900円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，B 線價錢 3,900 日圓（2026年）是加回的，時刻表 PDF「稚内Bコース 大人3,900円」，對。"
+        },
+        {
+          "claimId": "C62",
+          "articleExcerpt": "先訂：日本巴士e路通的繁體中文頁，跟訂高速巴士是同一個網站，付款後給司機看電子車票就可以",
+          "sourceUrl": "https://japanbusonline.com/zh-tw/CourseDetail/index/10100410010",
+          "sourceTitle": "稚內A：日本最北端和北海道歷史遺產之旅｜日本巴士e路通",
+          "sourceQuote": "稚內A：日本最北端和北海道歷史遺產之旅 … 出發日前2個月開始接受預約 … 宗谷巴士 … 3,600日圓（B 線 /10100410020 同）；FAQ：請出示您的電子車票列印本，或從行動裝置中出示",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，內容不變。"
+        },
+        {
+          "claimId": "C63",
+          "articleExcerpt": "當天買：站前巴士總站的窗口，要有空位，只收現金或PayPay",
+          "sourceUrl": "http://www.soyabus.co.jp/teikan/teikan_information/",
+          "sourceTitle": "ご予約方法とのりば | 宗谷バス株式会社",
+          "sourceQuote": "空席があれば、当日でもご乗車いただくことが出来ますが…；現地の販売窓口でチケットをご購入ください。（現金払い又はPayPay決済が可能です。クレジットカードは対応しておりません。）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，三個條件都在。"
+        },
+        {
+          "claimId": "C64",
+          "articleExcerpt": "H3：在稚內，自行車、觀光巴士、路線巴士怎麼選？；稚內公園、野寒布岬、宗谷岬想一天去完：搭觀光巴士A線最省事，一趟繞完",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "稚内Aコース 大人 3,600円（2026年）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪價錢，A 線繞稚內公園、野寒布岬、宗谷岬，對。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C65",
+          "articleExcerpt": "想慢慢逛：騎自行車去稚內公園跟野寒布岬，宗谷岬再搭巴士，一般車加紀念來回券共4,880日圓，比觀光巴士貴，但在哪裡待多久可以自己決定；冬天去：沒有自行車跟觀光巴士，就搭路線巴士",
+          "sourceUrl": "https://www.north-hokkaido.com/feature/detail_89.html",
+          "sourceTitle": "レンタサイクルで稚内の大自然を感じよう！｜稚内観光協会",
+          "sourceQuote": "1日利用 一般車 2,000円；記念往復乗車券 2,880円；稚内Aコース 3,600円、Bコース 3,900円（2026年）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "2,000＋2,880＝4,880，比 A 線 3,600、B 線 3,900（2026年）都貴，對。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C66",
+          "articleExcerpt": "H2：稚內的路線巴士怎麼搭，一天怎麼排？",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "（結構）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第10輪改名，成為第6節。"
+        },
+        {
+          "claimId": "C67",
+          "articleExcerpt": "往宗谷岬的巴士一年到頭時刻都一樣，野寒布岬跟稚內溫泉童夢（稚内温泉童夢）的巴士夏天跟冬天只差幾分鐘，下面的表跟排法用的是冬季時刻。1月1日市內路線巴士全部停駛，往宗谷岬的天北宗谷岬線跟機場巴士照開",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_0405.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年4月5日改正｜宗谷バス",
+          "sourceQuote": "夏季（4/5改正）平日：ノシャップ行 45 本中路線番号17・22 の 6 本は駅前止まり → 39 本到ノシャップ；土日祝 37 本；冬季（12/1改正）平日 39、土日祝 37。間隔 夏 10～23 分、冬 10～30 分；末班回程 夏 平日 20:34・土日祝 20:40，冬 20:34・20:49。童夢 夏 平日 12・土日祝 11、冬 12・11。天北宗谷岬線のみ平日・休日問わず通年ダイヤ（稚内エリア頁）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改寫。「一年到頭時刻都一樣」：天北宗谷岬線不分平日假日、全年同一份（稚内エリア頁）。「只差幾分鐘」：夏冬到野寒布岬班數相同（平日 39、假日 37），各班差幾分鐘（如 9:20／9:24），末班回程平日都是 20:34、假日 20:40／20:49；童夢班數相同，末班平日都是 20:28。夏季班距較密（10～23 分對 10～30 分）這點這句沒提，不構成錯。1/1 那句從第6節最後搬來。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C68",
+          "articleExcerpt": "往宗谷岬的巴士一天只有4個來回，搭9:30或13:30的車去、待一下再搭回來，一趟下來要花2個半小時到將近3個小時，所以先把這一趟定下來，其他地方往空檔塞",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "9:30 → 宗谷岬 10:20、11:04 → 駅前 12:04（2 小時 34 分）；13:30 → 14:20、15:20 → 16:18（2 小時 48 分）；16:12 → 17:02、19:16 → 20:16（4 小時 4 分）；19:30 → 20:20 後當天沒有回程",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪移到 H3「野寒布岬、宗谷岬一天怎麼排？」底下，條件還在。"
+        },
+        {
+          "claimId": "C69",
+          "articleExcerpt": "野寒布岬平日大約每10到30分鐘一班，稚內溫泉童夢平日一天12班，比較好排",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "市内線（潮見５～駅前ターミナル～ノシャップ）○始発から終発までは10分～30分間隔で運行（平日面）；稚内温泉前行き 平日 7:19…20:01 共 12 班、土日祝 7:11…19:36 共 11 班",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改「比較好排」：和宗谷岬一天 4 個來回比，對。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C70",
+          "articleExcerpt": "H3：稚內的巴士在哪搭、末班幾點？；去野寒布岬、稚內溫泉童夢跟宗谷岬都從站前巴士總站出發，乘車處不一樣",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "宗谷岬：「稚内駅前ターミナル」の「１番のりば」；野寒布岬、稚内温泉前：駅前ターミナル②（市内線、定期バス時刻表）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新寫。對；野寒布岬和童夢都在 2 號、宗谷岬在 1 號，「乘車處不一樣」指宗谷岬和另外兩處不同，下面表格寫清楚了。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C71",
+          "articleExcerpt": "表頭：到了稚內怎麼去（宗谷巴士2026年12月1日起的冬季時刻，2026年11月30日查）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "2026年12月1日改正",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C72",
+          "articleExcerpt": "表 野寒布岬｜2號乘車處搭市內線，13分鐘｜250日圓｜平日20:34、假日20:49",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "駅前ターミナル② 9:24 → ノシャップ 9:37；ノシャップ 末班 平日 20:34（駅前 20:45）、土日祝 20:49（21:00）；市內線任兩站 250",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "列名拿掉原名（原名第一次出現改在自行車段）。"
+        },
+        {
+          "claimId": "C73",
+          "articleExcerpt": "表 稚內溫泉童夢｜2號乘車處搭富士見線或坂之下線，17分鐘｜330日圓｜平日20:28、假日20:43",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "駅前ターミナル② 7:19 → 稚内温泉前 7:36；稚内温泉前 末班 平日 20:28、土日祝 20:43；坂の下線運賃表 稚内駅前ターミナル→富士見5丁目 330（指定停留所 稚内温泉前）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪列名縮成「童夢」，原名在第5節第二段第一次出現。數字不變。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C74",
+          "articleExcerpt": "表 宗谷岬｜1號乘車處搭天北宗谷岬線，50分鐘｜1,600日圓｜每天19:16",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "「１番のりば」…所要時間は約50分／片道1,600円；宗谷岬 19:16 發（天北宗谷岬線時刻表，平日休日同一份）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "「每天」：天北宗谷岬線不分平日假日，1/1 也照開，對。"
+        },
+        {
+          "claimId": "C75",
+          "articleExcerpt": "H3：野寒布岬、宗谷岬一天怎麼排？；平日上午先去野寒布岬，下午去宗谷岬；第1步9:24→9:37（週六日跟假日是9:15開、9:28到）；第2步11:19→11:33（週六日跟假日是11:22開、11:35到）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "平日 9:24→9:37、ノシャップ 11:19→駅前 11:33；土日祝 9:15→9:28、11:22→11:35",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪 H3 底下多了宗谷岬那段（見上一條），步驟不變。"
+        },
+        {
+          "claimId": "C76",
+          "articleExcerpt": "第3、4步：13:30在1號乘車處搭天北宗谷岬線，14:20到宗谷岬；15:20從宗谷岬搭回來，16:18回到站前，錯過這班就要等到19:16的末班",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+          "sourceTitle": "令和8年12月1日改正 天北宗谷岬線バス時刻表｜宗谷バス",
+          "sourceQuote": "13:30 → 宗谷岬 14:20；宗谷岬 15:20 → 稚内駅前ターミナル 16:18；宗谷岬發 7:21、11:04、15:20、19:16（19:16 是末班）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第11輪加「錯過這班就要等到19:16的末班」，對。"
+        },
+        {
+          "claimId": "C77",
+          "articleExcerpt": "看更多：宗谷岬交通｜巴士班次與末班、計程車與自駕",
+          "sourceUrl": "https://offpathnotes.com/places/cape-soya/transport/",
+          "sourceTitle": "宗谷岬交通（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內到宗谷岬巴士的班次與末班」「稚內宗谷岬交通的其他方式，計程車與自駕」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第2節那一行已刪，全頁剩這一行。"
+        },
+        {
+          "claimId": "C78",
+          "articleExcerpt": "夏天：照同樣的排法就好。7月的野寒布岬19點多才日落，看完夕陽還搭得上晚上8點半左右的末班",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_0405.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年4月5日改正｜宗谷バス",
+          "sourceQuote": "夏季平日 駅前② 9:20 → ノシャップ 9:34、ノシャップ 11:19 → 駅前 11:32；末班回程 平日 20:34、土日祝 20:40；ノシャップ岬 日の入り 7月 19:25～19:04（detail_1082）；天北宗谷岬線 13:30／15:20 夏冬相同",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪刪「往野寒布岬的車時刻差幾分鐘」，改由第6節開頭「夏天跟冬天只差幾分鐘」交代；夏季去程 9:20（冬季 9:24）。"
+        },
+        {
+          "claimId": "C79",
+          "articleExcerpt": "12月想看夕陽：野寒布岬不到16點就日落，順序要反過來。平日上午9:30搭天北宗谷岬線去宗谷岬，11:04搭回來，傍晚再從站前搭15:22的市內線，15:35就到野寒布岬",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_shinai_1201.pdf",
+          "sourceTitle": "稚内市内線時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "ノシャップ岬 日の入り 12月 15:51～15:59（觀光協會 detail_1082）；天北宗谷岬線 9:30 → 宗谷岬 10:20、宗谷岬 11:04 → 駅前 12:04；市内線平日 駅前ターミナル② 15:22 → ノシャップ 15:35；平日ノシャップ發（往站前）15:39、16:00、16:19、16:39、16:59、17:19、17:39、18:09",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第14輪改列點，「平日」條件還在。"
+        },
+        {
+          "claimId": "C80",
+          "articleExcerpt": "H3：晚上去稚內溫泉童夢泡湯，末班車幾點？；傍晚16點以後從站前2號乘車處出發的巴士：平日 16:22、17:22、19:01／週六日跟假日 16:35、18:07、19:36；平日20:01也有一班，但到了童夢以後，回站前的末班20:28就開了，搭這班去的話回程只能叫計程車",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "平日 駅前② 16:22、17:22、19:01、20:01（20:01 → 稚内温泉前 20:16）；稚内温泉前 回程末班 20:28；土日祝 16:35、18:07、19:36",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪把 20:01 移出列點寫成段落，提醒還在。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 小標題改成「去稚內溫泉童夢泡湯」。"
+        },
+        {
+          "claimId": "C81",
+          "articleExcerpt": "這裡開到22:00，末班巴士卻比關門早一個多小時就開了，泡太晚就只能叫計程車",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_teiki_1201.pdf",
+          "sourceTitle": "定期バス時刻表 2026年12月1日改正｜宗谷バス",
+          "sourceQuote": "稚内温泉前 末班 平日 20:28、土日祝 20:43；童夢 9:45～22:00 最終受付21:30（detail_1102）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "移到列點前，文字不變。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C82",
+          "articleExcerpt": "不想看末班車的話，副港市場裡的溫泉港之湯從稚內站走路13分鐘就到，也開到22:00",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1382.html",
+          "sourceTitle": "ヤムワッカナイ温泉 港のゆ｜稚内観光協会",
+          "sourceQuote": "稚内副港市場2階に、「ヤムワッカナイ温泉 港のゆ」…営業時間 10:00～22:00 休業日 不定休 ※臨時休館する場合もあり／JR稚内駅から…徒歩で約13分（1.1km）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "改回段落。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。 2026-12-01 重開觀光協會頁：「ヤムワッカナイ温泉 港のゆ」在副港市場2樓、溫泉類，JR稚內站走路約13分（1.1km）、10:00～22:00，「溫泉港之湯」「從稚內站」都對得上。"
+        },
+        {
+          "claimId": "C83",
+          "articleExcerpt": "往宗谷岬單程就要1,600日圓，所以要去宗谷岬的話，先看要不要買這兩種票：紀念來回券（記念往復券）跟一日券（一日乗車券）",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "片道1,600円です…記念往復乗車券（2,880円）；一日乗車券 3,300円（稚内エリア頁）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "新寫，對。"
+        },
+        {
+          "claimId": "C84",
+          "articleExcerpt": "表 只去宗谷岬｜紀念來回券｜2,880日圓，比兩趟單程省320日圓",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
+          "sourceTitle": "宗谷岬へ行くには | 宗谷バス",
+          "sourceQuote": "片道1,600円…記念往復乗車券（2,880円）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "原名移到前一句。"
+        },
+        {
+          "claimId": "C85",
+          "articleExcerpt": "表 宗谷岬加野寒布岬｜一日券｜3,300日圓，比紀念來回券加野寒布岬來回便宜80日圓；表 再加稚內溫泉童夢｜一日券｜3,300日圓，比單買至少省440日圓",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/fare/21_wakkanai_sakanoshita-line_fare.pdf",
+          "sourceTitle": "普通旅客運賃表 坂の下線(1) 潮見5丁目(ノシャップ・坂の下経由)駅前ターミナル間｜宗谷バス",
+          "sourceQuote": "宗谷岬 片道1,600円、記念往復 2,880円；市内線 250円；一日乗車券 3,300円",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改法已套用：2,880＋250×2＝3,380，一日券便宜 80；第三列照單程算省 760、照紀念來回券算省 440，「至少」成立。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C86",
+          "articleExcerpt": "兩種票都在站前巴士總站的窗口買，窗口17:00就關，搭車那天早上先去買",
+          "sourceUrl": "http://www.soyabus.co.jp/archives/8735",
+          "sourceTitle": "営業時間変更のお知らせ | 宗谷バス",
+          "sourceQuote": "2026年12月1日(火)より 稚内駅前ターミナル 日中6:00～17:00；一日乗車券【販売場所】稚内駅前ターミナル窓口",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪改寫。窗口 12/1 起 6:00～17:00，早上 6 點就開，比市內線首班 6:38、宗谷岬首班 9:30 都早，「搭車那天早上先去買」站得住。"
+        },
+        {
+          "claimId": "C87",
+          "articleExcerpt": "2. 上車時在入口拿整理券；3. 下車照整理券上的號碼付錢",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/howto",
+          "sourceTitle": "路線バスの乗り方 | 宗谷バス",
+          "sourceQuote": "入口にある整理券をお取りください。…整理券番号と照らし合わせて運賃を確認します。…運賃表示機と整理券番号を確認して、お金と整理券を運賃箱に入れてください。",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪調順序，F81 標記對。"
+        },
+        {
+          "claimId": "C88",
+          "articleExcerpt": "稚內的路線巴士跟台灣的公車不一樣，上車不用刷卡，下車才付錢",
+          "sourceUrl": "http://www.soyabus.co.jp/routebus/howto",
+          "sourceTitle": "路線バスの乗り方 | 宗谷バス",
+          "sourceQuote": "入口にある整理券をお取りください。…整理券番号と照らし合わせて運賃を確認します；市內線運賃表「割増区間 なし」任兩站 250 円（F1044）；お支払いは現金又はPayPay（交通系IC 不可）",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪改法已套用：宗谷巴士只收現金或 PayPay、下車時照整理券號碼付（路線バスの乗り方）。「跟台灣的公車不一樣」是一般比較，不擋。"
+        },
+        {
+          "claimId": "C89",
+          "articleExcerpt": "1. 上車前先準備好硬幣或千圓鈔，路線巴士只收現金或PayPay，不找零，車上的兌幣機也只換千圓鈔",
+          "sourceUrl": "http://www.soyabus.co.jp/qa",
+          "sourceTitle": "よくあるご質問 | 宗谷バス",
+          "sourceQuote": "現金又は…PayPay；両替可能な紙幣は千円札のみ…硬貨または千円札のご用意",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第15輪併成第 1 步，F79、F81、F80 標記對。"
+        },
+        {
+          "claimId": "C90",
+          "articleExcerpt": "看更多：稚內景點｜沒車怎麼去、冬天能去哪裡",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/sights/",
+          "sourceTitle": "稚內景點（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內景點沒車怎麼去？」「稚內冬天景點」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": ""
+        },
+        {
+          "claimId": "C91",
+          "articleExcerpt": "H2：冬天往稚內的JR停駛怎麼辦？；冬天遇到暴風雪，JR宗谷本線可能停駛大半天，所以從稚內回札幌那天，最好不要直接接回台灣的班機，行程最後多留一天。出發前一晚，也記得再看一次JR北海道的停駛公告。",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260205_HP_AS_asahikawaunkyuu.pdf",
+          "sourceTitle": "暴風雪予報に伴う旭川支社管内の運行計画について（2026年2月5日）｜JR北海道旭川支社",
+          "sourceQuote": "名寄～稚内間 始発から２１時頃まで運転見合わせ；2/4 先公告計画運休",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第13輪：結論句標記改成 [F1020]，1/28、29 例子已刪。 第17輪：只改寫全名、補主語或小標題，事實沒變，來源不變。"
+        },
+        {
+          "claimId": "C92",
+          "articleExcerpt": "2026年2月6日，名寄到稚內之間從首班車停到晚上9點左右，停駛的列車沒有安排替代交通",
+          "sourceUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260205_HP_AS_asahikawaunkyuu.pdf",
+          "sourceTitle": "暴風雪予報に伴う旭川支社管内の運行計画について（2026年2月5日）／宗谷線暴風雪予報に伴う旭川支社管内の計画運休について（2026年2月4日）",
+          "sourceQuote": "始発から２１時頃まで運転見合わせ／※運休する列車に対する代行輸送は行いません。／※２月５日 17 時現在の情報",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第9輪刪掉 2/4、2/5 公告那句；資料來源的 2/4 公告也已刪。"
+        },
+        {
+          "claimId": "C93",
+          "articleExcerpt": "看更多：稚內天氣｜各月氣溫、強風與冬天穿著",
+          "sourceUrl": "https://offpathnotes.com/places/wakkanai/weather/",
+          "sourceTitle": "稚內天氣（offpathnotes.com 線上頁）",
+          "sourceQuote": "H2「稚內各月氣溫」「稚內一年到頭都在吹的強風」「稚內冬天要穿什麼？」",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第6輪新說明。三件事都是該頁 H2。"
+        },
+        {
+          "claimId": "C94",
+          "articleExcerpt": "延伸資料四條",
+          "sourceUrl": "https://jrhokkaidonorikae.com/vtime/vtime.php?s=2890",
+          "sourceTitle": "（四個網址）",
+          "sourceQuote": "都回 200",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "未改。"
+        },
+        {
+          "claimId": "C95",
+          "articleExcerpt": "資料來源說明與清單（51條）",
+          "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/pdf/course/2026_teikan_ja.pdf",
+          "sourceTitle": "2026年定期観光バス時刻表｜宗谷バス",
+          "sourceQuote": "51 條都回 200",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "刪掉ニッポンレンタカー、トヨタレンタカー兩條（F1047、F1048 已不用）；其餘 51 條逐條對過事實標記都用得到，沒有漏列。"
+        },
+        {
+          "claimId": "C96",
+          "articleExcerpt": "稚內溫泉童夢是稚內的溫泉設施，露天浴池看得到利尻島、禮文島跟夕陽",
+          "sourceUrl": "https://www.north-hokkaido.com/spot/detail_1102.html",
+          "sourceTitle": "稚内温泉 童夢｜稚内観光協会",
+          "sourceQuote": "稚内西海岸に面する日帰り専用温泉。／露天風呂から眺める利尻・礼文の島影や黄金色の夕景は絶景です。",
+          "verdict": "verified",
+          "status": "verified",
+          "notes": "第17輪新增句（F100）。2026-12-01 重開觀光協會頁確認；官方是「夕景」，寫成「夕陽」可接受。"
+        }
+      ],
+      "summary": {
+        "verified": 96,
+        "incorrect": 0,
+        "unsupported": 0,
+        "outdated": 0,
+        "unreachable": 0,
+        "not-stated": 0
+      },
+      "statusSummary": {
+        "verified": 96,
+        "needs_fix": 0,
+        "unverifiable": 0,
+        "unreachable": 0
+      },
+      "result": "verified",
+      "round16Followup": {
+        "段落不靠上文也讀得懂（21處）": "verified，無新增錯誤事實"
+      },
+      "articleSha256Note": "驗證程式先把 CRLF 換成 LF 再算；檔案原樣（CRLF）的 sha256sum 是 330920363239fa3462e2af90726c6f97928ee52ab441df45c0d17d50d06bd003。"
     }
   ]
 }
