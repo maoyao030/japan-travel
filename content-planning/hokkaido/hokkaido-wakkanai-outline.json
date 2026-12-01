@@ -131,112 +131,223 @@
         "札幌到稚內",
         "稚內機場",
         "旭川到稚內",
-        "稚內車站",
-        "稚內租車"
+        "稚內站",
+        "稚內的路線巴士",
+        "稚內租自行車",
+        "稚內的定期觀光巴士"
       ],
-      "h1": "稚內交通，札幌、旭川到稚內與稚內機場、車站怎麼走",
+      "h1": "稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動",
       "mustAnswer": [
-        "札幌到稚內 JR 與巴士要多久、要不要訂位",
-        "機場巴士只收現金或 PayPay、班機取消時停駛",
-        "JR 稚內站、巴士總站、渡輪站的位置關係"
+        "札幌、旭川到稚內搭 JR、高速巴士、飛機各要多久、多少錢、要不要先訂，去程回程搭哪一班",
+        "錯過 17:44 的特急、接不上船或機場巴士時會怎樣、還有什麼辦法",
+        "到了稚內不開車可以怎麼移動（走路、路線巴士、自行車、定期觀光巴士、計程車），夏天冬天差在哪",
+        "路線巴士在哪搭、末班幾點、一天怎麼排、買哪種票、怎麼付錢"
       ],
       "headings": [
         {
           "level": 2,
-          "text": "札幌到稚內，JR 特急與高速巴士",
-          "facts": [],
-          "answers": [
-            0
-          ]
-        },
-        {
-          "level": 3,
-          "text": "札幌到稚內的特急宗谷號",
+          "text": "札幌、旭川到稚內有哪幾種走法？",
           "facts": [
             "wakkanai:F55",
             "wakkanai:F56",
-            "wakkanai:F53",
-            "wakkanai:F54",
-            "wakkanai:F61"
-          ],
-          "answers": [
-            0
-          ]
-        },
-        {
-          "level": 3,
-          "text": "旭川到稚內的特急Sarobetsu號",
-          "facts": [
             "wakkanai:F57",
+            "wakkanai:F1014",
+            "wakkanai:F1013",
+            "wakkanai:F1016",
+            "wakkanai:F919",
             "wakkanai:F59",
-            "wakkanai:F62"
-          ],
-          "answers": [
-            0
-          ]
-        },
-        {
-          "level": 3,
-          "text": "札幌到稚內的高速巴士稚內號",
-          "facts": [
-            "wakkanai:F63",
-            "wakkanai:F64",
             "wakkanai:F65",
             "wakkanai:F66",
-            "wakkanai:F67",
-            "wakkanai:F68"
+            "wakkanai:F1035",
+            "wakkanai:F193",
+            "wakkanai:F1026",
+            "wakkanai:F76",
+            "wakkanai:F1023",
+            "wakkanai:F1017",
+            "wakkanai:F7",
+            "wakkanai:F3",
+            "wakkanai:F36"
           ],
           "answers": [
-            0
+            0,
+            1
           ]
         },
         {
           "level": 2,
-          "text": "搭飛機到稚內機場，怎麼進市區",
+          "text": "札幌、旭川到稚內的JR特急，去程跟回程怎麼搭？",
           "facts": [
-            "wakkanai:F75",
+            "wakkanai:F55",
+            "wakkanai:F1014",
+            "wakkanai:F1015"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 3,
+          "text": "札幌到稚內的JR，怎麼劃位、在哪領票？",
+          "facts": [
+            "wakkanai:F53",
+            "wakkanai:F904",
+            "wakkanai:F905"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 3,
+          "text": "札幌、旭川到稚內，去程跟回程搭哪一班？",
+          "facts": [
+            "wakkanai:F55",
+            "wakkanai:F1015",
+            "wakkanai:F57",
+            "wakkanai:F1014",
+            "wakkanai:F1013",
+            "wakkanai:F1030",
+            "wakkanai:F1031",
+            "wakkanai:F58",
+            "wakkanai:F60",
+            "wakkanai:F904",
+            "wakkanai:F919"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 3,
+          "text": "札幌當天來回，能順便去宗谷岬嗎？",
+          "facts": [
+            "wakkanai:F1023",
+            "wakkanai:F55",
+            "wakkanai:F1015",
+            "wakkanai:F1042"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 2,
+          "text": "札幌到稚內的高速巴士，去程跟回程怎麼搭？",
+          "facts": [
+            "wakkanai:F63"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 3,
+          "text": "高速巴士稚內號怎麼訂、在哪裡上車？",
+          "facts": [
+            "wakkanai:F63",
+            "wakkanai:F906",
+            "wakkanai:F907",
+            "wakkanai:F79",
+            "wakkanai:F66",
+            "wakkanai:F65"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 3,
+          "text": "札幌搭高速巴士到稚內，要當天上島搭哪一班？",
+          "facts": [
+            "wakkanai:F917",
+            "wakkanai:F1035",
+            "wakkanai:F8",
+            "wakkanai:F4",
+            "wakkanai:F6",
+            "wakkanai:F1",
+            "wakkanai:F36",
+            "wakkanai:F7",
+            "wakkanai:F3",
+            "wakkanai:F55",
+            "wakkanai:F42",
+            "wakkanai:F68",
+            "wakkanai:F64",
+            "wakkanai:F197",
+            "wakkanai:F65"
+          ],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 2,
+          "text": "搭飛機到稚內機場，怎麼到市區和渡輪站？",
+          "facts": [],
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "level": 3,
+          "text": "稚內機場的巴士怎麼搭、怎麼付錢？",
+          "facts": [
+            "wakkanai:F193",
+            "wakkanai:F1026",
+            "wakkanai:F909",
             "wakkanai:F76",
-            "wakkanai:F74"
-          ],
-          "answers": [
-            1
-          ]
-        },
-        {
-          "level": 3,
-          "text": "稚內機場巴士的車資與付款",
-          "facts": [
+            "wakkanai:F72",
+            "wakkanai:F913",
             "wakkanai:F70",
-            "wakkanai:F71"
+            "wakkanai:F71",
+            "wakkanai:F911"
           ],
           "answers": [
+            0,
             1
           ]
         },
         {
           "level": 3,
-          "text": "班機取消或延誤時的機場巴士",
+          "text": "到了稚內機場，要接船或租車怎麼辦？",
           "facts": [
             "wakkanai:F72",
-            "wakkanai:F73"
+            "wakkanai:F1025",
+            "wakkanai:F909",
+            "wakkanai:F36",
+            "wakkanai:F7",
+            "wakkanai:F42",
+            "wakkanai:F77",
+            "wakkanai:F1027"
           ],
           "answers": [
+            0,
             1
           ]
         },
         {
-          "level": 3,
-          "text": "從稚內機場直接去宗谷岬與野寒布岬",
-          "facts": [
-            "wakkanai:F82"
-          ],
-          "answers": []
-        },
-        {
           "level": 2,
-          "text": "到了稚內車站，車站、巴士總站與渡輪站怎麼走",
+          "text": "到了稚內不開車，可以怎麼移動？",
           "facts": [
-            "wakkanai:F69"
+            "wakkanai:F1036",
+            "wakkanai:F69",
+            "wakkanai:F1055",
+            "wakkanai:F1065",
+            "wakkanai:F97",
+            "wakkanai:F42",
+            "wakkanai:F1044",
+            "wakkanai:F1042",
+            "wakkanai:F1056",
+            "wakkanai:F1050",
+            "wakkanai:F105",
+            "wakkanai:F1063"
           ],
           "answers": [
             2
@@ -244,8 +355,10 @@
         },
         {
           "level": 3,
-          "text": "從稚內車站走到渡輪站",
+          "text": "從稚內站走路到得了哪裡？",
           "facts": [
+            "wakkanai:F83",
+            "wakkanai:F97",
             "wakkanai:F42"
           ],
           "answers": [
@@ -254,10 +367,48 @@
         },
         {
           "level": 3,
-          "text": "在稚內車站寄行李，置物櫃在哪裡？",
+          "text": "稚內租自行車，在哪借、騎得到哪裡？",
           "facts": [
-            "wakkanai:F60",
-            "wakkanai:F45"
+            "wakkanai:F1055",
+            "wakkanai:F1049",
+            "wakkanai:F1054",
+            "wakkanai:F1050",
+            "wakkanai:F1056",
+            "wakkanai:F1059",
+            "wakkanai:F1042",
+            "wakkanai:F118",
+            "wakkanai:F119"
+          ],
+          "answers": [
+            2
+          ]
+        },
+        {
+          "level": 3,
+          "text": "稚內的定期觀光巴士，一趟能去哪些地方？",
+          "facts": [
+            "wakkanai:F1070",
+            "wakkanai:F1065",
+            "wakkanai:F105",
+            "wakkanai:F106",
+            "wakkanai:F1072",
+            "wakkanai:F907",
+            "wakkanai:F1064"
+          ],
+          "answers": [
+            2
+          ]
+        },
+        {
+          "level": 3,
+          "text": "在稚內，自行車、觀光巴士、路線巴士怎麼選？",
+          "facts": [
+            "wakkanai:F105",
+            "wakkanai:F1070",
+            "wakkanai:F1050",
+            "wakkanai:F1042",
+            "wakkanai:F1055",
+            "wakkanai:F1065"
           ],
           "answers": [
             2
@@ -265,45 +416,101 @@
         },
         {
           "level": 2,
-          "text": "稚內租車與市內移動",
+          "text": "稚內的路線巴士怎麼搭，一天怎麼排？",
           "facts": [
-            "wakkanai:F77",
-            "wakkanai:F78"
+            "wakkanai:F1022",
+            "wakkanai:F1066",
+            "wakkanai:F1068",
+            "wakkanai:F1052"
           ],
-          "answers": []
+          "answers": [
+            3
+          ]
         },
         {
           "level": 3,
-          "text": "稚內的路線巴士怎麼付錢？",
+          "text": "稚內的巴士在哪搭、末班幾點？",
           "facts": [
+            "wakkanai:F1037",
+            "wakkanai:F1039",
+            "wakkanai:F1023",
+            "wakkanai:F1038",
+            "wakkanai:F1044",
+            "wakkanai:F1040",
+            "wakkanai:F1042"
+          ],
+          "answers": [
+            3
+          ]
+        },
+        {
+          "level": 3,
+          "text": "野寒布岬、宗谷岬一天怎麼排？",
+          "facts": [
+            "wakkanai:F1023",
+            "wakkanai:F1037",
+            "wakkanai:F1039",
+            "wakkanai:F1022",
+            "wakkanai:F1038",
+            "wakkanai:F87",
+            "wakkanai:F1066",
+            "wakkanai:F1067"
+          ],
+          "answers": [
+            3
+          ]
+        },
+        {
+          "level": 3,
+          "text": "晚上去稚內溫泉童夢泡湯，末班車幾點？",
+          "facts": [
+            "wakkanai:F100",
+            "wakkanai:F1039",
+            "wakkanai:F1040",
+            "wakkanai:F1022",
+            "wakkanai:F97"
+          ],
+          "answers": [
+            3
+          ]
+        },
+        {
+          "level": 3,
+          "text": "去宗谷岬的紀念來回券跟一日券，買哪一種？",
+          "facts": [
+            "wakkanai:F1042",
+            "wakkanai:F1032",
+            "wakkanai:F1044",
+            "wakkanai:F69"
+          ],
+          "answers": [
+            3
+          ]
+        },
+        {
+          "level": 3,
+          "text": "稚內的巴士怎麼上車、怎麼付錢？",
+          "facts": [
+            "wakkanai:F81",
             "wakkanai:F79",
-            "wakkanai:F80",
-            "wakkanai:F81"
+            "wakkanai:F80"
+          ],
+          "answers": [
+            3
+          ]
+        },
+        {
+          "level": 2,
+          "text": "冬天往稚內的JR停駛怎麼辦？",
+          "facts": [
+            "wakkanai:F1020"
           ],
           "answers": [
             1
           ]
-        },
-        {
-          "level": 2,
-          "text": "從稚內搭渡輪去利尻島、禮文島",
-          "facts": [
-            "wakkanai:F11"
-          ],
-          "answers": []
-        },
-        {
-          "level": 2,
-          "text": "從稚內回札幌、旭川，JR 特急與高速巴士",
-          "facts": [
-            "wakkanai:F58"
-          ],
-          "answers": [
-            0
-          ]
         }
       ],
-      "headingOrder": "traveler-journey"
+      "headingOrder": "transport-page"
     },
     {
       "articleId": "wakkanai-stay",

@@ -1,3 +1,3 @@
-# Claude Code 進行中的任務
+# Claude Code 工作檔
 
 目前沒有進行中的任務。

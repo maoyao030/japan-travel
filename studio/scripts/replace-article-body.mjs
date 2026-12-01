@@ -4,6 +4,7 @@
  * 只改字、段落數不變的修訂用 revise-article-text.mjs。
  * 標題、SEO 描述與摘要：線上的值等於修改前的 publication.json 時，才換成新的 publication.json。
  * 先 dry-run，再加 --apply。有搬不過去的照片、嵌入或連結就不寫入。
+ * 小標題改名、照片或嵌入要換位置時，在封包放 media-moves.json：{"<區塊 _key>": {"heading": "新標題", "afterBlocks": 1}}。
  * 寫入前把原本的正文存成復原檔，用 apply-pending-link.mjs --rollback=<復原檔> 回復正文。
  *
  * 用法（在 studio/ 目錄）：
@@ -84,7 +85,8 @@ if (h1 !== article.title && !manual) {
 const renamedFile = path.join(packetDir, 'link-sentences.json')
 const renamedSentences = await readFile(renamedFile, 'utf8').then(JSON.parse, () => [])
 const allowDropped = typeof options['allow-dropped-links'] === 'string' ? options['allow-dropped-links'].split(',').map((item) => item.trim()).filter(Boolean) : []
-const {body, carried, notCarried} = rebuildBody(article.body, markdown, {articleId: slug, renamedSentences, rewrite: retitle || options.rewrite === true, allowDropped})
+const mediaMoves = await readFile(path.join(packetDir, 'media-moves.json'), 'utf8').then(JSON.parse, () => ({}))
+const {body, carried, notCarried} = rebuildBody(article.body, markdown, {articleId: slug, renamedSentences, rewrite: retitle || options.rewrite === true, allowDropped, mediaMoves})
 const liveExternal = externalHrefs(article.body)
 const newExternal = externalHrefs(body)
 const externalDropped = [...liveExternal].filter((href) => !newExternal.has(href))
