@@ -1,7 +1,7 @@
 # 驗收紀錄：wakkanai-transport（2026-11-30，交通頁範本的樣本）
 
-- 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌、旭川到稚內JR和巴士怎麼選、回程怎麼搭）
-- SHA-256（換行統一成 LF 後計算）：`a7ee0b2dd65b2d4d5a0a29ce0a6df766bc7347a1a6a8b3d87441dac0ab1df8d8`
+- 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動）
+- SHA-256（換行統一成 LF 後計算）：`14d6ed249d2caf51506c98a7ed879802366970fa5e7a1c5ff29ce67f7679ab86`
 - 起因：交通頁還沒有範本，拿〈稚內交通〉當交通頁的樣本，照新寫法重寫。研究與提案在 `content-experiments/transport-page-study-2026-11-30/`（`03-proposal.md`）；舊版（2026-11-01 重寫一輪、線上現行版）備份在 `pre-transport-page/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；交通頁還沒有自己的寫法檔與流程檔，結構照 `03-proposal.md`，流程照 `content-automation/weather-writer.md`。規格 `spec.md`（H2 與大標題已同步成成稿現況）。
 - 研究：1 位研究者，重查並補事實（`reference-review.md`、`research-notes.md`、`gaps.md`）；地點事實表 `content-planning/hokkaido/places/wakkanai/facts.json`。
@@ -12,6 +12,11 @@
 - 標題檢查：1 個標題檢查子代理（Opus 5.5），`heading-review.json`，改動 0 個；有一條建議沒套用（見「待辦」）。
 - 原名括號：事實查核第 5 輪之後，協調者在正文加了「特急Sarobetsu號（サロベツ）」「野寒布岬（ノシャップ岬）」兩個原名括號。拿掉這兩個括號算出的 SHA-256 等於第 5 輪查核的版本（`10062dfe…cfe98`），其他文字沒有差異，所以 `fact-check.json` 的 `articleSha256` 改成上面的值，檔內 `articleSha256Note` 有註記。
 - 連結行說明：Darren 定了「看更多」說明的新規則（只寫目標頁小標題裡真的有的事、不重講前一句、15 字內），協調者改了住宿、宗谷岬交通、景點、天氣四行說明；事實查核第 6 輪打開線上目標頁逐行對過小標題，四行都 verified，和前一版（`8d342d5f…b43f`）比只有這四行不同，SHA-256 同步成上面的值。
+- 第5節擴寫（2026-11-30～12-01）：Darren 看樣本後說當地交通沒寫到。研究者補事實 F1037～F1053（`research-local-transport.md`、`reference-review.md`「市內移動補研究」），作者把第5節擴寫成「到了稚內，不開車怎麼移動？」並改大標題、摘要、seoDescription（`revisions-round3.md`、`revisions-round4.md`，改前版本在 `before-round3-*`、`before-round4-*`）。
+  - 事實查核第 7～9 輪：第 7 輪 82 項裡 6 項沒過（野寒布岬假日班數應為 37、南稚內 JR 方向與特急費、「只在窗口買」、自行車日期過期、資料來源沒補）；第 8 輪 78 項裡 4 項沒過（童夢 12 班只限平日兩處、自行車「一般車」、1/1 照開的不只天北宗谷岬線）；第 9 輪 77 項全部 verified。事實表 F1038、F1044、F1045 已照查核更正。
+  - 偏好審查第 4 輪、讀者驗收第 3、4 次：意見已由作者與協調者套用（`preference-review.md`、`acceptance-transport.md`），套用的句子都送事實查核複查。
+  - 標題：H1 與第5節 H2 改了，`heading-review.json` 已同步，`heading_review.py` 為 `headings_applied`；`spec.md` 的大標題與第5節 H2 已同步。
+  - SHA-256 同步成上面的值（第 9 輪查核的版本）。
 - 協調：人工 session（Claude Code）。Darren 還沒有看過這一版。
 
 ## 結果
@@ -21,7 +26,7 @@
 | 格式 | `mechanical_clear`（`audit_answer_first.py --article-type aspect-page`） |
 | 標題 | `acceptable`（`heading_review.py` 改動 0 個；第 6 節 H2 沒有地名，建議交回協調者） |
 | 讀者價值 | `acceptable`（第 2 次驗收的兩條小修已套用，驗收者不要求再驗一輪） |
-| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，56 項 claim 全部 verified） |
+| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，第 9 輪 77 項 claim 全部 verified） |
 | 口吻與標點 | `check-voice.mjs --final` 通過（只量正文段落，1,179 字） |
 | 名字與表格連結 | `check-benchmark.mjs` 沒有錯誤；1 條提醒：「計程車」第一次出現沒附原文（ハイヤー） |
 | 篇幅 | 正文（段落、編號清單、看更多行，不含表格、表格標題、延伸資料、資料來源）約 2,667 字，比 spec 的 1,800～2,600 多一點；表格 4 張 |
