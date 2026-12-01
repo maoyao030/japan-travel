@@ -1,7 +1,7 @@
 # 驗收紀錄：wakkanai-transport（2026-11-30，交通頁範本的樣本）
 
 - 文章：`content-production/wakkanai-transport/reader-preview.md`（稚內交通攻略，札幌到稚內怎麼去、到了不開車怎麼移動）
-- SHA-256（換行統一成 LF 後計算）：`e47f0db1c33b514b236c343cb2d2ff0c53b7801eb9387940201cdade8dafc56e`
+- SHA-256（換行統一成 LF 後計算）：`75c4c1583cc90fb2ee8de76b2345f74deb3938350c2e0e5037a69b6e54a59d5b`
 - 起因：交通頁還沒有範本，拿〈稚內交通〉當交通頁的樣本，照新寫法重寫。研究與提案在 `content-experiments/transport-page-study-2026-11-30/`（`03-proposal.md`）；舊版（2026-11-01 重寫一輪、線上現行版）備份在 `pre-transport-page/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；交通頁還沒有自己的寫法檔與流程檔，結構照 `03-proposal.md`，流程照 `content-automation/weather-writer.md`。規格 `spec.md`（H2 與大標題已同步成成稿現況）。
 - 研究：1 位研究者，重查並補事實（`reference-review.md`、`research-notes.md`、`gaps.md`）；地點事實表 `content-planning/hokkaido/places/wakkanai/facts.json`。
@@ -22,19 +22,24 @@
   - 偏好審查第 5 輪、讀者驗收第 5、6 次（`preference-review.md`、`acceptance-transport.md`）：意見已由作者與協調者套用，套用的句子都送事實查核複查。
   - 標題：第5節 H2、新增第6節 H2 已同步到 `spec.md` 與 `heading-review.json`，`heading_review.py` 為 `headings_applied`。
   - SHA-256 同步成上面的值（第 13 輪查核的版本）。
+- 小標題、列點與表格（2026-12-01）：Darren 要第5、6節改成 H3 小標、列點、表格，之後前面幾節也加了 H3（全頁 7 個 H2、16 個 H3），原則上不新增事實（`revisions-round7.md`、`revisions-round8.md`，改前版本在 `before-round7-*`、`before-round8-*`）。
+  - 事實查核第 14～16 輪：第 14 輪 95 項裡 1 項沒過（新句「市區的景點大多可以走過去」沒有依據）；第 15 輪 95 項裡 2 項沒過（票的表「比單買便宜80日圓」——全買單程是便宜 400、跟紀念來回券加野寒布岬來回比才是 80；「下車時看坐了幾站付錢」——車資照整理券號碼、市內線任兩站 250）；第 16 輪 95 項全部 verified。每輪都用前一輪的 SHA 反推確認差異範圍。
+  - 偏好審查第 6 輪、讀者驗收第 7 次（`preference-review.md`、`acceptance-transport.md`）：意見已由作者與協調者套用，套用的句子都送事實查核複查。
+  - 標題：16 個 H3 已登記到 `heading-review.json`，`heading_review.py` 為 `headings_applied`；`spec.md` 加了「現行標題」清單。
+  - SHA-256 同步成上面的值（第 16 輪查核的版本）。
 - 協調：人工 session（Claude Code）。Darren 還沒有看過這一版。
 
 ## 結果
 
 | 項目 | 結果 |
 |---|---|
-| 格式 | `mechanical_clear`（`audit_answer_first.py --article-type aspect-page`） |
-| 標題 | `acceptable`（`heading_review.py` 改動 0 個；第 6 節 H2 沒有地名，建議交回協調者） |
+| 格式 | `mechanical_clear`（`audit_answer_first.py --article-type aspect-page`，2026-12-01 第 16 輪版本重跑，issues 0） |
+| 標題 | `acceptable`（`heading_review.py` 為 `headings_applied`，改動 0 個；7 個 H2、16 個 H3 都已登記；第 7 節 H2 沒有地名的建議仍未套用） |
 | 讀者價值 | `acceptable`（第 2 次驗收的兩條小修已套用，驗收者不要求再驗一輪） |
-| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，第 13 輪 93 項 claim 全部 verified） |
-| 口吻與標點 | `check-voice.mjs --final` 通過（只量正文段落，1,179 字） |
-| 名字與表格連結 | `check-benchmark.mjs` 沒有錯誤；1 條提醒：「計程車」第一次出現沒附原文（ハイヤー） |
-| 篇幅 | 2026-12-01 重量：正文（段落與編號清單，不含標題、表格、表格標題、看更多行、延伸資料、資料來源）3,792 字，比 spec 原訂的 1,800～2,600 多，原因是 Darren 要求補市內移動（第5、6節）；表格 6 張 |
+| 事實與條件 | `verified`（`validate-fact-check.mjs` 通過，第 16 輪 95 項 claim 全部 verified） |
+| 口吻與標點 | `check-voice.mjs --final` 通過（只量正文段落，1,861 字） |
+| 名字與表格連結 | `check-benchmark.mjs --after=` 沒有錯誤；3 條提醒：「宗谷巴士」「定期觀光巴士」「計程車」第一次出現沒附原文（宗谷バス、定期観光バス、ハイヤー） |
+| 篇幅 | 2026-12-01 第 16 輪版本重量：正文（段落與列點、編號清單，不含標題、表格、表格標題、看更多行、延伸資料、資料來源）3,754 字，比 spec 原訂的 1,800～2,600 多，原因是 Darren 要求補市內移動（第5、6節）；表格 7 張；H2 7 個、H3 16 個 |
 | 圖片 | 還沒選（照流程第 9 步另派） |
 
 **最終結果：`ready_for_user_preview`。**
