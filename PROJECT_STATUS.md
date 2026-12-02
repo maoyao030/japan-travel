@@ -2734,3 +2734,12 @@ Darren：「還剩很多TOKEN 今天先一直寫直到把TOKEN 用完」。寫�
 - 測試：`npm test`（246 項）、`planning:check`、`queue:validate` 通過。
 - 唯一下一步：Darren 看線上的〈稚內交通〉，決定可不可以當交通頁的範本。
 
+
+## 2026-12-02 〈稚內交通〉登記成交通頁的範本（Claude Code）
+
+- Darren：「可以當範本」。雲端 session（他的電腦關機，接不上本機 session），分支 `claude/gifted-curie-guu587`。
+- 已完成：比對 Git 稿件與線上版，文字一樣（`sync-from-live.mjs` 回報不一樣的 21 行都是轉換工具的問題：連結行與第一段的連結被弄掉、有序列點的編號變成 1）；用 `page-models.mjs --add` 登記，範本檔 `page-models/transport/wakkanai-transport.md`，`--check` 通過，`--for=wakkanai-transport` 回 `ready: true`。`transport-writer.md`、`local-writer.md`、`transport-page.md`、`RULES_OVERVIEW.md`、`AGENTS.md`、封包 `review.md` 裡「交通頁還沒有範本」的說法已改。
+- 已決定（Darren）：〈稚內交通〉當交通頁的範本。
+- 尚未完成（照 2026-12-01 段落，沒有變）：別頁對不上的事實（〈宗谷岬交通〉舊時刻、〈稚內景點〉的童夢巴士與野寒布岬末班、寫渡輪站有餐廳的頁、Sarobetsu 3、4 號冬天）等 Darren 說「修」；當地移動兩節沒有新照片；最後一批補名字之後偏好審查與讀者驗收沒重跑；已上線頁面還沒照「連結行說明」「每一塊單獨讀得懂」重查；Cowork 換模型測試；`sync-from-live.mjs` 的連結與編號問題。
+- 阻礙：無。排定工作仍暫停。
+- 唯一下一步：Darren 決定要不要修別頁對不上的事實，或接著做哪一種頁型的範本（景點總覽、單一景點、美食、步道與登山、跨地點）。
