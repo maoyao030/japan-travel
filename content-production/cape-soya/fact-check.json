@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "articleId": "cape-soya",
-  "articleSha256": "1f5e3e6ebcdae393f0eadf0f8706fce505282504d682b1f8f65b863e1da7d0be",
-  "checker": "事實查核 agent（Claude Opus 5.5 子代理，未參與寫作、潤稿或修改；2026-11-02 以 curl 實際讀取各官方頁與 PDF）；2026-11-02 第1輪修改後複查",
-  "checkedAt": "2026-11-01",
+  "articleSha256": "6135981c9c435d1ac2aa92be89e3cf182d110b0b671c3b97335c492c7edb994e",
+  "checker": "事實查核 agent（Claude Opus 5.5 子代理，未參與寫作、潤稿或修改；2026-11-02 以 curl 實際讀取各官方頁與 PDF）；2026-11-02 第1輪修改後複查；2026-12-02 複查（Opus 5.5 事實查核子代理，非作者、非修改者；與稚內交通對齊的修改，重開 12/1 版天北宗谷岬線時刻表 PDF、稚內エリア路線バス頁、運賃表 PDF）",
+  "checkedAt": "2026-12-02",
   "claims": [
     {
       "claimId": "C1",
@@ -39,7 +39,7 @@
       "sourceTitle": "日本最北の地「宗谷岬」で初日の出を見よう！「初日の出inてっぺん」",
       "sourceQuote": "稚内市内から宗谷岬までは片道32km。公共交通機関は路線バスのみで１日４往復。",
       "verdict": "verified",
-      "notes": "時刻表 PDF 上り稚內發 9:30／13:30／16:12／19:30、下り宗谷岬發 7:21／8:44／11:04／15:20，確為4往復（2026-11-02 開 PDF 確認）。"
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。上り稚內發 9:30／13:30／16:12／19:30、下り宗谷岬發 7:21／11:04／15:20／19:16，仍為4往復。"
     },
     {
       "claimId": "C5",
@@ -69,49 +69,49 @@
       "notes": "稚內市觀光手冊建議行程的停留時間，作為編輯建議的依據。"
     },
     {
-      "articleExcerpt": "路線巴士全年用同一份時刻表，一天4個來回。（時刻表）稚內站前→宗谷岬 9:30→10:20、13:30→14:20、16:12→17:02、19:30→20:20；宗谷岬→稚內站前 7:21→8:26、8:44→9:46、11:04→12:04、15:20→16:18",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "上り 稚内駅前ターミナル 9:30／13:30／16:12／19:30 宗谷岬 10:20／14:20／17:02／20:20；下り 宗谷岬 7:21／8:44／11:04／15:20 稚内駅前ターミナル 8:26／9:46／12:04／16:18",
+      "articleExcerpt": "（draft-tagged.md 時刻表）稚內站前→宗谷岬 9:30→10:20、13:30→14:20、16:12→17:02、19:30→20:20；宗谷岬→稚內站前 7:21→8:26、11:04→12:04、15:20→16:18、19:16→20:16",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "上り 稚内駅前ターミナル 9:30／13:30／16:12／19:30 → 宗谷岬 10:20／14:20／17:02／20:20；下り 宗谷岬 7:21／11:04／15:20／19:16 → 稚内駅前ターミナル 8:26／12:04／16:18／20:16",
       "verdict": "verified",
-      "notes": "第1輪新增完整時刻表，逐格對 PDF 一致；通年ダイヤ見稚內エリア路線バス頁。",
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。逐格對 PDF 一致；舊版 8:44→9:46 已刪，新增 19:16→20:16。通年ダイヤ見稚內エリア路線バス頁。",
       "claimId": "C8"
     },
     {
       "claimId": "C9",
-      "articleExcerpt": "早上7:21與8:44這兩班回程，比最早的去程還早開出，16:12與19:30這兩班去程抵達時，15:20的末班回程已經開走。所以當天來回，去程與回程搭得起來的只有三種排法。",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "上り 稚内駅前ターミナル 9:30／13:30／16:12／19:30 → 宗谷岬 10:20／14:20／17:02／20:20；下り 宗谷岬 7:21／8:44／11:04／15:20",
+      "articleExcerpt": "不開車的話，能待多久其實要看巴士的班次。搭一般路線巴士當天來回，比較好排的是下面三種。",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "上り 稚内駅前ターミナル 9:30／13:30／16:12／19:30 → 宗谷岬 10:20／14:20／17:02／20:20；下り 宗谷岬 7:21／11:04／15:20／19:16 → 稚内駅前ターミナル 8:26／12:04／16:18／20:16",
       "verdict": "verified",
-      "notes": "第1輪改寫，重新對時刻表 PDF：上り最早 9:30 發、10:20 到岬；下り 7:21、8:44 早於 10:20；16:12→17:02、19:30→20:20 均晚於 15:20。"
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。當天來回可行組合有 9:30→11:04／15:20／19:16、13:30→15:20／19:16、16:12→19:16；表列三種是停留時間不過長的組合，「比較好排」屬編輯判斷，有時刻撐。"
     },
     {
       "claimId": "C10",
       "articleExcerpt": "中午前回稚內｜9:30→10:20｜11:04→12:04",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "稚内駅前ターミナル 9:30 宗谷岬 10:20；宗谷岬 11:04 稚内駅前ターミナル 12:04",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "稚内駅前ターミナル 9:30 → 宗谷岬 10:20；宗谷岬 11:04 → 稚内駅前ターミナル 12:04",
       "verdict": "verified",
-      "notes": ""
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。時刻與新版一致。"
     },
     {
       "claimId": "C11",
       "articleExcerpt": "下午短暫停留｜13:30→14:20｜15:20→16:18",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "稚内駅前ターミナル 13:30 宗谷岬 14:20；宗谷岬 15:20 稚内駅前ターミナル 16:18",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "稚内駅前ターミナル 13:30 → 宗谷岬 14:20；宗谷岬 15:20 → 稚内駅前ターミナル 16:18",
       "verdict": "verified",
-      "notes": ""
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。時刻與新版一致。"
     },
     {
       "claimId": "C12",
       "articleExcerpt": "加上宗谷丘陵｜9:30→10:20｜15:20→16:18",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "9:30→宗谷岬 10:20；宗谷岬 15:20→稚内駅前ターミナル 16:18",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "稚内駅前ターミナル 9:30 → 宗谷岬 10:20；宗谷岬 15:20 → 稚内駅前ターミナル 16:18",
       "verdict": "verified",
-      "notes": ""
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。時刻與新版一致。"
     },
     {
       "claimId": "C13",
@@ -124,12 +124,12 @@
     },
     {
       "claimId": "C14",
-      "articleExcerpt": "搭16:12或19:30那兩班去，到了岬上就等不到回程車。",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "16:12 → 宗谷岬 17:02；19:30 → 宗谷岬 20:20；下り宗谷岬の最終 15:20",
+      "articleExcerpt": "不過搭16:12那班去的話，17:02到岬上，要等到19:16才有回程車，得在岬上等2個多小時；搭19:30那班去的話，到了岬上就沒有回程車了。",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "上り 稚内駅前ターミナル 16:12 → 宗谷岬 17:02；19:30 → 宗谷岬 20:20；下り 宗谷岬 最終 19:16",
       "verdict": "verified",
-      "notes": "第1輪改寫，對時刻表 PDF。"
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。17:02→19:16 等 2 小時 14 分；19:30 那班 20:20 到岬，最後一班回程 19:16 已開走。"
     },
     {
       "claimId": "C15",
@@ -151,12 +151,12 @@
     },
     {
       "claimId": "C17",
-      "articleExcerpt": "想再走到宗谷丘陵的話，要排在步道開放的5月到10月左右，搭9:30去一路待到15:20的末班車。",
+      "articleExcerpt": "如果想再走到宗谷丘陵，要排在步道開放的5月到10月左右，搭9:30去、一路待到15:20那班車。",
       "sourceUrl": "http://www.wakkanai-cci.or.jp/wakkanai-footpath/course_guide/course_souya/index.html",
       "sourceTitle": "宗谷丘陵コース | 稚内フットパス",
       "sourceQuote": "利用可能期間 5月～10月頃（冬季は通行不可）",
       "verdict": "verified",
-      "notes": "15:20 為宗谷岬發往稚內最後一班（時刻表 PDF）。"
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。步道期間見本來源；9:30→10:20、15:20→16:18 見 12/1 版時刻表 PDF（15:20 已非末班，正文不再寫末班）。"
     },
     {
       "claimId": "C18",
@@ -178,12 +178,12 @@
     },
     {
       "claimId": "C20",
-      "articleExcerpt": "錯過15:20的末班車當天就沒有路線巴士回稚內。",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
-      "sourceQuote": "下り 宗谷岬 7:21／8:44／11:04／15:20（15:20 が最終）",
+      "articleExcerpt": "錯過15:20那班車，要等到19:16才有回程車，20:16回到站前。",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
+      "sourceQuote": "下り 宗谷岬 15:20 → 稚内駅前ターミナル 16:18；宗谷岬 19:16 → 稚内駅前ターミナル 20:16",
       "verdict": "verified",
-      "notes": ""
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。"
     },
     {
       "claimId": "C21",
@@ -278,11 +278,11 @@
     {
       "claimId": "C31",
       "articleExcerpt": "天氣太差時巴士同樣可能停駛。出發前可以直接到稚內站前巴士總站的窗口問，或請住宿的櫃台代打宗谷巴士稚內營業所的電話0162-33-5515。",
-      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r6_08.pdf",
-      "sourceTitle": "天北宗谷岬線バス時刻表 令和5年10月1日改正（令和6年8月1日天北号時刻改正）",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/routebus/w_tenpoku_r8_12.pdf",
+      "sourceTitle": "天北宗谷岬線バス時刻表 令和8年12月1日改正",
       "sourceQuote": "◎ 運行状況のお問い合せは、宗谷バス㈱稚内営業所（0162-33-5515） ◎ 悪天候及び都合により運休する場合があります。",
       "verdict": "verified",
-      "notes": "窗口：宗谷巴士宗谷岬頁列「駅前ターミナル 0162-22-3114」，記念往復乗車券在「駅前ターミナル窓口」販售。"
+      "notes": "2026-12-02 複查：重開 12/1 版時刻表 PDF（轉圖讀）。兩行注意事項在新版 PDF 原文相同。窗口：宗谷巴士宗谷岬頁（routebus/souyacape）2026-12-02 已 404，窗口一事沿用 11-02 查核，另案處理。"
     },
     {
       "claimId": "C32",
@@ -377,11 +377,11 @@
     {
       "claimId": "C42",
       "articleExcerpt": "單程1,600日圓",
-      "sourceUrl": "http://www.soyabus.co.jp/routebus/souyacape",
-      "sourceTitle": "宗谷岬へ行くには | 宗谷バス株式会社",
-      "sourceQuote": "稚内駅前ターミナル⇔バス停「宗谷岬」間は片道1,600円です。",
+      "sourceUrl": "http://www.soyabus.co.jp/app-wp/wp-content/themes/Souyabus-child/images/fare/24_wakkanai_tenpokusouyamisaki-line_fare.pdf",
+      "sourceTitle": "普通旅客運賃表 天北宗谷岬線（１）稚内駅前ターミナル（宗谷岬・鬼志別ターミナル経由）浜頓別高校間（整理番号24）",
+      "sourceQuote": "宗谷岬（行）×駅前ターミナル（列）：1,600（31.2km）",
       "verdict": "verified",
-      "notes": ""
+      "notes": "2026-12-02 複查：原來源 routebus/souyacape 已 404，改對運賃表 PDF（pdftotext 與轉圖讀，宗谷岬 列在 駅前ターミナル 欄為 1,600）。"
     },
     {
       "claimId": "C43",
