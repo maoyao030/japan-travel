@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-food",
-  "articleSha256": "b0ddb7a5e1cce5757c51bfcf535f2446abe88a5d2cb3bc150ea0f031e2e3d29b",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第3輪，比對 food-r2..HEAD 重對變過與新寫的句子，其餘沿用今天第2輪親自讀過的來源）2026-12-02",
+  "articleSha256": "66f503bfa866937d73005725426d58b4441bf893165ebd79b86582726a93d59c",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第4輪，比對 food-r3..HEAD，一覽表各格與大黑屋、大雪地、JR 時刻今天重開；JR 與大雪地用內建瀏覽器讀）2026-12-02",
   "checkedAt": "2026-12-02",
   "claims": [
     {
@@ -34,12 +34,12 @@
     },
     {
       "claimId": "C4",
-      "articleExcerpt": "據說以前旭川養豬業興盛，所以有熬豬骨湯的旭川拉麵，也有用豬內臟做的荷爾蒙，冬天太冷，拉麵的湯面才會浮一層油保溫。到旭川吃飯，可以從拉麵、新子燒、成吉思汗排起，在5・7小路Furarito這條小巷裡，還有荷爾蒙跟炸花枝腳丼。",
+      "articleExcerpt": "據說以前旭川養豬業興盛，所以有熬豬骨湯的旭川拉麵，也有用豬內臟做的荷爾蒙。冬天太冷，拉麵的湯面才會浮一層油保溫。到旭川吃飯，可以從拉麵、新子燒、成吉思汗排起，在5・7小路Furarito這條小巷裡，還有荷爾蒙跟炸花枝腳丼。",
       "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
       "sourceTitle": "市内ラーメン店 – 一般社団法人 旭川観光コンベンション協会",
       "sourceQuote": "かつて旭川は養豚業が盛んだったこともあり、廃棄する骨まで活用しようと豚骨のスープが考え出され…と言われています。／冬場の氷点下20度を超える厳しい寒さのため、表面に油を浮かせた冷めにくいスープ（do-hoku：かつて養豚業が栄え、新鮮な豚の内臓が入手できたことから食されるようになった旭川発祥と言われる塩ホルモン；Furarito s_08、s_23 在小巷內）",
       "verdict": "verified",
-      "notes": "第3輪新寫；「據說」放在句首涵蓋拉麵與荷爾蒙，和原文一致。"
+      "notes": "第4輪只拆句，內容不變。"
     },
     {
       "claimId": "C5",
@@ -61,12 +61,12 @@
     },
     {
       "claimId": "C7",
-      "articleExcerpt": "選擇表｜旭川拉麵｜什麼時候吃得到：這頁介紹的店多半晚上8點前後收，山頭火開到22:00",
+      "articleExcerpt": "選擇表｜旭川拉麵｜什麼時候吃得到：蜂屋五條創業店19:50收，山頭火旭川本店開到22:00",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
       "sourceQuote": "営業時間 10：30〜19：50（拉麵村：11:00～20:00；山頭火旭川本店：11：00 AM - 10：00 PM）",
       "verdict": "verified",
-      "notes": "第2輪 C7 已解決。"
+      "notes": "第4輪改成兩家具名，成立。"
     },
     {
       "claimId": "C8",
@@ -88,7 +88,7 @@
     },
     {
       "claimId": "C10",
-      "articleExcerpt": "選擇表｜荷爾蒙｜據說發源於旭川的鹽味豬內臟，七輪屋的蔥鹽口感Q彈滑順",
+      "articleExcerpt": "選擇表｜荷爾蒙｜據說發源於旭川的鹽味豬內臟，炭火燒肉荷爾蒙七輪屋的蔥鹽荷爾蒙口感Q彈滑順",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
       "sourceQuote": "旭川発祥と言われる塩ホルモン（Furarito s_08：ネギ塩ほるもん…プリプリ＆なめらか食感）",
@@ -115,12 +115,12 @@
     },
     {
       "claimId": "C13",
-      "articleExcerpt": "H2 旭川拉麵｜豬骨魚介醬油湯，湯面一層油保溫；一碗端上來是豬骨加魚介的雙湯頭，湯面浮一層油讓湯不容易冷，麵是含水少的捲麵，湯才沾得上",
+      "articleExcerpt": "H2 旭川拉麵｜豬骨魚介醬油湯，湯面一層油保溫；一碗端上來是豬骨加魚介的雙湯頭，湯面浮一層油讓湯不容易冷，麵是含水少的捲麵，湯才沾得上；白天在市中心選蜂屋五條創業店，晚上選山頭火旭川本店，想一次比好幾家就去旭川拉麵村",
       "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
       "sourceTitle": "市内ラーメン店 – 一般社団法人 旭川観光コンベンション協会",
       "sourceQuote": "豚骨の強い匂いを消し…煮干しや昆布など魚介類を合わせる…表面に油を浮かせた冷めにくいスープとし、そのスープを十分にからませるために色白で水分が少ない中太の縮れ麺",
       "verdict": "verified",
-      "notes": ""
+      "notes": "第4輪加的選店句是從各店時間推出的建議（蜂屋～19:50、山頭火～22:00、拉麵村7家），成立。"
     },
     {
       "claimId": "C14",
@@ -160,12 +160,12 @@
     },
     {
       "claimId": "C18",
-      "articleExcerpt": "Furarito的介紹說，蜂屋是旭川拉麵歷史最久的老店，這家是蜂屋的創業店，在Furarito小巷裡，從旭川站走路約11分鐘",
+      "articleExcerpt": "據說蜂屋是旭川拉麵歷史最久的老店，這家是蜂屋的第一家店，在旭川燒鳥小巷5・7小路Furarito裡，從旭川站走路約11分鐘",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
-      "sourceQuote": "旭川ラーメン最古の歴史を持つ蜂屋の創業店。／5・7小路ふらりーと内（access.html：JR旭川駅より徒歩約11分）",
+      "sourceQuote": "旭川ラーメン最古の歴史を持つ蜂屋の創業店。／住所 北海道旭川市５条通７丁目 5・7小路ふらりーと内（access.html：JR旭川駅より徒歩約11分）",
       "verdict": "verified",
-      "notes": "第1輪 C23、C24 已解決。"
+      "notes": "原文是 Furarito 店家介紹頁的肯定句；正文用「據說」比原文弱，不算說過頭（青葉也是1947年創業，用「據說」恰當）。「創業店」寫成「第一家店」意思相同（蜂屋創業的那一家店）。"
     },
     {
       "claimId": "C19",
@@ -178,12 +178,12 @@
     },
     {
       "claimId": "C20",
-      "articleExcerpt": "H3 山頭火旭川本店｜不煮沸的白色豬骨湯，拉麵開到晚上10點",
+      "articleExcerpt": "H3 山頭火旭川本店｜不再煮沸的白色豬骨湯，拉麵開到晚上10點",
       "sourceUrl": "https://www.santouka.co.jp/story",
       "sourceTitle": "山頭火物語 - らーめん山頭火",
       "sourceQuote": "長い時間をかけて豚骨を煮出し、出来上がった白いスープは、旨みと香りを大切にしたいという想いから、再沸騰させることはいたしません。",
-      "verdict": "incorrect",
-      "notes": "第2輪是查核者建議寫「不煮沸」，這個建議本身說錯了：原文是長時間熬豬骨（有煮），熬好之後「不再煮沸」。正文那句寫「不再煮沸」，是對的；H3 要跟正文一致。"
+      "verdict": "verified",
+      "notes": "第3輪 C20 已解決。"
     },
     {
       "claimId": "C21",
@@ -196,12 +196,12 @@
     },
     {
       "claimId": "C22",
-      "articleExcerpt": "本店開到22:00，最後點餐是21:30，湯用完就會提早收",
+      "articleExcerpt": "本店在1條通8丁目，開到22:00，21:30前要點餐",
       "sourceUrl": "https://www.santouka.co.jp/shop-jp",
       "sourceTitle": "国内店舗 - らーめん山頭火",
-      "sourceQuote": "旭川本店 営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM）※スープが無くなり次第終了",
+      "sourceQuote": "旭川本店 営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM）…住所／北海道旭川市1条通8丁目348番地6 MANNY BLD 1F",
       "verdict": "verified",
-      "notes": ""
+      "notes": "位置與時間成立。正文拿掉「湯用完就收」，一覽表有保留。"
     },
     {
       "claimId": "C23",
@@ -214,7 +214,7 @@
     },
     {
       "claimId": "C24",
-      "articleExcerpt": "常設的有7家，另外還有全國名店期間限定進駐的一家，想比湯頭的話，天金是豬骨加雞骨熬整整兩天、不用蔬菜跟魚，Saijo是整隻烏骨雞熬湯，一徹庵則是魚高湯配豬骨",
+      "articleExcerpt": "常設的有7家，另外還有全國名店期間限定進駐的一家。想比湯頭的話，村裡的店家中，天金是豬骨加雞骨熬整整兩天…",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
       "sourceQuote": "青葉／いってつ庵／一心／天金／山頭火／さいじょう／梅光軒／ラーメンキャラバン 全国の名店が期間限定でやってくる／野菜や魚を一切使わず、豚骨・鶏ガラを丸2日間…／烏骨鶏を丸ごと煮込み／数種類の魚だしを豚骨とブレンド",
@@ -232,6 +232,15 @@
     },
     {
       "claimId": "C26",
+      "articleExcerpt": "不過特急不停南永山站，往旭川的車班次不多，中午前後還會空好幾個小時，去之前要先看好回程的班次（一覽表「搭JR要先看好回程班次」）",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php?node=%E5%8D%97%E6%B0%B8%E5%B1%B1&linename=%EF%BC%AA%EF%BC%B2%E7%9F%B3%E5%8C%97%E6%9C%AC%E7%B7%9A&directionname=%E6%97%AD%E5%B7%9D&next_node_id=4462&directionname2=%E4%B8%8A%E5%B7%9D%E3%83%BB%E9%81%A0%E8%BB%BD%7C4517",
+      "sourceTitle": "駅発時刻表|北海道旅客鉄道株式会社（南永山駅 ＪＲ石北本線 旭川方面，瀏覽器讀取）",
+      "sourceQuote": "南永山駅ＪＲ石北本線旭川方面：6時57／7時46／8時22／9時37／15時58／17時01／18時35／19時34／21時11（※JRデータの内容は…「JR時刻表」令和8年12月号に基づいています）",
+      "verdict": "verified",
+      "notes": "2026-12-02 用內建瀏覽器讀 JR 北海道駅発時刻表，資料依令和8年12月號。往旭川一天9班，9:37之後下一班15:58，中午空6小時多，結論仍成立；發車表上沒有特急標記（特急不停南永山，F468）。頁面禁止轉載時刻表，正文沒有列時刻，合規。"
+    },
+    {
+      "claimId": "C27",
       "articleExcerpt": "店裡有外文菜單，也能用PayPay付款，各店收店的時間不一樣，排在午餐最保險",
       "sourceUrl": "https://www.ramenmura.com/",
       "sourceTitle": "あさひかわラーメン村",
@@ -240,7 +249,7 @@
       "notes": ""
     },
     {
-      "claimId": "C27",
+      "claimId": "C28",
       "articleExcerpt": "H2 新子燒｜《孤獨的美食家》五郎吃到再添一碗飯；2016年1月1日播出的《孤獨的美食家》旭川篇，主角五郎吃新子燒吃到再添一碗飯，老闆娘還把醬汁淋在飯上",
       "sourceUrl": "https://www.tv-tokyo.co.jp/kodokunogurume_hokkaido_sp/",
       "sourceTitle": "孤独のグルメお正月スペシャル～真冬の北海道・旭川出張編：テレビ東京",
@@ -249,7 +258,7 @@
       "notes": ""
     },
     {
-      "claimId": "C28",
+      "claimId": "C29",
       "articleExcerpt": "新子燒是戰後在旭川誕生的料理，把半隻嫩雞直接烤、不先刷醬，當時肉很貴，不常吃得到，現在是旭川人的庶民大餐",
       "sourceUrl": "https://www.shinkoyaki.com/about",
       "sourceTitle": "新子焼きについて | 旭川名物“新子焼き”の会（瀏覽器讀取）",
@@ -258,7 +267,7 @@
       "notes": "瀏覽器讀到全文。「素焼き」寫成「直接烤、不先刷醬」可以：素焼き是不沾醬汁直接烤；銀貓官網與 Furarito 頁也是先烤再裹醬汁，不衝突。"
     },
     {
-      "claimId": "C29",
+      "claimId": "C30",
       "articleExcerpt": "料理界把年輕的叫「新子」，所以烤嫩雞的叫新子燒，烤成雞的則叫山賊燒",
       "sourceUrl": "https://www.shinkoyaki.com/about",
       "sourceTitle": "新子焼きについて | 旭川名物“新子焼き”の会（瀏覽器讀取）",
@@ -267,8 +276,8 @@
       "notes": "瀏覽器讀到原文。第1輪 C41 已解決。「親鳥」是長大的母雞或種雞，譯「成雞」意思沒錯；原文用「…ってなったんだとさ」（據說是這樣定的），正文寫成肯定句也可以接受。"
     },
     {
-      "claimId": "C30",
-      "articleExcerpt": "H3 燒鳥專門銀貓｜門口的狸貓招牌，下午1點就開；在Furarito小巷裡，門口是寫著「不准直接走過去」的狸貓招牌，13:00一開門，小巷就飄著烤雞的香味",
+      "claimId": "C31",
+      "articleExcerpt": "H3 燒鳥專門銀貓｜門口的狸貓招牌，下午1點就開；在旭川的燒鳥小巷5・7小路Furarito裡，門口是寫著「不准直接走過去」的狸貓招牌…",
       "sourceUrl": "https://furari-to.net/shop/s_06.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥専門 ぎんねこ",
       "sourceQuote": "「素通りは許しませんぞ」と書かれた、たぬきの看板が目印。昼13時の営業開始から焼き鳥の香ばしいにおいを路地に漂わせ",
@@ -276,7 +285,7 @@
       "notes": ""
     },
     {
-      "claimId": "C31",
+      "claimId": "C32",
       "articleExcerpt": "用的是北海道中札內產、沒冷凍過的嫩雞，連翅膀的半隻，炭火烤過再裹上祕傳醬汁",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店（瀏覽器讀取）",
@@ -285,16 +294,16 @@
       "notes": "第2輪 C33 已解決；事實表 F962 一列和官網原文一致。"
     },
     {
-      "claimId": "C32",
-      "articleExcerpt": "1950年創業，新子燒是這家的招牌",
+      "claimId": "C33",
+      "articleExcerpt": "1950年創業，新子燒是這家的招牌。這家週一公休",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店（瀏覽器讀取）",
-      "sourceQuote": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店／ぎんねこの定番メニュー 新子焼き",
+      "sourceQuote": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店／ぎんねこの定番メニュー 新子焼き／営業時間 13:00〜22:00 月曜日定休",
       "verdict": "verified",
       "notes": "第2輪 C34 已解決。"
     },
     {
-      "claimId": "C33",
+      "claimId": "C34",
       "articleExcerpt": "這家不接受訂位，烤一份要30分鐘，所以一進門就先點",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店（瀏覽器讀取）",
@@ -303,8 +312,8 @@
       "notes": "瀏覽器讀到官網原文；週一公休第3輪移到一天排法與一覽表。"
     },
     {
-      "claimId": "C34",
-      "articleExcerpt": "H3 燒鳥爛漫｜用手抓著、吸著手指吃的新子燒；也在Furarito小巷裡，1946年創業，店家說新子燒要「用手抓著、吸著手指吃」",
+      "claimId": "C35",
+      "articleExcerpt": "H3 燒鳥爛漫｜用手抓著、吸著手指吃的新子燒；在旭川的燒鳥小巷5・7小路Furarito裡，1946年創業，店家說新子燒要「用手抓著、吸著手指吃」",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
       "sourceQuote": "名物の新子は手づかみで指をしゃぶりながらどうぞ。／1946年の創業以来",
@@ -312,8 +321,8 @@
       "notes": "原文是 Furarito 的店家介紹頁，第3輪又改回「店家說」；可以接受，想更精確可寫「店家介紹寫」。"
     },
     {
-      "claimId": "C35",
-      "articleExcerpt": "這家17:30才開，所以下午想吃新子燒要去銀貓，晚上兩家都可以選",
+      "claimId": "C36",
+      "articleExcerpt": "這家17:30才開，所以下午想吃新子燒要去同一條小巷、下午1點就開的燒鳥專門銀貓，晚上兩家都可以選",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
       "sourceQuote": "営業時間 17：30〜22：00（銀貓：13:00〜22:00）",
@@ -321,17 +330,17 @@
       "notes": ""
     },
     {
-      "claimId": "C36",
-      "articleExcerpt": "北海道吃羊肉，要回到大正時代：那時羊毛進口困難，國家獎勵養綿羊，戰後改養肉羊，據說成吉思汗就是為了推廣吃羊肉而紮根的料理",
+      "claimId": "C37",
+      "articleExcerpt": "H2 旭川成吉思汗｜大黑屋的厚切羔羊肉沾祕傳醬汁；成吉思汗是烤羊肉的料理，據說在北海道是為了推廣吃羊肉才紮根的",
       "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/jingisukan_hokkaido.html",
       "sourceTitle": "ジンギスカン／成吉思汗 北海道 | うちの郷土料理：農林水産省",
-      "sourceQuote": "大正時代…羊毛の輸入が困難になると、国策として、綿羊飼育が奨励された。当時、北海道でも綿羊飼育が盛んとなり、このころから羊肉が食べられるようになったといわれている。…北海道内では綿洋飼育から羊肉用の飼育へと変わっていった。「ジンギスカン」は当時の羊肉消費拡大のために根づいた料理といわれている。",
+      "sourceQuote": "北海道内では綿洋飼育から羊肉用の飼育へと変わっていった。「ジンギスカン」は当時の羊肉消費拡大のために根づいた料理といわれている。",
       "verdict": "verified",
-      "notes": "第3輪已照建議改成「北海道吃羊肉」。原文大正時代那句也是「といわれている」，句末的「據說」可接受。"
+      "notes": "第4輪縮短，「據說」對應「といわれている」。"
     },
     {
-      "claimId": "C37",
-      "articleExcerpt": "羔羊的腥味少，怕羊腥味的人也比較好入口",
+      "claimId": "C38",
+      "articleExcerpt": "羔羊的腥味少，怕羊腥味的人也比較好入口，在旭川可以去成吉思汗大黑屋吃",
       "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/jingisukan_hokkaido.html",
       "sourceTitle": "ジンギスカン／成吉思汗 北海道 | うちの郷土料理：農林水産省",
       "sourceQuote": "「ラム」は、臭みが少ないのが特徴",
@@ -339,25 +348,25 @@
       "notes": ""
     },
     {
-      "claimId": "C38",
-      "articleExcerpt": "（大黑屋）17:00才開，是晚餐的事，想吃最好先訂位",
+      "claimId": "C39",
+      "articleExcerpt": "（大黑屋）從旭川站走路約11分鐘，晚上才開，一直開到深夜，想吃最好先訂位",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
-      "sourceQuote": "店名 旭川成吉思汗 大黒屋 旭川五丁目店／営業時間 全日 17:00～23:30（LO23:00)",
+      "sourceQuote": "道順 徒歩11分／営業時間 全日 17:00～23:30（LO23:00)",
       "verdict": "verified",
-      "notes": "第3輪已改「最好」，和現場等候不再打架。"
-    },
-    {
-      "claimId": "C39",
-      "articleExcerpt": "每個月下旬開放下個月的預約，預約只接開店那一場，全員到齊才會帶位，超過預約時間就取消，位子改給現場等候的客人",
-      "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
-      "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店 | かんたんネット予約【公式】",
-      "sourceQuote": "当月下旬に翌月の予約が可能となります／ご予約は、混雑を避けるためオープン時間のみ／ご予約頂いた人数がお揃いでなければご案内できません／ご予約時間を過ぎた際には、お待ちいただいているお客様を優先的にご案内する為キャンセル",
-      "verdict": "verified",
-      "notes": ""
+      "notes": "2026-12-02 curl 與瀏覽器各讀一次，都寫全日17:00～23:30；「深夜」指23:30，可以。"
     },
     {
       "claimId": "C40",
+      "articleExcerpt": "每個月下旬開放下個月的預約，預約只接開店那一場，開店時間依月份不同。全員到齊才會帶位…",
+      "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
+      "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店 | かんたんネット予約【公式】",
+      "sourceQuote": "当月下旬に翌月の予約が可能となります／オープン時間の関係で9月、10月、11月で予約時間が変更になっております。9月のご予約は【15:00のみ】…10月…【16:00のみ】…11月…【17:00のみ】",
+      "verdict": "verified",
+      "notes": "2026-12-02 重讀 toreta，仍只列到11月，12月以後的開店時間沒寫。"
+    },
+    {
+      "claimId": "C41",
       "articleExcerpt": "網路預約不能指定座位，當天也不能改人數，人數要先決定好，沒訂到的話，也可以直接到店裡現場等候",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店 | かんたんネット予約【公式】",
@@ -366,7 +375,7 @@
       "notes": "現場等候是從「お待ちいただいているお客様」推得出。"
     },
     {
-      "claimId": "C41",
+      "claimId": "C42",
       "articleExcerpt": "大黑屋在旭川只有這一家，函館、札幌等地還有分店，訂位的時候要選對「旭川店」",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店 | かんたんネット予約【公式】",
@@ -375,7 +384,7 @@
       "notes": ""
     },
     {
-      "claimId": "C42",
+      "claimId": "C43",
       "articleExcerpt": "H3 成吉思汗大黑屋｜厚切、柔軟的羔羊肉，一個人也能坐吧檯；招牌是厚切、柔軟的羔羊肉，沾祕傳醬汁吃，有包廂也有吧檯，一個人也可以坐",
       "sourceUrl": "https://daikoku-jgs.com/",
       "sourceTitle": "【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
@@ -384,16 +393,25 @@
       "notes": ""
     },
     {
-      "claimId": "C43",
-      "articleExcerpt": "H3 大雪地啤酒館｜百年倉庫裡喝自釀啤酒，也吃得到成吉思汗；離旭川站很近，建築從明治時代起當倉庫用，2001年列為文化財，裡面固定有4到5種自釀啤酒，也有成吉思汗",
+      "claimId": "C44",
+      "articleExcerpt": "H3 大雪地啤酒館｜百年倉庫裡喝自釀啤酒…；在宮下通11丁目，離旭川站很近，建築從明治時代起當倉庫用，2001年列為文化財。裡面固定有4到5種自釀啤酒，也有成吉思汗",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "店舗概要／アクセス – 大雪地ビール株式会社",
-      "sourceQuote": "明治から続いて倉庫として使われていたこの大雪地ビール館の建物が、平成13年12月4日…「文化財登録」…／旭川駅からも非常に近いところにあります（do-hoku：地ビールは、常時４～５種類！…ジンギスカン）",
+      "sourceQuote": "〒070-0030 北海道旭川市宮下通り11丁目1604番地の1／旭川駅からも非常に近い／明治から続いて倉庫として使われていた…平成13年12月4日…「文化財登録」",
       "verdict": "verified",
       "notes": "明治時代最晚到1912年，「百年倉庫」成立。"
     },
     {
-      "claimId": "C44",
+      "claimId": "C45",
+      "articleExcerpt": "大黑屋訂不到、或是過年休息的時候，可以去這一家（大雪地啤酒館）",
+      "sourceUrl": "https://ji-beer.com/restaurant/access/",
+      "sourceTitle": "店舗概要／アクセス – 大雪地ビール株式会社",
+      "sourceQuote": "※年末年始は12/31と1/1が休館日とさせていただきます（大黑屋：年末年始休業期間 12月31日～1月2日）",
+      "verdict": "incorrect",
+      "notes": "大黑屋過年休12/31～1/2，大雪地也休12/31、1/1，兩家只有1/2錯開。「過年休息的時候可以去這一家」在12/31、1/1不成立。"
+    },
+    {
+      "claimId": "C46",
       "articleExcerpt": "這裡也吃得到做成中華風的旭川醬油炒麵，晚餐可以跟成吉思汗、啤酒一次點齊",
       "sourceUrl": "http://www.asahikawa-shouyuyakisoba.com/shop/",
       "sourceTitle": "食べられるお店｜旭川しょうゆ焼きそば",
@@ -402,7 +420,7 @@
       "notes": "名單頁寫「詳細につきましては各店舗にお問い合わせください」，沒寫晚餐有沒有；程度可接受。"
     },
     {
-      "claimId": "C45",
+      "claimId": "C47",
       "articleExcerpt": "H2 5・7小路Furarito｜冬天點冰燈的燒鳥小巷；這裡原本是市場，經過1939年的大火跟戰後的改變，才變成現在連酒行、蔬果店在內有18家店的樣子",
       "sourceUrl": "https://furari-to.net/about.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | ふらりーとについて",
@@ -411,7 +429,7 @@
       "notes": "第3輪縮短，事實不變。"
     },
     {
-      "claimId": "C46",
+      "claimId": "C48",
       "articleExcerpt": "5・7小路Furarito是離旭川站走路約11分鐘的燒鳥小巷，冬天會點冰燈。拉麵的蜂屋五條創業店、新子燒的銀貓跟燒鳥爛漫、荷爾蒙的七輪屋、炸花枝腳丼的天勇都在這條巷子裡，一晚可以在這裡吃好幾樣",
       "sourceUrl": "https://furari-to.net/access.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | アクセスマップ",
@@ -420,7 +438,7 @@
       "notes": "五家都在小巷內成立。「一晚吃好幾樣」：週一到週六17:30～19:50五家同時開；週日天勇16:00收、爛漫休，週一銀貓休，仍有三四家，成立。"
     },
     {
-      "claimId": "C47",
+      "claimId": "C49",
       "articleExcerpt": "鹽荷爾蒙是用鹽味醬汁醃過的豬內臟，據說因為以前旭川養豬興盛、拿得到新鮮的內臟，所以大家開始吃，也發源於旭川",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -429,17 +447,17 @@
       "notes": ""
     },
     {
-      "claimId": "C48",
-      "articleExcerpt": "H2 荷爾蒙｜Q彈滑順的蔥鹽荷爾蒙；炭火燒肉荷爾蒙七輪屋的荷爾蒙每天進生的、自己處理，切得薄、好入口，最受歡迎的蔥鹽荷爾蒙口感Q彈滑順",
+      "claimId": "C50",
+      "articleExcerpt": "H2 旭川荷爾蒙｜七輪屋Q彈滑順的蔥鹽豬內臟；炭火燒肉荷爾蒙七輪屋在旭川的燒鳥小巷5・7小路Furarito裡，荷爾蒙每天進生的、自己處理，切得薄、好入口，最受歡迎的蔥鹽荷爾蒙口感Q彈滑順",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
-      "sourceQuote": "毎日「生」で仕入れて丁寧に仕込むホルモン／ネギ塩ほるもん…一番人気メニュー。「生」ならではの、プリプリ＆なめらか食感（官網：七輪屋のホルモンは薄くて食べやすいのが特徴）",
+      "sourceQuote": "毎日「生」で仕入れて丁寧に仕込むホルモン／ネギ塩ほるもん…一番人気メニュー。「生」ならではの、プリプリ＆なめらか食感（官網：七輪屋のホルモンは薄くて食べやすいのが特徴）／住所 北海道旭川市５条通７丁目 5・7小路ふらりーと内",
       "verdict": "verified",
-      "notes": "成立。蔥鹽荷爾蒙寫在鹽荷爾蒙定義之前，官方沒說七輪屋的蔥鹽就是旭川傳統的醃漬鹽荷爾蒙；目前沒有寫成等號，可接受。"
+      "notes": "H2 用「蔥鹽豬內臟」：Furarito 頁寫「昔ながらの豚ホルモン」（官網），蔥鹽是 ネギ塩ほるもん，成立。"
     },
     {
-      "claimId": "C49",
-      "articleExcerpt": "這家17:00才開，週二公休，另外還有不定期公休，燒鳥爛漫跟銀貓都在同一條巷子裡",
+      "claimId": "C51",
+      "articleExcerpt": "這家17:00才開，週二公休，另外還有不定期公休，晚餐最好留個備案，燒鳥爛漫跟燒鳥專門銀貓都跟七輪屋在同一條巷子裡",
       "sourceUrl": "http://www.shichirinya.info",
       "sourceTitle": "炭火焼肉ほるもん七輪屋【公式】",
       "sourceQuote": "営業時間：17：00～23：00／定休日：火曜日 他、不定休あり",
@@ -447,7 +465,7 @@
       "notes": ""
     },
     {
-      "claimId": "C50",
+      "claimId": "C52",
       "articleExcerpt": "H2 炸花枝腳丼｜站著吃的花枝腳天婦羅蓋飯；炸花枝腳丼是把花枝腳天婦羅放在飯上，淋甜鹹的醬汁，是旭川的靈魂美食，多半在當地的蕎麥麵店吃到",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -456,8 +474,8 @@
       "notes": "「站著吃」是天勇的吃法，H2 寫在料理上，但這頁只介紹天勇一家，可接受。"
     },
     {
-      "claimId": "C51",
-      "articleExcerpt": "立食蕎麥麵屋天勇全部都是站著吃的吧檯，自稱是炸花枝腳丼的發源店，創業50年以上；最受歡迎的是丼加蕎麥麵的套餐，醬汁甜鹹、份量足",
+      "claimId": "C53",
+      "articleExcerpt": "立食蕎麥麵屋天勇在旭川的燒鳥小巷5・7小路Furarito裡，全部都是站著吃的吧檯，自稱是炸花枝腳丼的發源店，創業50年以上；點餐時可以選炸花枝腳丼加蕎麥麵的套餐，這是店裡最受歡迎的組合，份量足",
       "sourceUrl": "https://furari-to.net/shop/s_23.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 立ち喰いそば屋 天勇",
       "sourceQuote": "旭川のソウルフード「ゲソ丼」発祥の立ち食いそば屋です。…創業から50年以上…げそ丼セット…ダントツ人気セット！甘辛いタレ…ボリュームも満点！／全席立ち喰いカウンター",
@@ -465,8 +483,8 @@
       "notes": ""
     },
     {
-      "claimId": "C52",
-      "articleExcerpt": "早上9:30天勇就開了，可以先吃一份炸花枝腳丼當早餐",
+      "claimId": "C54",
+      "articleExcerpt": "早上9:30立食蕎麥麵屋天勇就開了，可以先吃一份炸花枝腳丼當早餐",
       "sourceUrl": "https://furari-to.net/shop/s_23.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 立ち喰いそば屋 天勇",
       "sourceQuote": "月～土曜日 9：30～21：00／日曜日 9：30～16：00",
@@ -474,8 +492,8 @@
       "notes": ""
     },
     {
-      "claimId": "C53",
-      "articleExcerpt": "中午到Furarito的蜂屋五條創業店吃拉麵",
+      "claimId": "C55",
+      "articleExcerpt": "中午到燒鳥小巷5・7小路Furarito的蜂屋五條創業店吃拉麵",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
       "sourceQuote": "営業時間 10：30〜19：50",
@@ -483,8 +501,8 @@
       "notes": "官方頁定休日只寫12/31、1/1；好運日本行與 Tabelog 2026 百名店頁寫週四休，照一天排法週四可能撲空，見說過頭清單。"
     },
     {
-      "claimId": "C54",
-      "articleExcerpt": "下午1點銀貓開門（週一公休），這時候點新子燒，烤要30分鐘，剛好在小巷裡等",
+      "claimId": "C56",
+      "articleExcerpt": "下午1點燒鳥專門銀貓開門（週一公休），這時候點新子燒，烤要30分鐘，剛好在小巷裡等。一個人的話，這幾樣挑兩三樣就夠了",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店（瀏覽器讀取）",
       "sourceQuote": "営業時間 13:00〜22:00 月曜日定休／焼くのに30分かかります。",
@@ -492,8 +510,8 @@
       "notes": "第3輪已補週一公休。"
     },
     {
-      "claimId": "C55",
-      "articleExcerpt": "晚上訂大黑屋17:00開店那一場吃成吉思汗，吃完再走去Furarito或三六街續攤",
+      "claimId": "C57",
+      "articleExcerpt": "晚上訂成吉思汗大黑屋開店那一場吃成吉思汗，吃完再走去Furarito或三六街續攤",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
       "sourceQuote": "営業時間 全日 17:00～23:30（toreta：ご予約は…オープン時間のみ）",
@@ -501,7 +519,7 @@
       "notes": "toreta 目前只列到11月的預約時段（17:00），官網店頁寫全日17:00開。"
     },
     {
-      "claimId": "C56",
+      "claimId": "C58",
       "articleExcerpt": "三六街是僅次於札幌薄野的北海道第二大鬧區，約有1,000家餐飲店",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -510,7 +528,7 @@
       "notes": ""
     },
     {
-      "claimId": "C57",
+      "claimId": "C59",
       "articleExcerpt": "一個人的話，大黑屋有吧檯，Harete屋台村也歡迎一個人，有25家店，從旭川站走路約15分鐘",
       "sourceUrl": "https://www.asahikawaharete.com/",
       "sourceTitle": "旭川はれて屋台村 | 旭川はれて | Japan, 北海道旭川市（瀏覽器讀取）",
@@ -519,8 +537,8 @@
       "notes": "2026-12-02 用內建瀏覽器讀到官網原文。第1輪 C72 已解決。"
     },
     {
-      "claimId": "C58",
-      "articleExcerpt": "最後還想吃一碗拉麵的話，山頭火旭川本店開到22:00，21:30前要點餐，湯用完就會提早收",
+      "claimId": "C60",
+      "articleExcerpt": "最後還想吃一碗拉麵的話，山頭火旭川本店開到22:00，21:30前要點餐",
       "sourceUrl": "https://www.santouka.co.jp/shop-jp",
       "sourceTitle": "国内店舗 - らーめん山頭火",
       "sourceQuote": "旭川本店 営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM）※スープが無くなり次第終了",
@@ -528,8 +546,8 @@
       "notes": "第3輪已補最後點餐，也拿掉「只有」。"
     },
     {
-      "claimId": "C59",
-      "articleExcerpt": "拉麵村在郊外，要比一輪的話得另外排一段白天",
+      "claimId": "C61",
+      "articleExcerpt": "旭川拉麵村在郊外，要比一輪的話得另外排一段白天",
       "sourceUrl": "https://www.atca.jp/kankouspoy/%e3%81%82%e3%81%95%e3%81%b2%e3%81%8b%e3%82%8f%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e6%9d%91/",
       "sourceTitle": "あさひかわラーメン村 – 一般社団法人 旭川観光コンベンション協会",
       "sourceQuote": "通常営業 11：00〜20：00（季節・店舗により異なる場合があります）／ＪＲ旭川駅から車で20分",
@@ -537,7 +555,7 @@
       "notes": ""
     },
     {
-      "claimId": "C60",
+      "claimId": "C62",
       "articleExcerpt": "看更多：[旭川住宿](/places/asahikawa/stay/)｜站前與市中心的飯店比較",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
@@ -546,62 +564,62 @@
       "notes": "sourceUrl 只是格式需要，依據是封包小標題。"
     },
     {
-      "claimId": "C61",
-      "articleExcerpt": "H3 12月31日到1月初，哪些店會休？；跨年前後有幾家會休：大黑屋12月31日到1月2日，蜂屋五條創業店跟大雪地啤酒館12月31日、1月1日",
+      "claimId": "C63",
+      "articleExcerpt": "H3 12月31日到1月初，旭川哪些餐廳會休？；12月31日跟1月1日，成吉思汗大黑屋、蜂屋五條創業店、大雪地啤酒館都休息",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
       "sourceQuote": "年末年始休業期間 12月31日～1月2日（蜂屋 s_14：定休日 12月31日、1月1日；大雪地：年末年始は12/31と1/1が休館日）",
       "verdict": "verified",
-      "notes": "「有幾家」沒有說只有這幾家，成立。"
+      "notes": "三家的日期都對得到官方原文。大黑屋那一行：curl 抓的伺服器原始碼有，瀏覽器顯示的畫面沒有出現（可能被隱藏），之後重查要再看。"
     },
     {
-      "claimId": "C62",
-      "articleExcerpt": "6月到12月還有北海道產薩福克的生羊肉（七輪屋）",
-      "sourceUrl": "https://furari-to.net/shop/s_08.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
-      "sourceQuote": "サフォーク（生ラム）…※季節限定（6〜12月）（官網：北海道産のサフォーク）",
-      "verdict": "verified",
-      "notes": "第3輪從年底年初移到荷爾蒙那節。"
+      "claimId": "C64",
+      "articleExcerpt": "1月2日只有成吉思汗大黑屋還在休，晚餐可以改去大雪地啤酒館，不過那裡週日公休",
+      "sourceUrl": "https://ji-beer.com/restaurant/access/",
+      "sourceTitle": "店舗概要／アクセス – 大雪地ビール株式会社",
+      "sourceQuote": "休館日 「毎週日曜日」…※年末年始は12/31と1/1が休館日",
+      "verdict": "unsupported",
+      "notes": "三家之間的比較成立：大雪地官方只寫12/31、1/1休，1/2照公休規則有開（2027-01-02是週六）。但「1月2日只有大黑屋還在休」沒有限定範圍，會讀成這頁其他店1/2都有開；銀貓、爛漫、七輪屋、天勇、山頭火、拉麵村的年末年始都沒有官方來源。"
     },
     {
-      "claimId": "C63",
-      "articleExcerpt": "一覽｜蜂屋五條創業店｜醬油拉麵｜白天｜19:50收，不能刷卡，12/31、1/1休，從旭川站走路約11分鐘",
+      "claimId": "C65",
+      "articleExcerpt": "一覽｜蜂屋五條創業店｜醬油拉麵｜5・7小路Furarito，從旭川站走路約11分鐘｜10:30～19:50｜不能刷卡，12/31、1/1休",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
-      "sourceQuote": "営業時間 10：30〜19：50／定休日 12月31日、1月1日／クレジットカード 不可（access.html：徒歩約11分）",
+      "sourceQuote": "営業時間 10：30〜19：50／定休日 12月31日、1月1日／クレジットカード 不可（access.html：JR旭川駅より徒歩約11分）",
       "verdict": "verified",
       "notes": "好運日本行與 Tabelog 2026 百名店頁寫週四休，官方 Furarito 頁沒寫，仍待有瀏覽器的 session 看蜂屋 Instagram；照官方寫可接受。"
     },
     {
-      "claimId": "C64",
-      "articleExcerpt": "一覽｜山頭火旭川本店｜白色豬骨湯拉麵｜午餐到晚餐｜週四休（遇假日照開），最後點餐21:30，湯用完就收",
+      "claimId": "C66",
+      "articleExcerpt": "一覽｜山頭火旭川本店｜白色豬骨湯拉麵｜1條通8丁目｜11:00～22:00（最後點餐21:30）｜週四休（遇假日照開），湯用完就收",
       "sourceUrl": "https://www.santouka.co.jp/shop-jp",
       "sourceTitle": "国内店舗 - らーめん山頭火",
-      "sourceQuote": "定休日／木曜（但し、木曜が祝日の場合は通常営業致します）／ラストオーダー 9：30PM／スープが無くなり次第終了",
+      "sourceQuote": "営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM）※スープが無くなり次第終了／定休日／木曜（但し、木曜が祝日の場合は通常営業致します）／住所／北海道旭川市1条通8丁目",
       "verdict": "verified",
       "notes": "連結改成 shop-jp，打得開。"
     },
     {
-      "claimId": "C65",
-      "articleExcerpt": "一覽｜旭川拉麵村｜7家拉麵在同一處｜午餐｜從旭川站開車約20分鐘，可用PayPay",
-      "sourceUrl": "https://www.ramenmura.com/access.html",
-      "sourceTitle": "アクセス - あさひかわラーメン村",
-      "sourceQuote": "ＪＲ旭川駅より20分（官網首頁：PayPay,LINEPay,Alipay）",
+      "claimId": "C67",
+      "articleExcerpt": "一覽｜旭川拉麵村｜7家拉麵在同一處｜永山，從旭川站開車約20分鐘｜11:00～20:00，各店時間不一｜有外文菜單，可用PayPay；搭JR要先看好回程班次",
+      "sourceUrl": "https://www.ramenmura.com/",
+      "sourceTitle": "あさひかわラーメン村",
+      "sourceQuote": "営業時間 11:00～20:00 入場無料 (当面の間、各店により営業時間短縮中）／外国語メニュー・PayPay／北海道旭川市永山11条4丁目（access：ＪＲ旭川駅より20分）",
       "verdict": "verified",
       "notes": "第3輪已改。"
     },
     {
-      "claimId": "C66",
-      "articleExcerpt": "一覽｜燒鳥專門銀貓｜新子燒｜下午到晚餐｜週一休，不接受訂位，烤一份要30分鐘",
+      "claimId": "C68",
+      "articleExcerpt": "一覽｜燒鳥專門銀貓｜新子燒｜5・7小路Furarito，從旭川站走路約11分鐘｜13:00～22:00（最後點餐21:30）｜週一休，不接受訂位，烤一份要30分鐘",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店（瀏覽器讀取）",
-      "sourceQuote": "営業時間 13:00〜22:00 月曜日定休／※お席のご予約は承っておりません。／焼くのに30分かかります。",
+      "sourceQuote": "営業時間 13:00〜22:00 月曜日定休／※お席のご予約は承っておりません。／焼くのに30分かかります。（Furarito s_06：13:00～22：00（L.O.21：30））",
       "verdict": "verified",
       "notes": "瀏覽器讀到。第1輪 C86 已解決。"
     },
     {
-      "claimId": "C67",
-      "articleExcerpt": "一覽｜燒鳥爛漫｜新子燒｜晚餐｜17:30才開，週日休，不能刷卡",
+      "claimId": "C69",
+      "articleExcerpt": "一覽｜燒鳥爛漫｜新子燒｜5・7小路Furarito，從旭川站走路約11分鐘｜17:30～22:00｜週日休，不能刷卡",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
       "sourceQuote": "営業時間 17：30〜22：00／定休日 日曜日／クレジットカード 不可",
@@ -609,35 +627,35 @@
       "notes": ""
     },
     {
-      "claimId": "C68",
-      "articleExcerpt": "一覽｜成吉思汗大黑屋｜成吉思汗｜晚餐｜17:00才開，網路或電話預約，只接開店那一場，12/31～1/2休",
+      "claimId": "C70",
+      "articleExcerpt": "一覽｜成吉思汗大黑屋｜成吉思汗｜4條通5丁目，從旭川站走路約11分鐘｜2026年12月官網寫17:00～23:30（最後點餐23:00）｜只接開店那一場的預約，開店時間依月份不同，12/31～1/2休",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
-      "sourceQuote": "全日 17:00～23:30／予約はこちらから／電話で予約する： 0166-24-2424／年末年始休業期間 12月31日～1月2日（toreta：ご予約は…オープン時間のみ）",
+      "sourceQuote": "住所 北海道 旭川市4条通5丁目1425番地／道順 徒歩11分／営業時間 全日 17:00～23:30（LO23:00)／年末年始休業期間 12月31日～1月2日（toreta：オープン時間の関係で9月、10月、11月で予約時間が変更）",
       "verdict": "verified",
-      "notes": "toreta 另寫6人以上或宴會可電話問其他時段，正文沒寫，不影響一般讀者。"
+      "notes": "官網沒有寫月份，只寫「全日」；「2026年12月官網寫」意思是查核當月官網的寫法，成立。可改成「官網寫（2026年12月查）」比較不會讀成只有12月這樣。"
     },
     {
-      "claimId": "C69",
-      "articleExcerpt": "一覽｜大雪地啤酒館｜自釀啤酒、成吉思汗｜晚餐｜週日休，12/31、1/1休",
+      "claimId": "C71",
+      "articleExcerpt": "一覽｜大雪地啤酒館｜自釀啤酒、成吉思汗｜宮下通11丁目，離旭川站很近｜午餐11:30～14:00，晚餐17:00～22:00｜週日休，12/31、1/1休",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "店舗概要／アクセス – 大雪地ビール株式会社",
-      "sourceQuote": "17：00～22：00 ディナータイム／「毎週日曜日」を休館日／12/31と1/1が休館日",
+      "sourceQuote": "開館時間 11：30～14：00 ランチタイム 17：00～22：00 ディナータイム／休館日 「毎週日曜日」…12/31と1/1が休館日／宮下通り11丁目",
       "verdict": "verified",
-      "notes": "第3輪改成晚餐，和選擇表一致。"
+      "notes": "2026-12-02 瀏覽器重讀官網，時間是文字，和 F461 一致。"
     },
     {
-      "claimId": "C70",
-      "articleExcerpt": "一覽｜炭火燒肉荷爾蒙七輪屋｜荷爾蒙｜晚餐｜17:00才開，週二休、另有不定期公休，只收JCB、美國運通、DC、Diners",
+      "claimId": "C72",
+      "articleExcerpt": "一覽｜炭火燒肉荷爾蒙七輪屋｜荷爾蒙｜5・7小路Furarito，從旭川站走路約11分鐘｜17:00～23:00（最後點餐22:30）｜週二休、另有不定期公休，只收JCB、美國運通、DC、Diners",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
-      "sourceQuote": "営業時間 17：00〜23：00／定休日 火曜日／クレジットカード 可（JCB,AMERICANEXPRESS,DC,DINERS）（官網：他、不定休あり）",
+      "sourceQuote": "営業時間 17：00〜23：00（L.O.22:30）／定休日 火曜日／クレジットカード 可（JCB,AMERICANEXPRESS,DC,DINERS）（官網：他、不定休あり）",
       "verdict": "verified",
       "notes": "「只收」是從 Furarito 頁列的卡別推的，頁上沒寫「不收 VISA」；可接受。"
     },
     {
-      "claimId": "C71",
-      "articleExcerpt": "一覽｜立食蕎麥麵屋天勇｜炸花枝腳丼｜早餐到晚餐｜週一到週六9:30到21:00，週日只到16:00，站著吃，不能刷卡",
+      "claimId": "C73",
+      "articleExcerpt": "一覽｜立食蕎麥麵屋天勇｜炸花枝腳丼｜5・7小路Furarito，從旭川站走路約11分鐘｜週一到週六9:30～21:00，週日9:30～16:00｜站著吃，不能刷卡",
       "sourceUrl": "https://furari-to.net/shop/s_23.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 立ち喰いそば屋 天勇",
       "sourceQuote": "月～土曜日 9：30～21：00／日曜日 9：30～16：00／全席立ち喰いカウンター／クレジットカード 不可",
@@ -645,7 +663,7 @@
       "notes": ""
     },
     {
-      "claimId": "C72",
+      "claimId": "C74",
       "articleExcerpt": "看更多：[旭川](/places/asahikawa/)｜幾月去與自由行怎麼排",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗 大黒屋",
@@ -654,7 +672,7 @@
       "notes": "sourceUrl 只是格式需要。"
     },
     {
-      "claimId": "C73",
+      "claimId": "C75",
       "articleExcerpt": "延伸資料4條：拉麵村官網、大黑屋旭川店頁、Furarito官網、北北海道觀光入口網站的旭川市頁",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -663,7 +681,7 @@
       "notes": "四條今天都打得開，名稱已照第1輪改。"
     },
     {
-      "claimId": "C74",
+      "claimId": "C76",
       "articleExcerpt": "資料來源清單與正文對照",
       "sourceUrl": "https://www.shinkoyaki.com/about",
       "sourceTitle": "新子焼きについて | 旭川名物“新子焼き”の会（瀏覽器讀取）",
@@ -672,7 +690,7 @@
       "notes": "第3輪資料來源已刪青葉與新子燒會提供店兩條、大雪地標題已改；每一條都對得到正文。剩「旭川らうめん青葉」已不在清單，不用改。"
     },
     {
-      "claimId": "C75",
+      "claimId": "C77",
       "articleExcerpt": "seoDescription：旭川拉麵是豬骨魚介的醬油湯，新子燒是《孤獨的美食家》五郎吃到再添飯的烤半隻雞，成吉思汗要訂大黑屋開店那一場，還有跨年前後哪幾家會休。",
       "sourceUrl": "https://www.tv-tokyo.co.jp/kodokunogurume_hokkaido_sp/",
       "sourceTitle": "孤独のグルメお正月スペシャル～真冬の北海道・旭川出張編：テレビ東京",
@@ -681,7 +699,7 @@
       "notes": "第3輪已拿掉「炭烤」。"
     },
     {
-      "claimId": "C76",
+      "claimId": "C78",
       "articleExcerpt": "excerpt：旭川拉麵是豬骨加魚介的醬油湯，湯面浮一層油保溫，蜂屋五條創業店入選2026年拉麵北海道百名店。新子燒是《孤獨的美食家》裡五郎吃到再添一碗飯的烤半隻雞，成吉思汗要訂大黑屋開店那一場。",
       "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2026/",
       "sourceTitle": "食べログ ラーメン HOKKAIDO 百名店 2026",
@@ -691,9 +709,9 @@
     }
   ],
   "summary": {
-    "verified": 75,
+    "verified": 76,
     "incorrect": 1,
-    "unsupported": 0,
+    "unsupported": 1,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
