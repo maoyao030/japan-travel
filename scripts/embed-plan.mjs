@@ -54,7 +54,8 @@ export function validateEmbedPlan(plan, {articleId} = {}) {
   // 地點主頁（pageType: 'place-entry'，Darren 2026-11-24）：看點找不到合格實拍時改放 Instagram 貼文，同樣放寬。
   // 多活動祭典頁（pageType: 'festival-calendar'，Darren 2026-11-27：逐個介紹每個祭典，配上圖片或 IG）同樣放寬；
   // 祭典每年辦一次、畫面多半不變，兩年前的官方影片也可以用。
-  const stayTopic = ['stay-topic', 'stay', 'place-entry', 'festival-calendar'].includes(plan.pageType)
+  // 美食頁（pageType: 'food'，2026-12-02 美食頁樣本的預設，Darren 還沒親口說）：每樣料理配一張當地實拍或一則貼文，同樣放寬。
+  const stayTopic = ['stay-topic', 'stay', 'place-entry', 'festival-calendar', 'food'].includes(plan.pageType)
   const maxEmbeds = stayTopic ? MAX_EMBEDS_STAY_TOPIC : MAX_EMBEDS
   if (embeds.length > maxEmbeds) throw new Error(`一篇最多 ${maxEmbeds} 個嵌入`)
 
