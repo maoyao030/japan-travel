@@ -59,3 +59,38 @@
 - 新事實（建議編號由協調者給）：「稚內港渡輪站 2 樓的シーサイドレストラン yu～来 2026-10-31 閉店」，來源為上方公告。變動類型：營業狀態。
 - `reference-review.md` 第 189 行的 `wakkanai-terminal-seaside-restaurant` 地點候選作廢。
 - repo 裡其他頁面沒有再提到這間餐廳（只在本封包的 reader-preview、draft-tagged、section-checks/revisions.md 出現）。
+
+## 第二輪複查
+
+- 查核者：Opus 5.5（非作者），2026-12-02。
+
+### diff 結論
+
+- `pre-2026-12-02/reader-preview.md` 對現在的 `reader-preview.md`：只有第 239 行不同，其餘正文、標題逐字沒動。
+- `pre-2026-12-02/draft-tagged.md` 對現在的 `draft-tagged.md`：只有第 238 行（同一句）不同。
+- 兩處都和 `revisions-2026-12-02.md`「查核後補改」一節所列一致。
+
+### 逐句判定
+
+| 句子 | 來源（2026-12-02 重開） | 判定 |
+| --- | --- | --- |
+| 投幣置物櫃在1樓廁所旁。 [F203] | 樓層圖 PDF 轉圖：1F「コインロッカー Locker」符號在右側男女廁旁 | 通過 |
+| 渡輪站裡沒有餐廳，想吃正餐要在進站前先吃好。 [F45, F1073] | 常見問題頁：稚內港「売店 ○、飲食店 ×」；2026-10-01 閉店公告：yu～来 10/31 閉店 | 通過。「進站前先吃好」是由沒有餐飲店推出的建議，前一句已交代有商店，不衝突；台灣說法、自然 |
+
+- 上一輪的「沒過」（餐廳）已解決，沒有新的錯。這一輪沒有新增資料來源網址。
+- `wakkanai:F1073` 已在 `reference-review.md` 與 `content-planning/hokkaido/places/wakkanai/facts.json` 登記，內容與公告原文一致。
+
+### fact-check.json
+
+- C96 改成「投幣置物櫃在1樓廁所旁。」（樓層圖）；新增 C113「渡輪站裡沒有餐廳，想吃正餐要在進站前先吃好。」（常見問題頁，notes 附閉店公告與原文）。原有 C112 已存在，所以新編號用 C113。
+- checker 加註 2026-12-02 複查、checkedAt 2026-12-02、articleSha256 換成 `c6375e40b116c7886598e627bc524502498dd818dba4665d37a6094ae67e3375`、summary 重算：共 112 條，verified 112。
+- `node .agents/skills/japan-travel-acceptance/scripts/validate-fact-check.mjs content-production/wakkanai-ferry`：「事實查核紀錄完整，112 項事實均已查證。」（exit 0）
+
+### fact_tags.py（在暫存複本上跑）
+
+- 結果：「tags_clear：事實表 109 筆，正文用到 103 筆」，exit 0，標記通過。
+
+### 要協調者知道的兩件事（不是這一句的問題）
+
+1. **fact-check.json 舊紀錄和現行正文對不上**：除了這次改的兩條，110 條 claim 是 2026-10-18 的紀錄，其中 68 條的 articleExcerpt 在現行 `reader-preview.md` 找不到原句（11 月重寫與用字調整後沒有同步）。這次照指示把 articleSha256 換成現行版本、驗證會過，但這只代表格式一致，不代表那 68 條是對現行句子查過的；這一輪我只親自重查了 C96、C113。
+2. **draft-tagged.md 和 reader-preview.md 不同步**：在複本上跑 fact_tags.py 重新產生的 reader-preview.md 和現行版本差了約 40 處（現行版的「跟」「不過」「如果…的話」等口語改寫、稚內港渡輪站基本資訊欄的「連結」列、延伸資料的網路預約連結寫法，draft-tagged 都沒有）。所以**不能在正式資料夾跑 fact_tags.py**，會把線上版的改寫蓋回舊稿。這是之前就有的落差，不是這次改動造成的。
