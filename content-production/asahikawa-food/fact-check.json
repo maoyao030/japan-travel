@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-food",
-  "articleSha256": "b93bc11156bcd8b0bce6868ef789572a9ccc96258fdfb6cf7591bbec0120a86c",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第10輪複查，比對 food-r9..HEAD）2026-12-02",
+  "articleSha256": "69bed12a01f00644ea987e44b6d9c67080a2cba93c642adf50d4b09ca14a830a",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第11輪確認，比對 food-r10..HEAD）2026-12-02",
   "checkedAt": "2026-12-02",
   "claims": [
     {
@@ -160,12 +160,12 @@
     },
     {
       "claimId": "C18",
-      "articleExcerpt": "H3 梅光軒旭川本店｜旭川站走路3分鐘，只有這裡吃得到的品種豬叉燒",
+      "articleExcerpt": "H3 梅光軒旭川本店｜旭川站走路3分鐘，店家說只有這裡吃得到的叉燒",
       "sourceUrl": "https://baikohken.com/about",
       "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "100頭に3頭しかいないという貴重なかみこみ豚のもも肉を梅光軒では全量買い付け",
-      "verdict": "unsupported",
-      "notes": "「只有這裡吃得到」在小標題裡沒寫是誰說的，正文才寫「店家自稱」；另外官網沒有說かみこみ豚是「品種」，原文是「100頭に3頭しかいないという貴重なかみこみ豚」（一百頭裡只有三頭的稀少豬），講的是稀少，不是品種。"
+      "verdict": "verified",
+      "notes": "第10輪 C18 已解決；對應官網「梅光軒でしか…かみこみ豚の」，寫明店家說。"
     },
     {
       "claimId": "C19",
@@ -178,21 +178,21 @@
     },
     {
       "claimId": "C20",
-      "articleExcerpt": "叉燒用的是品種豬「かみこみ豚」的後腿肉，店家自稱一百頭裡只有3頭，梅光軒全部買下，只有這裡吃得到",
+      "articleExcerpt": "叉燒用的是叫「かみこみ豚」的豬的後腿肉，店家自稱一百頭裡只有3頭，梅光軒全部買下，只有這裡吃得到",
       "sourceUrl": "https://baikohken.com/about",
       "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "100頭に3頭しかいないという貴重なかみこみ豚のもも肉を梅光軒では全量買い付け、チャーシューでご提供。（標題：梅光軒でしか…かみこみ豚の）",
-      "verdict": "unsupported",
-      "notes": "「一百頭裡只有3頭」「全部買下」「只有這裡吃得到」都寫成店家自稱，對。但「品種豬」原文沒有：官網只寫「かみこみ豚」，並說是「100頭に3頭しかいない」的稀少豬，沒說是一個品種；「100頭裡3頭」比較像是挑選出來的等級。"
+      "verdict": "verified",
+      "notes": "第10輪 C20 已解決；不再寫「品種」。"
     },
     {
       "claimId": "C21",
-      "articleExcerpt": "店家官網說回頭客最常點的是鹽味拉麵",
+      "articleExcerpt": "店家官網說吃過的人最常再點的是鹽味拉麵",
       "sourceUrl": "https://baikohken.com/menu",
       "sourceTitle": "メニュー｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "塩ラーメン リピート率No.1の塩ラーメン。",
-      "verdict": "unsupported",
-      "notes": "原文「リピート率No.1の塩ラーメン」是「再點率第一」，意思是吃過的人再點這一碗的比例最高；「回頭客最常點的是鹽味拉麵」說的是回頭客點的次數最多，意思不同。"
+      "verdict": "verified",
+      "notes": "第10輪 C21 已解決；對應「リピート率No.1」。"
     },
     {
       "claimId": "C22",
@@ -574,12 +574,12 @@
     },
     {
       "claimId": "C64",
-      "articleExcerpt": "H3 燒鳥居酒屋燒屋…；把嫩雞切成部位再烤，約20分鐘就上桌，店家說醬汁偏濃",
+      "articleExcerpt": "H3 燒鳥居酒屋燒屋…；把嫩雞切成部位再烤，約20分鐘就上桌，新子燒會官網說醬汁偏濃",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
       "sourceTitle": "焼鳥居酒屋 焼や｜旭川名物“新子焼き”の会",
       "sourceQuote": "やや濃いめのタレが新子焼きの美味しさを後押しします。鶏肉は部位ごとに切り分けて焼くので焼き時間は20分ほどで御提供できます。",
-      "verdict": "unsupported",
-      "notes": "「やや濃いめのタレ」出自新子燒會官網的會員店介紹，不是燒屋自己的網站或社群；標成「店家說」出處不對。"
+      "verdict": "verified",
+      "notes": "第10輪 C64 已解決；出處改成新子燒會官網，正確。"
     },
     {
       "claimId": "C65",
@@ -700,12 +700,12 @@
     },
     {
       "claimId": "C78",
-      "articleExcerpt": "七輪屋兩處最後一行：成吉思汗一節只有「位置：旭川燒鳥小巷5・7小路Furarito巷內，旭川站走路約11分鐘｜日文地址：「北海道旭川市5条通7丁目 5・7小路ふらりーと内」｜官網・地圖(GMAP7)」；鹽味豬內臟一節是完整的一行",
+      "articleExcerpt": "七輪屋兩處最後一行：成吉思汗一節「位置…｜日文地址：「北海道旭川市5条通7丁目 5・7小路ふらりーと内」｜官網・地圖」；鹽味豬內臟一節完整一行",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
       "sourceQuote": "住所 北海道旭川市５条通７丁目 5・7小路ふらりーと内／17：00〜23：00（L.O.22:30）／火曜日／クレジットカード 可（JCB,AMERICANEXPRESS,DC,DINERS）（官網：他、不定休あり）",
-      "verdict": "incorrect",
-      "notes": "兩處的位置與日文地址一致，內臟那一節的時間、公休、卡別也都對。但成吉思汗一節那一行的「地圖」連結網址是字面上的「GMAP7」，是沒換掉的佔位字，點了打不開。"
+      "verdict": "verified",
+      "notes": "第10輪 C78 已解決；成吉思汗一節的地圖連結換成真網址，解碼為「炭火焼肉ほるもん七輪屋 北海道旭川市5条通7丁目 5・7小路ふらりーと」，和內臟一節相同。"
     },
     {
       "claimId": "C79",
@@ -875,8 +875,8 @@
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/",
       "sourceTitle": "三代目 かん太郎（首頁公告）",
       "sourceQuote": "（逐條重開，見 round9 md）",
-      "verdict": "unsupported",
-      "notes": "第9輪的標題、補件、刪件都已照改。剩下用不到的：「とり丸亭｜新子焼きの会」「とり直｜新子焼きの会」（郊外兩家已從正文刪掉）；「焼鳥 らんまん｜新子焼きの会」與「新子焼きの会」首頁，正文也沒有引用（爛漫照 Furarito 頁寫）。"
+      "verdict": "verified",
+      "notes": "第10輪 C97 已解決：鳥丸亭、鳥直、爛漫的新子燒會頁與新子燒會首頁已刪。協調者逐一打開 74 條連結都回 200；asahikawaharete.com、shinkoyaki.com 對 curl 回 403 但瀏覽器讀得到（第2、6輪查核者也用瀏覽器讀過），不是失效連結。"
     },
     {
       "claimId": "C98",
@@ -898,9 +898,9 @@
     }
   ],
   "summary": {
-    "verified": 93,
-    "incorrect": 1,
-    "unsupported": 5,
+    "verified": 99,
+    "incorrect": 0,
+    "unsupported": 0,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
