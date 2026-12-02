@@ -51,3 +51,9 @@
 - 事實查核子代理（Opus 5.5）用 diff 確認其餘正文逐字沒動，逐處核對改過的句子，`fact-check.json` 全部 verified。標題沒有變。
 - 名字照譯名表改：犬橇 → 狗拉雪橇、雪樂園 → 雪地樂園等（對照表 `content-experiments/festival-multi-study-2026-11-27/names-wakkanai-rishiri.md`）。
 - 結果照舊：格式 `mechanical_clear`、標題 `acceptable`、讀者價值 `acceptable`、事實與條件 `verified`，最終結果 `ready_for_user_preview`。
+
+## 與稚內交通對齊（2026-12-02）
+
+- Darren 2026-12-02：「修別頁對不上的事實」。〈稚內交通〉重寫時查到的新事實和這一頁對不上的地方，修改者（Sonnet 5.5）只做最小修改，紀錄在 `revisions-2026-12-02.md`，改前的稿在 `pre-2026-12-02/`。
+- 改了：野寒布岬巴士約 13 分鐘、大約 20 分鐘一班、回程末班分夏冬；稚內溫泉童夢有路線巴士（一天約 12 班、約 17 分鐘、330 日圓）；資料來源補 5 條。事實查核 127 條 verified。
+- 事實查核子代理（Opus 5.5，非作者）自己重開官方來源、用 diff 確認其餘正文逐字沒動、標題沒動，紀錄在 `fact-check-2026-12-02.md`；`check-voice` 通過。已換上線（Sanity），線上版與 `reader-preview.md` 一致。

@@ -107,3 +107,9 @@
 ### 這輪不處理、照舊列出
 
 - C79「自己搭路線巴士去宗谷岬、再搭市內線往返野寒布岬，加起來比A線便宜220日圓」：來源 http://www.soyabus.co.jp/routebus/souyacape 今天回 404，資料來源第 232 行的連結也是同一個網址。依協調者指示另案處理，句子和 claim 都沒動，維持 11-28 的 verified；今天沒辦法重開確認。
+
+## 第三輪複查
+
+- diff：和第二輪相比只多了 reader-preview 第 50 行（draft-tagged 第 52 行）這一格，其餘不變。
+- 修改後：「| 怎麼去 | JR稚內站搭巴士約13分鐘、開車約10分鐘 |」（draft-tagged 標記 [F86, F1037]）。巴士約 13 分照兩份市內線時刻表逐班算（第二輪已重開）；開車約 10 分照觀光協會 detail_1082「●車：JR稚内駅から約10分」。和第 3 行一致。**通過**。
+- fact-check.json：只更新 C27（新句子、來源摘錄、notes），articleSha256 與 summary 也已更新。共 127 條，全部 verified。validate-fact-check.mjs 回「事實查核紀錄完整，127 項事實均已查證。」（exit 0）。
