@@ -218,7 +218,8 @@ const stripParentheses = (text) => {
 }
 
 // 表格裡專門放原文的欄或列（「畫面上的日文」欄、基本資訊欄的「日文名」列）可以照原文
-const ORIGINAL_LABEL = /日文|原文|畫面|按鈕|招牌上|站牌|上的名稱/
+// 店家資訊表的「地址」列放官方的日文地址，讀者要複製去找店（Darren 2026-12-02：「沒有地址」）。
+const ORIGINAL_LABEL = /日文|原文|畫面|按鈕|招牌上|站牌|上的名稱|^地址$/
 const tableCells = (line) => line.replace(/^\|/, '').replace(/\|$/, '').split('|').map((cell) => cell.trim())
 
 // 日文漢字詞直接搬進中文、台灣讀者會看錯或覺得怪的詞（Darren 2026-10-29：「檢討」不是台灣用語）。
