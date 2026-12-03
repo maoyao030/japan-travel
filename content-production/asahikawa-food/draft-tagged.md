@@ -22,7 +22,7 @@
 
 ### 蜂屋五條創業店｜焦香豬油的醬油拉麵，連三屆百名店
 
-蜂屋五條創業店（蜂屋 五条創業店）的醬油拉麵（しょうゆラーメン）湯面蓋著整層焦香豬油，吃到最後都燙口，店裡飄的豬油香，Furarito官網說對旭川市民來說就是「故鄉的味道」[F1057][F928]。Mapple寫湯頭有個性但口味溫和，會一口接一口，等麵的時候還可以看師傅像跳舞一樣甩麵[F1057][F928]。
+蜂屋五條創業店（蜂屋 五条創業店）的醬油拉麵（しょうゆラーメン）湯面蓋著整層焦香豬油，吃到最後都燙口，湯頭有個性但口味溫和，會一口接一口，這是Mapple的形容[F1057]。店裡飄的豬油香對旭川市民來說就是「故鄉的味道」，等麵的時候還可以看師傅像跳舞一樣甩麵，這是Furarito官網的說法[F928]。
 
 這家從2024年第一屆起，連續三屆入選Tabelog（食べログ）的「拉麵 HOKKAIDO 百名店」[F1103]。另外還有店家原創的煎餃、炙燒叉燒麵跟白蔥拉麵[F993]。想吃最旭川的醬油味，又打算逛旭川燒鳥小巷5・7小路Furarito，就選這家，晚上8點前就收，所以排在白天[F929]。
 
@@ -408,10 +408,13 @@ Furarito官網說這是保留昭和氣氛的小店，熟客把它當成祕密基
 - [お品書き｜焼鳥専門 ぎんねこ](https://www.ginneko.co.jp/osinagaki)
 - [ラーメン HOKKAIDO 百名店 2024｜食べログ](https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2024/)
 - [ラーメン HOKKAIDO 百名店 2025｜食べログ](https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2025/)
-- [旭川の口コミ｜フォートラベル（銀貓・大黒屋・天金・大雪地）](https://4travel.jp/dm_shisetsu/10900170)
+- [口コミ｜フォートラベル（燒鳥專門銀貓）](https://4travel.jp/dm_shisetsu/10900170)
+- [口コミ｜フォートラベル（成吉思汗大黒屋）](https://4travel.jp/dm_shisetsu/10918319)
+- [口コミ｜フォートラベル（らーめんや天金 四条店）](https://4travel.jp/dm_shisetsu/10200845)
+- [口コミ｜フォートラベル（大雪地ビール館）](https://4travel.jp/dm_shisetsu/10209950)
 - [口コミ｜ホットペッパーグルメ（ぎんねこ酒場）](https://www.hotpepper.jp/strJ000264638/report/)
 - [口コミ｜ホットペッパーグルメ（成吉思汗大黒屋）](https://www.hotpepper.jp/strJ000768835/report/)
-- [らーめんや天金 四条店｜ホットペッパーグルメ](https://www.hotpepper.jp/strJ000303435/)
+- [口コミ｜ホットペッパーグルメ（らーめんや天金 四条）](https://www.hotpepper.jp/strJ000303435/report/)
 - [口コミ｜ホットペッパーグルメ（大雪地ビール館）](https://www.hotpepper.jp/strJ004004001/report/)
 - [焼鳥 らんまん｜新子焼きの会](https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5-%E3%82%89%E3%82%93%E3%81%BE%E3%82%93)
 - Powered by ホットペッパーグルメ

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-food",
-  "articleSha256": "c65b99915c9ca9ad4b73e7ef547fcaf4eedcf72e838ea0d84a8b8fff48a944af",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第12輪整篇重查：味道出處 12-03 用 curl 與內建瀏覽器重開，評論抽查 4travel、Hot Pepper 公開頁，未登入、沒存原文；沒變的句子沿用前幾輪親自讀過的判定）2026-12-03",
+  "articleSha256": "224686eb1e66855b8356d29018e47e5bc46d6beedc685181b507eaa15f631cb8",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第13輪複查，比對 food-r12..HEAD）2026-12-03",
   "checkedAt": "2026-12-03",
   "claims": [
     {
@@ -25,12 +25,12 @@
     },
     {
       "claimId": "C3",
-      "articleExcerpt": "市中心有條保留昭和初期氣氛的燒鳥小巷，叫5・7小路Furarito（5・7小路ふらりーと）",
-      "sourceUrl": "https://furari-to.net/about.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | ふらりーとについて",
-      "sourceQuote": "昭和初期の雰囲気がそのまま残る小路…焼き鳥横丁（do-hoku：旭川の中心街（旭川５条通７丁目）にある小路）",
+      "articleExcerpt": "市中心有條保留昭和初期氣氛的燒鳥小巷，叫5・7小路Furarito（5・7小路ふらりーと），在5條通7丁目，從旭川站走路約11分鐘，全長約100公尺的巷子裡排著18家店",
+      "sourceUrl": "https://furari-to.net/access.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | アクセスマップ",
+      "sourceQuote": "住所 ／ 北海道旭川市5条通7丁目右6号・7号／JR旭川駅より徒歩約11分（about：昭和初期の雰囲気…18店舗；HOKKAIDO LOVE!：全長約100公尺）",
       "verdict": "verified",
-      "notes": ""
+      "notes": "Furarito 一節刪掉後併進開頭：5条通7丁目、走路約11分鐘（access.html）、全長約100公尺（HOKKAIDO LOVE! 繁中）、18店舗（about.html，含酒行、蔬果店、理髮店，正文寫「18家店」沒有說都是餐廳，可以）。"
     },
     {
       "claimId": "C4",
@@ -97,7 +97,7 @@
     },
     {
       "claimId": "C11",
-      "articleExcerpt": "旭川拉麵是醬油口味的拉麵，近年…「說到醬油就是旭川拉麵」這句話傳遍了全國，市內的拉麵專門店約有200家…超過400家。一碗端上來是豬骨湯加魚介湯的雙湯頭，湯面浮一層油…含水量低的捲麵",
+      "articleExcerpt": "旭川拉麵以醬油口味為主，近年…「說到醬油就是旭川拉麵」…約有200家…超過400家。一碗端上來是豬骨湯加魚介湯的雙湯頭…",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d000000a.html",
       "sourceTitle": "食べる | 旭川市",
       "sourceQuote": "主に地元の醤油を使った醤油ラーメンが定番です。（協會：近年のご当地ラーメンブームでは、「醤油と言えば旭川ラーメン」…200軒前後…400軒以上）",
@@ -115,52 +115,34 @@
     },
     {
       "claimId": "C13",
-      "articleExcerpt": "旅遊雜誌Mapple（まっぷる）則寫成豬骨底加魚介香的醬油味，濃郁有厚度，偏鹹。麵很吸湯，滑溜好入口",
+      "articleExcerpt": "旅遊雜誌Mapple（まっぷる）則寫成豬骨底加魚介香的醬油味，濃郁有厚度，偏鹹。麵很吸湯，ANA的旭川介紹還說麵滑溜好入口",
       "sourceUrl": "https://www.mapple.net/article/43037/",
       "sourceTitle": "旭川ラーメンおすすめの8店 - まっぷるウェブ",
       "sourceQuote": "豚骨ベースに魚介の風味を生かしたしょうゆ味が一般的。こってりとコクがあり、濃いめで辛口のラーメンだ。●麺 加水率が低めの縮れ麺のため、スープとのからみ、吸い込みがいい。",
-      "verdict": "unsupported",
-      "notes": "前半對得上 Mapple（辛口譯「偏鹹」正確）。但「滑溜好入口」是 ANA 旭川頁的說法（スープをよく吸い、ツルツルとした喉越し），Mapple 原文沒有，出處混在一起。"
+      "verdict": "verified",
+      "notes": "第12輪 C13 已解決；ANA 原文「スープをよく吸い、ツルツルとした喉越し」。"
     },
     {
       "claimId": "C14",
-      "articleExcerpt": "H3 蜂屋五條創業店｜連三屆入選北海道拉麵百名店…；這家從2024年第一屆起，連續三屆入選Tabelog「拉麵 HOKKAIDO 百名店」",
+      "articleExcerpt": "H2 旭川拉麵推薦6選；H3 蜂屋五條創業店｜焦香豬油的醬油拉麵，連三屆百名店；這家從2024年第一屆起，連續三屆入選Tabelog「拉麵 HOKKAIDO 百名店」",
       "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2024/",
       "sourceTitle": "食べログ ラーメン HOKKAIDO 百名店 2024",
       "sourceQuote": "初選出 蜂屋 五条創業店 北海道 旭川市 木曜日（2025、2026 頁也列；2023 版不存在）",
       "verdict": "verified",
-      "notes": "HOKKAIDO 這個榜 2024 年開始（2023 版網址 404），2024 頁標「初選出」；2025、2026 都在。全頁沒有寫 Tabelog 評分與 Google 星數。"
+      "notes": "「6選」和底下 H3 數量一致：蜂屋、梅光軒、天金、菅原、山頭火、拉麵村共 6 個。百名店年份同第12輪。"
     },
     {
       "claimId": "C15",
-      "articleExcerpt": "蜂屋的醬油拉麵（しょうゆラーメン）淋著焦香豬油，店裡飄的豬油香，Furarito官網說…「故鄉的味道」，等麵的時候還可以看師傅像跳舞一樣甩麵。店家說這碗味道有個性，吃了會上癮",
-      "sourceUrl": "https://furari-to.net/shop/s_14.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
-      "sourceQuote": "焦がしラード…店内に漂うラードの香りは旭川市民にとって「ふるさとのにおい」です。…踊るような独特な湯切り／しょうゆラーメン 創業当時から進化し続ける伝統の味。クセがあるからクセになる一杯です。",
-      "verdict": "verified",
-      "notes": ""
+      "articleExcerpt": "蜂屋五條創業店的醬油拉麵（しょうゆラーメン）湯面蓋著整層焦香豬油，吃到最後都燙口，店裡飄的豬油香，Furarito官網說對旭川市民來說就是「故鄉的味道」。Mapple寫湯頭有個性但口味溫和，會一口接一口，等麵的時候還可以看師傅像跳舞一樣甩麵",
+      "sourceUrl": "https://www.mapple.net/article/46163/",
+      "sourceTitle": "【旭川グルメ】美食タウンで食べたいソウルフード！ - まっぷるウェブ",
+      "sourceQuote": "豚骨や魚介をじっくり煮込んだスープは独特ながらも、やさしい味わいで何度でも口に運びたくなる。／表面が焦がしラードで覆われているので、最後までアツアツ（Furarito s_14：お待ちいただく間は踊るような独特な湯切りをお楽しみに）",
+      "verdict": "unsupported",
+      "notes": "出處對調了：「湯面整層焦香豬油、吃到最後都燙口」是 Mapple 寫的（表面が焦がしラードで覆われているので、最後までアツアツ），現在放在句首沒標出處，接著寫「Furarito官網說」；「等麵的時候看師傅甩麵」是 Furarito 官網寫的（お待ちいただく間は踊るような独特な湯切り），現在接在「Mapple寫」那句後面。"
     },
     {
       "claimId": "C16",
-      "articleExcerpt": "Mapple寫湯頭有個性但口味溫和，會一口接一口，湯面整層焦香豬油，吃到最後都燙口",
-      "sourceUrl": "https://www.mapple.net/article/46163/",
-      "sourceTitle": "【旭川グルメ】美食タウンで食べたいソウルフード！ - まっぷるウェブ",
-      "sourceQuote": "豚骨や魚介をじっくり煮込んだスープは独特ながらも、やさしい味わいで何度でも口に運びたくなる。／表面が焦がしラードで覆われているので、最後までアツアツ",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C17",
-      "articleExcerpt": "好運日本行形容湯色很深，喝起來是焦香豬油加豬骨、竹筴魚乾雙湯頭的鮮味，豬油越多風味越強烈",
-      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13918/",
-      "sourceTitle": "蜂屋 五条創業店 | GOOD LUCK TRIP（店家監修）",
-      "sourceQuote": "見た目はかなり濃い色…ラードの香ばしさと、豚骨とアジの煮干しのダブルスープの旨味…ラードの量を増やすごとにスープから感じられる風味が強烈になっていく",
-      "verdict": "verified",
-      "notes": "是店家監修頁的編輯文字，不是頁面下方的使用者評論。"
-    },
-    {
-      "claimId": "C18",
-      "articleExcerpt": "另外還有店家原創的煎餃、炙燒叉燒麵跟白蔥拉麵。想吃最旭川的醬油味…就選這家，晚上8點前就收，所以排在白天",
+      "articleExcerpt": "另外還有店家原創的煎餃、炙燒叉燒麵跟白蔥拉麵…晚上8點前就收，所以排在白天",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
       "sourceQuote": "ぎょうざ 当店オリジナル／炙りチャーシューメン／白ねぎラーメン／営業時間 10：30〜19：50",
@@ -168,25 +150,25 @@
       "notes": ""
     },
     {
-      "claimId": "C19",
-      "articleExcerpt": "蜂屋資訊表：日文名稱「蜂屋 五条創業店」｜地址「北海道旭川市5条通7丁目右6号」｜交通 旭川站走路約11分鐘（Furarito巷內）｜營業10:30～19:50｜公休週四、12/31、1/1｜不能刷卡｜Furarito官網",
+      "claimId": "C17",
+      "articleExcerpt": "蜂屋資訊表：日文名稱 蜂屋 五条創業店｜地址 北海道旭川市5条通7丁目右6号｜Google 地圖一列｜交通 走路約11分鐘｜營業10:30～19:50｜公休 週四、12/31、1/1｜不能刷卡｜Furarito官網",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（旭川観光コンベンション協会，2026年4月，PDF）",
       "sourceQuote": "●蜂屋 五条創業店 旭川市５条通７丁目右6号 TeL 0166-22-3343 木曜日（s_14：10：30〜19：50／定休日 12月31日、1月1日／クレジットカード 不可）",
       "verdict": "verified",
-      "notes": "手冊與 Mapple 都寫週四休；Mapple 寫走路15分，正文照 Furarito 官方 11 分。"
+      "notes": "協調者拿掉「」只動引號，地址文字不變。"
     },
     {
-      "claimId": "C20",
-      "articleExcerpt": "H3 梅光軒旭川本店｜旭川站走路3分鐘，店家說只有這裡吃得到的叉燒；叉燒用叫「かみこみ豚」的豬的後腿肉，店家自稱一百頭裡只有3頭，梅光軒全部買下，只有這裡吃得到，油花像和牛一樣漂亮",
+      "claimId": "C18",
+      "articleExcerpt": "H3 梅光軒旭川本店｜旭川站走路3分鐘，Kamikomi豬叉燒；叉燒用的是Kamikomi豬（かみこみ豚）的後腿肉，店家自稱一百頭裡只有3頭，梅光軒全部買下，只有這裡吃得到，油花像和牛一樣漂亮",
       "sourceUrl": "https://baikohken.com/about",
       "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "100頭に3頭しかいないという貴重なかみこみ豚のもも肉を梅光軒では全量買い付け／和牛並みの美しい霜降り肉から生まれるチャーシュー",
       "verdict": "verified",
-      "notes": ""
+      "notes": "「Kamikomi」是かみこみ的羅馬拼音，日文原名附在括號，可以。"
     },
     {
-      "claimId": "C21",
+      "claimId": "C19",
       "articleExcerpt": "招牌是醬油拉麵（醤油ラーメン），醬汁用叉燒的滷汁加濃口醬油調成",
       "sourceUrl": "https://baikohken.com/menu",
       "sourceTitle": "メニュー｜旭川ラーメン 梅光軒（瀏覽器）",
@@ -195,34 +177,34 @@
       "notes": ""
     },
     {
-      "claimId": "C22",
-      "articleExcerpt": "店家自創了一個詞來形容這碗湯，意思是濃郁有深度，喝完卻不膩，會想整碗喝完",
+      "claimId": "C20",
+      "articleExcerpt": "店家說這碗湯人稱「こっさり」，意思是濃郁有深度，喝完卻不膩，會想整碗喝完，Mapple也寫濃郁卻尾韻清爽",
       "sourceUrl": "https://baikohken.com/about",
       "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "こってり奥深いのに後味あっさりの通称「こっさりスープ」…思わず飲み干してしまうスープです。",
-      "verdict": "unsupported",
-      "notes": "意思翻得對，但原文是「通称」（大家這樣叫的名稱），沒有說是店家自創的詞。"
+      "verdict": "verified",
+      "notes": "第12輪 C22 已解決；「通称」譯「人稱」正確；Mapple 原文「こってりしつつも後味はあっさり」。"
     },
     {
-      "claimId": "C23",
-      "articleExcerpt": "Mapple寫豬骨、雞骨、魚介慢熬的雙湯頭，濃郁卻尾韻清爽，配上有嚼勁的中細捲麵",
+      "claimId": "C21",
+      "articleExcerpt": "麵是有嚼勁的中細捲麵，湯沾得多",
       "sourceUrl": "https://www.mapple.net/article/43037/",
       "sourceTitle": "旭川ラーメンおすすめの8店 - まっぷるウェブ",
       "sourceQuote": "豚骨と鶏ガラ、魚介を丹念に煮込んだダブルスープは、こってりしつつも後味はあっさり。卵を使わない、コシの強い特製中細縮れ麺",
       "verdict": "verified",
-      "notes": ""
+      "notes": "「有嚼勁」出自 Mapple（コシの強い特製中細縮れ麺），「湯沾得多」出自官網（より多くのスープが絡みます），句子沒標出處但是事實敘述，可以。"
     },
     {
-      "claimId": "C24",
-      "articleExcerpt": "店家官網說吃過的人最常再點的是鹽味拉麵，是把多的都減掉的味道，最直接喝得到雙湯頭。極粗的筍乾大塊卻軟，吃起來脆口。本店還有只在部分店家才吃得到的辣味噌拉麵",
+      "claimId": "C22",
+      "articleExcerpt": "店家官網說吃過的人最常再點的是鹽味拉麵，味道最簡單，最直接喝得到雙湯頭。極粗的筍乾大塊卻軟，吃起來脆口。本店還有只在部分店家才吃得到的辣味噌拉麵",
       "sourceUrl": "https://baikohken.com/menu",
       "sourceTitle": "メニュー｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "リピート率No.1の塩ラーメン。Wスープをダイレクトに味わえ、引き算を極めたクセになる味わいです。（about：極太メンマ…大きいのに柔らかくてさっくり；辛味噌ラーメン 本店・旭川道の駅店・新千歳空港店）",
       "verdict": "verified",
-      "notes": ""
+      "notes": "「引き算を極めた」寫成「味道最簡單」，意思沒走樣，可以。"
     },
     {
-      "claimId": "C25",
+      "claimId": "C23",
       "articleExcerpt": "剛下車、想吃標準的旭川醬油拉麵，這家最順路，中午跟傍晚各開一段，中間會休息",
       "sourceUrl": "https://baikohken.com/shop",
       "sourceTitle": "店舗一覧｜旭川ラーメン 梅光軒（瀏覽器）",
@@ -231,8 +213,8 @@
       "notes": ""
     },
     {
-      "claimId": "C26",
-      "articleExcerpt": "梅光軒資訊表：日文名稱「梅光軒 旭川本店」｜地址「旭川市2条8丁目 買物公園ピアザビルB1F」｜交通 旭川站走路3分鐘｜營業11:00～15:30（L.O.15:00）、17:00～21:00（L.O.20:30）｜公休 不定期公休｜官網",
+      "claimId": "C24",
+      "articleExcerpt": "梅光軒資訊表：日文名稱 梅光軒 旭川本店｜地址 旭川市2条8丁目 買物公園ピアザビルB1F｜Google 地圖一列｜交通 走路3分鐘｜營業…｜公休 不定期公休｜官網",
       "sourceUrl": "https://baikohken.com/shop",
       "sourceTitle": "店舗一覧｜旭川ラーメン 梅光軒（瀏覽器）",
       "sourceQuote": "旭川本店 〒070-0032 旭川市2条8丁目 買物公園ピアザビルB1F 不定休 0166-24-4575 11:00～15:30（L.O.15:00） 17:00～21:00（L.O.20:30）",
@@ -240,8 +222,8 @@
       "notes": "「不定休」寫成「不定期公休」，意思相同。"
     },
     {
-      "claimId": "C27",
-      "articleExcerpt": "H3 拉麵屋天金四條店｜連三屆入選…；1952年創業的天金的店，湯以豬骨為底，店家說濃郁的湯頭喝到最後一滴都好喝。拉麵村裡的天金店說，湯不用蔬菜跟魚…。四條店的湯面加了豬油做一層油膜保溫，所以看起來有點濁",
+      "claimId": "C25",
+      "articleExcerpt": "H3 拉麵屋天金四條店｜豬油封住熱氣的豬骨湯，連三屆百名店；湯以豬骨為底，店家說濃郁的湯頭喝到最後一滴都好喝。拉麵村裡的天金店說，湯不用蔬菜跟魚…，天金從1952年開到現在。四條店的湯面加了豬油做一層油膜保溫，所以看起來有點濁",
       "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
       "sourceTitle": "天金について｜らーめんや天金",
       "sourceQuote": "1952年（昭和27年）の創業…トンコツをベースにした深いコクのあるスープ…「最後の一滴まで美味しい」…ラードを加えて表面に油膜をつくり（2024 百名店：初選出 らーめんや天金 四条店）",
@@ -249,7 +231,7 @@
       "notes": "GoTrip! 說「這層油不是豬油」的那一邊沒有混進來。"
     },
     {
-      "claimId": "C28",
+      "claimId": "C26",
       "articleExcerpt": "GoTrip!的報導寫醬油拉麵濃郁卻清爽，夾起麵時熱氣和香味一起衝上來",
       "sourceUrl": "https://news.livedoor.com/article/detail/14317951/",
       "sourceTitle": "コッテリなのにクドくない！…「天金（てんきん）」 - ライブドアニュース（GoTrip!）",
@@ -258,8 +240,8 @@
       "notes": "報導對象是天金四条店（文末店家資訊），2018 年，不是業配標示。"
     },
     {
-      "claimId": "C29",
-      "articleExcerpt": "麵是含水量低的中粗捲麵，容易沾湯，店家說叉燒有咬勁，長蔥很香，筍乾脆脆的會上癮",
+      "claimId": "C27",
+      "articleExcerpt": "麵是含水量低的中粗捲麵…這家也是2024年第一屆起連續三屆入選…想比較以豬骨為底的湯，就選這家",
       "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
       "sourceTitle": "天金について｜らーめんや天金",
       "sourceQuote": "スープに絡みやすい、加水率の低い中太の縮れ麺／しっかりと歯ごたえのある本格チャーシュー。新鮮で香りのよい長ネギ。コリっとした食感がクセになるメンマ。",
@@ -267,17 +249,17 @@
       "notes": ""
     },
     {
-      "claimId": "C30",
+      "claimId": "C28",
       "articleExcerpt": "吃過的人怎麼說（天金）：評價兩極：湯頭偏清爽、不厚重，喜歡這一味的會想再去，愛重口味的會覺得不夠。（讀 4travel 與 Hot Pepper 的評論整理，2026年12月查）",
-      "sourceUrl": "https://4travel.jp/dm_shisetsu/10200845",
-      "sourceTitle": "らーめんや天金 四条店 クチコミ｜フォートラベル",
-      "sourceQuote": "（R7：4travel 2025/10、2023/06；Hot Pepper 2026/09，合計 3 則、2 個平台）",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000303435/report/",
+      "sourceTitle": "らーめんや天金 四条(ラーメン)の口コミ | ホットペッパーグルメ",
+      "sourceQuote": "家系ラーメンの薄味の感じ。濃く（コク）がなく特徴が感じられないので、好みがわかれると思う。（2026/09/03）",
       "verdict": "verified",
-      "notes": "達門檻；本身寫了好壞兩面，沒有寫成本站建議。"
+      "notes": "達門檻：4travel 2 則（2025/10、2023/06）＋Hot Pepper 1 則。12-03 重開天金四条的 Hot Pepper 評論頁 https://www.hotpepper.jp/strJ000303435/report/ ，2026/09/03 那則寫「家系ラーメンの薄味の感じ。濃く（コク）がなく…好みがわかれる」，2026/07/13 那則寫「何年ぶりかに来ました…変わらぬ味でとても美味しかった」，和紀錄一致。"
     },
     {
-      "claimId": "C31",
-      "articleExcerpt": "天金資訊表：日文名稱「らーめんや天金 4条店」｜地址「北海道旭川市4条通9丁目1704-31」｜營業11:00～20:30（L.O.20:00）｜公休 不定期公休｜官網",
+      "claimId": "C29",
+      "articleExcerpt": "天金資訊表：日文名稱 らーめんや天金 4条店｜地址 北海道旭川市4条通9丁目1704-31｜Google 地圖一列｜營業11:00～20:30（L.O.20:00）｜公休 不定期公休｜官網",
       "sourceUrl": "https://www.tenkin-asahikawa.jp/index.html",
       "sourceTitle": "らーめんや天金｜旭川ラーメン天金（てんきん）",
       "sourceQuote": "4条店 旭川市4条通9丁目1704-31 TEL.0166-27-9525 営業時間 11:00-20:30(ラストオーダー20:00) 不定休",
@@ -285,7 +267,7 @@
       "notes": ""
     },
     {
-      "claimId": "C32",
+      "claimId": "C30",
       "articleExcerpt": "菅原拉麵本店的鹽味拉麵不用鹽味醬汁，直接用鹽調味，店家自稱顛覆了鹽味拉麵的常識。店家說這是「鹽加得剛好」的一碗，湯頭清澈，從1974年創業起就沒變",
       "sourceUrl": "https://enfood.jp/sugawara/",
       "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
@@ -294,16 +276,16 @@
       "notes": ""
     },
     {
-      "claimId": "C33",
-      "articleExcerpt": "Mapple形容是慢慢滲進身體的透明湯頭",
+      "claimId": "C31",
+      "articleExcerpt": "Mapple形容是順順地滲進身體的透明湯頭",
       "sourceUrl": "https://www.mapple.net/article/43037/",
       "sourceTitle": "旭川ラーメンおすすめの8店 - まっぷるウェブ",
       "sourceQuote": "スーッと身体にしみ入る透明なスープが特徴の塩ラーメン。",
-      "verdict": "unsupported",
-      "notes": "「スーッと」是順順地、一下子的感覺，不是「慢慢」，中文把意思改了。"
+      "verdict": "verified",
+      "notes": "第12輪 C33 已解決（スーッと）。"
     },
     {
-      "claimId": "C34",
+      "claimId": "C32",
       "articleExcerpt": "鹽味拉麵佔點單將近六成，官方觀光指南也說清澈湯頭的鹽味拉麵跟炒飯很受歡迎",
       "sourceUrl": "https://enfood.jp/sugawara/",
       "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
@@ -312,7 +294,7 @@
       "notes": ""
     },
     {
-      "claimId": "C35",
+      "claimId": "C33",
       "articleExcerpt": "晚上才到、不想吃重口味的話，就去這裡吃一碗清湯，開到晚上10點",
       "sourceUrl": "https://enfood.jp/sugawara/",
       "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
@@ -321,8 +303,8 @@
       "notes": "「不想吃重口味」是從清湯推出的建議，可以。"
     },
     {
-      "claimId": "C36",
-      "articleExcerpt": "菅原資訊表：日文名稱「ラーメン すがわら 本店」｜地址「北海道旭川市七条通7丁目右32 七福ビル1F」｜交通 走路約10分鐘｜營業11:00～22:00（L.O.21:30）｜公休 不定期公休｜官網",
+      "claimId": "C34",
+      "articleExcerpt": "菅原資訊表：日文名稱 ラーメン すがわら 本店｜地址 北海道旭川市七条通7丁目右32 七福ビル1F｜Google 地圖一列｜…",
       "sourceUrl": "https://enfood.jp/sugawara/",
       "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
       "sourceQuote": "住所 北海道旭川市七条通7丁目右32 七福ビル １Ｆ／営業時間 11:00～22:00(LO21:30) 定休日 不定休 カード決済 各種決済対応（手冊：JR旭川駅より徒歩10分）",
@@ -330,7 +312,7 @@
       "notes": "Mapple 寫月曜休，和官網「不定休」不同，以官網為準。"
     },
     {
-      "claimId": "C37",
+      "claimId": "C35",
       "articleExcerpt": "山頭火：店家說一入口是溫和的味道，過一下才變成很有厚度的鮮味。白濁的豬骨湯很溫潤，控制了鹹度，店家說能喝到最後一滴。熬好之後為了保留香氣不再煮沸，所以可能不覺得燙，是小孩到老人都能放心吃的溫度。湯上放一顆梅乾",
       "sourceUrl": "https://www.santouka.co.jp/story",
       "sourceTitle": "山頭火物語 - らーめん山頭火",
@@ -339,7 +321,7 @@
       "notes": "Mapple 說鹽味有魚介香，那一邊沒有混進來。"
     },
     {
-      "claimId": "C38",
+      "claimId": "C36",
       "articleExcerpt": "山頭火的菜單上另有特選豬頰肉（特選とろ肉），店家說入口即化，有的店沒有…。店家說叉燒一夾就散開，另外還有醬油、味噌、辣味噌口味",
       "sourceUrl": "https://www.santouka.co.jp/menu",
       "sourceTitle": "おしながき - らーめん山頭火",
@@ -348,8 +330,8 @@
       "notes": ""
     },
     {
-      "claimId": "C39",
-      "articleExcerpt": "山頭火資訊表：日文名稱「らーめん山頭火 旭川本店」｜地址「北海道旭川市1条通8丁目348番地6 MANNY BLD 1F」｜營業11:00～22:00（L.O.21:30）｜公休 週四（遇假日照開），湯用完就收｜官網；正文「湯用完就會提早收」",
+      "claimId": "C37",
+      "articleExcerpt": "山頭火資訊表：日文名稱 らーめん山頭火 旭川本店｜地址 北海道旭川市1条通8丁目348番地6 MANNY BLD 1F｜Google 地圖一列｜…",
       "sourceUrl": "https://www.santouka.co.jp/shop-jp",
       "sourceTitle": "国内店舗 - らーめん山頭火",
       "sourceQuote": "〒070-0031 住所／北海道旭川市1条通8丁目348番地6 MANNY BLD 1F／営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM）／定休日／木曜（但し、木曜が祝日の場合は通常営業致します）",
@@ -357,16 +339,16 @@
       "notes": ""
     },
     {
-      "claimId": "C40",
-      "articleExcerpt": "旭川拉麵村把7家拉麵店集中在永山的購物中心一角，免費入場，每家店官網都寫了自己的特色",
+      "claimId": "C38",
+      "articleExcerpt": "旭川拉麵村把7家拉麵店集中在永山的購物中心一角，免費入場，拉麵村官網寫了每家店的特色",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
       "sourceQuote": "（拉麵村官網的「店舗紹介」頁，一頁列出7家的介紹）",
-      "verdict": "unsupported",
-      "notes": "小表的特色出自拉麵村官網一頁的各店介紹，不是「每家店官網」。"
+      "verdict": "verified",
+      "notes": "第12輪 C40 已解決。"
     },
     {
-      "claimId": "C41",
+      "claimId": "C39",
       "articleExcerpt": "拉麵村小表｜青葉｜湯用海裡跟陸上的食材，不用化學調味料",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -375,7 +357,7 @@
       "notes": "第7輪 C25 已解決，對應「海の幸、陸の幸をブレンド」。"
     },
     {
-      "claimId": "C42",
+      "claimId": "C40",
       "articleExcerpt": "拉麵村小表｜一徹庵｜和食的魚高湯加豬骨",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -384,7 +366,7 @@
       "notes": ""
     },
     {
-      "claimId": "C43",
+      "claimId": "C41",
       "articleExcerpt": "拉麵村小表｜一心｜每天在店裡做麵，重視麥香和口感",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -393,7 +375,7 @@
       "notes": ""
     },
     {
-      "claimId": "C44",
+      "claimId": "C42",
       "articleExcerpt": "拉麵村小表｜天金｜不用蔬菜跟魚，豬骨雞骨小火熬整整兩天，是店家說的「老味道」",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -402,7 +384,7 @@
       "notes": ""
     },
     {
-      "claimId": "C45",
+      "claimId": "C43",
       "articleExcerpt": "拉麵村小表｜山頭火｜白濁的鹽味豬骨湯，主打吃不膩、好入口",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -411,7 +393,7 @@
       "notes": ""
     },
     {
-      "claimId": "C46",
+      "claimId": "C44",
       "articleExcerpt": "拉麵村小表｜Saijo｜整隻烏骨雞熬湯，有厚度又清爽，配北海道產小麥的中細捲麵",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -420,7 +402,7 @@
       "notes": ""
     },
     {
-      "claimId": "C47",
+      "claimId": "C45",
       "articleExcerpt": "拉麵村小表｜梅光軒｜豬骨雞骨加蔬菜與魚介的祕傳湯，配自家製中細捲麵",
       "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
       "sourceTitle": "メニュー - あさひかわラーメン村",
@@ -429,7 +411,7 @@
       "notes": ""
     },
     {
-      "claimId": "C48",
+      "claimId": "C46",
       "articleExcerpt": "村裡有一張拉麵碗造型的巨大長椅，筷子夾著麵浮在半空，是拍照點",
       "sourceUrl": "https://www.ramenmura.com/information.html",
       "sourceTitle": "インフォメーション - あさひかわラーメン村",
@@ -438,7 +420,7 @@
       "notes": ""
     },
     {
-      "claimId": "C49",
+      "claimId": "C47",
       "articleExcerpt": "另外還有全國名店期間限定進駐的一家，店裡有外文菜單，也能用PayPay付款。想一次比好幾家，這裡最方便",
       "sourceUrl": "https://www.ramenmura.com/",
       "sourceTitle": "あさひかわラーメン村",
@@ -447,7 +429,7 @@
       "notes": ""
     },
     {
-      "claimId": "C50",
+      "claimId": "C48",
       "articleExcerpt": "不過特急不停南永山站，往旭川的車班次不多，中午前後還會空好幾個小時，搭JR去要先看好回程的班次",
       "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php?node=%E5%8D%97%E6%B0%B8%E5%B1%B1&linename=%EF%BC%AA%EF%BC%B2%E7%9F%B3%E5%8C%97%E6%9C%AC%E7%B7%9A&directionname=%E6%97%AD%E5%B7%9D&next_node_id=4462&directionname2=%E4%B8%8A%E5%B7%9D%E3%83%BB%E9%81%A0%E8%BB%BD%7C4517",
       "sourceTitle": "駅発時刻表 南永山駅 旭川方面|北海道旅客鉄道（瀏覽器）",
@@ -456,8 +438,8 @@
       "notes": "第4輪已用12月時刻確認，沒有變。"
     },
     {
-      "claimId": "C51",
-      "articleExcerpt": "拉麵村資訊表（地址、交通、營業、公休、付款、官網）",
+      "claimId": "C49",
+      "articleExcerpt": "拉麵村資訊表：日文名稱 あさひかわラーメン村｜地址 北海道旭川市永山11条4丁目119-48｜Google 地圖一列｜交通、營業、公休、付款、官網",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Hantai.pdf",
       "sourceTitle": "旭川觀光指南 繁體中文版（PDF）",
       "sourceQuote": "●青葉 0166-47-2681 週四／●天金 0166-48-3918 週二（天金官網：ラーメン村店…火曜日定休；拉麵村官網：外国語メニュー・PayPay,LINEPay,Alipay；〒079-8421 北海道旭川市永山11条4丁目119-48）",
@@ -465,16 +447,16 @@
       "notes": ""
     },
     {
-      "claimId": "C52",
-      "articleExcerpt": "H2 新子燒｜《孤獨的美食家》五郎吃到再添一碗飯；2016年1月1日播出的《孤獨的美食家》旭川篇，主角五郎吃新子燒吃到再添一碗飯，老闆娘還把醬汁淋在飯上",
+      "claimId": "C50",
+      "articleExcerpt": "H2 旭川新子燒推薦4選｜《孤獨的美食家》五郎吃到再添一碗飯；2016年1月1日播出…",
       "sourceUrl": "https://www.tv-tokyo.co.jp/kodokunogurume_hokkaido_sp/",
       "sourceTitle": "孤独のグルメお正月スペシャル～真冬の北海道・旭川出張編：テレビ東京",
       "sourceQuote": "2016年1月1日放送／新子焼きのあまりの美味しさにご飯をお代わりすると、新子焼きのたれをご飯にかけてくれた。",
       "verdict": "verified",
-      "notes": ""
+      "notes": "「4選」和底下 H3 數量一致：銀貓、爛漫、Kan 太郎、燒屋共 4 個。"
     },
     {
-      "claimId": "C53",
+      "claimId": "C51",
       "articleExcerpt": "新子燒是帶翅膀的半隻嫩雞烤過再調味的旭川在地美食，在2021年度被日本文化廳認定為百年美食（100年フード）",
       "sourceUrl": "https://www.bunka.go.jp/seisaku/shokubunka/foodculture/hyakunenfood/jirei/list_sa.html",
       "sourceTitle": "さ 名前別100年フード一覧（文化庁）",
@@ -483,7 +465,7 @@
       "notes": "第6輪 C38 已解決。"
     },
     {
-      "claimId": "C54",
+      "claimId": "C52",
       "articleExcerpt": "它在全日本很少見，有30家以上在賣的只有旭川，各店的雞、烤法跟調味都不一樣",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（旭川観光コンベンション協会，PDF）",
@@ -492,7 +474,7 @@
       "notes": "後半句出自文化廳（提供している各店、使う鶏肉も違えば焼き方、味付けも様々）。"
     },
     {
-      "claimId": "C55",
+      "claimId": "C53",
       "articleExcerpt": "新子燒是戰後在旭川誕生的料理，當時肉很貴，不常吃得到，現在是旭川人的庶民大餐。料理界把年輕的叫「新子」…烤老雞的則叫山賊燒",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d000000a.html",
       "sourceTitle": "食べる | 旭川市",
@@ -501,7 +483,7 @@
       "notes": ""
     },
     {
-      "claimId": "C56",
+      "claimId": "C54",
       "articleExcerpt": "旭川市的觀光頁形容，表皮酥脆，裡面鬆軟多汁，鮮味都鎖在裡面。調味有醬汁跟鹽兩種，旭川以醬汁為主",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d000000a.html",
       "sourceTitle": "食べる | 旭川市",
@@ -510,7 +492,7 @@
       "notes": "前半是旭川市觀光頁講新子燒整體；「旭川以醬汁為主」出自 Kan 太郎官網與好運日本行，沒寫出處但是事實敘述，可以。"
     },
     {
-      "claimId": "C57",
+      "claimId": "C55",
       "articleExcerpt": "H3 燒鳥專門銀貓｜狸貓招牌下的新子燒，醬汁、鹽或各半；新子燒用的是北海道中札內產、沒冷凍過的嫩雞，連翅膀的半隻",
       "sourceUrl": "https://www.ginneko.co.jp/index-tw",
       "sourceTitle": "焼鳥専門ぎんねこ 繁體中文頁（瀏覽器）",
@@ -519,7 +501,7 @@
       "notes": "官網「冷凍していない生のお肉」「タレ・塩・ハーフ&ハーフ」。"
     },
     {
-      "claimId": "C58",
+      "claimId": "C56",
       "articleExcerpt": "燒鳥專門銀貓開在旭川的5・7小路Furarito這條燒鳥小巷裡，門口是寫著「不准直接走過去」的狸貓招牌，13:00一開門，小巷就飄著烤雞的香味",
       "sourceUrl": "https://furari-to.net/shop/s_06.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥専門 ぎんねこ",
@@ -528,7 +510,7 @@
       "notes": ""
     },
     {
-      "claimId": "C59",
+      "claimId": "C57",
       "articleExcerpt": "銀貓：店家說新子燒用遠紅外線烤得外面焦香，裡面滿滿肉汁，肉很嫩，醬汁從創業續用到今天，是別處吃不到的味道",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ（官網，瀏覽器）",
@@ -537,7 +519,7 @@
       "notes": ""
     },
     {
-      "claimId": "C60",
+      "claimId": "C58",
       "articleExcerpt": "北海道新聞寫，甜鹹的醬汁加上炭火的焦香，把半隻嫩雞整個包住",
       "sourceUrl": "https://www.hokkaido-np.co.jp/article/1140147/",
       "sourceTitle": "＜マチのこだわり味自慢＞新子焼き 地域も元気に 焼き鳥専門ぎんねこ＝旭川市：北海道新聞デジタル（公開導言）",
@@ -546,7 +528,7 @@
       "notes": "公開導言，報導對象就是銀貓。"
     },
     {
-      "claimId": "C61",
+      "claimId": "C59",
       "articleExcerpt": "新子燒用的是北海道中札內產、沒冷凍過的嫩雞，連翅膀的半隻，炭火烤好才裹上祕傳醬汁，也可以選鹽，或醬汁跟鹽各半",
       "sourceUrl": "https://furari-to.net/shop/s_06.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥専門 ぎんねこ",
@@ -555,7 +537,7 @@
       "notes": "「烤好才裹醬」出自 Furarito 銀貓頁，是銀貓的做法，正文寫在銀貓那一塊，沒有寫成新子燒共通。"
     },
     {
-      "claimId": "C62",
+      "claimId": "C60",
       "articleExcerpt": "烤豬肩排（チャップ焼き）店家推薦醬汁口味，醬汁拌飯是白飯淋滿店裡的醬汁",
       "sourceUrl": "https://www.ginneko.co.jp/osinagaki",
       "sourceTitle": "おしながき｜焼鳥専門ぎんねこ（瀏覽器）",
@@ -564,7 +546,7 @@
       "notes": ""
     },
     {
-      "claimId": "C63",
+      "claimId": "C61",
       "articleExcerpt": "這家不接受訂位，每人至少要點一杯飲料，烤一份至少30分鐘，忙的時候要1小時以上，所以一進門就先點",
       "sourceUrl": "https://www.ginneko.co.jp/index-tw",
       "sourceTitle": "焼鳥専門ぎんねこ 繁體中文頁（瀏覽器）",
@@ -573,7 +555,7 @@
       "notes": "繁中官網原文一致；週一公休在一天排法與一覽表。"
     },
     {
-      "claimId": "C64",
+      "claimId": "C62",
       "articleExcerpt": "吃過的人怎麼說（銀貓）：新子燒送上桌會先問要不要拍照，拍完才剪開",
       "sourceUrl": "https://www.hotpepper.jp/strJ000264638/report/",
       "sourceTitle": "ぎんねこ酒場の口コミ｜ホットペッパーグルメ",
@@ -582,16 +564,16 @@
       "notes": "達門檻；12-03 抽查 Hot Pepper 2026/04、2018/04 兩則內容一致。"
     },
     {
-      "claimId": "C65",
-      "articleExcerpt": "吃過的人怎麼說（銀貓）：烤的這段時間，大多先點烤豬肩排（チャップ焼き）或幾支串燒配酒，豬肩排軟嫩，評價也不錯",
+      "claimId": "C63",
+      "articleExcerpt": "吃過的人怎麼說（銀貓）：烤的這段時間，大多先點烤豬肩排（チャップ焼き）或幾支串燒配著吃，豬肩排軟嫩",
       "sourceUrl": "https://www.hotpepper.jp/strJ000264638/report/",
       "sourceTitle": "ぎんねこ酒場の口コミ｜ホットペッパーグルメ",
       "sourceQuote": "（R2：4travel 4、Hot Pepper 2；Hot Pepper 2026/04「チャップ焼きなどを頼んでつまみながら待ちます」）",
       "verdict": "verified",
-      "notes": "達門檻。「配酒」比原紀錄「配著吃」多一點，見說過頭清單。"
+      "notes": "第12輪建議已套用（配著吃）。"
     },
     {
-      "claimId": "C66",
+      "claimId": "C64",
       "articleExcerpt": "吃過的人怎麼說（銀貓）：醬汁和鹽都有人愛，偏好鹽味的比較多",
       "sourceUrl": "https://www.hotpepper.jp/strJ000264638/report/",
       "sourceTitle": "ぎんねこ酒場の口コミ｜ホットペッパーグルメ",
@@ -600,8 +582,8 @@
       "notes": "剛好 3 則、2 個平台，寫成「偏好的比較多」沒有說成鹽比較好吃。R3（店小、店員隨和）沒有用。小字「讀 4travel 與 Hot Pepper 的評論整理，2026年12月查」正確。"
     },
     {
-      "claimId": "C67",
-      "articleExcerpt": "銀貓資訊表：日文名稱「焼鳥専門 ぎんねこ」｜地址「北海道旭川市5条通7丁目右6」｜交通 走路約11分鐘｜營業13:00～22:00（L.O.21:30）｜公休 週一｜訂位 不接受｜官網",
+      "claimId": "C65",
+      "articleExcerpt": "銀貓資訊表：日文名稱 焼鳥専門 ぎんねこ｜地址 北海道旭川市5条通7丁目右6｜Google 地圖一列｜…",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
       "sourceQuote": "（銀貓官網：〒070-0035 北海道旭川市5条通7丁目右6／13:00〜22:00 月曜日定休／※お席のご予約は承っておりません；Furarito s_06：L.O.21：30）",
@@ -609,7 +591,7 @@
       "notes": ""
     },
     {
-      "claimId": "C68",
+      "claimId": "C66",
       "articleExcerpt": "H3 燒鳥爛漫｜用手抓著…；店家說要「用手抓著、吸著手指吃」，醬汁從1946年創業用到現在",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
@@ -618,16 +600,16 @@
       "notes": "「用手抓著」那句原文在 Furarito 店家頁，寫「店家說」可以接受（店家頁的推薦語）；後面幾句標「Furarito官網說」，正確。"
     },
     {
-      "claimId": "C69",
-      "articleExcerpt": "新子燒會的介紹寫，柔軟的道產伊達雞慢慢炭烤，醬汁甜度低，很清爽，吃得出雞肉本身的鮮味",
+      "claimId": "C67",
+      "articleExcerpt": "新子燒會的介紹寫，柔軟的北海道伊達產的雞慢慢炭烤，醬汁甜度低，很清爽，吃得出雞肉本身的鮮味",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5-%E3%82%89%E3%82%93%E3%81%BE%E3%82%93",
       "sourceTitle": "焼鳥 らんまん｜旭川名物“新子焼き”の会",
       "sourceQuote": "1946年創業。柔らかな道産伊達鶏をじっくり炭焼き。甘さ控えめのあっさりタレは肉の旨味がよく分かる",
       "verdict": "verified",
-      "notes": "12-02 讀過原文；這一頁第 10 輪從資料來源刪掉了，現在正文又用到，要補回資料來源，見 C 資料來源。"
+      "notes": "「道産伊達鶏」寫成「北海道伊達產的雞」，對。資料來源已補回新子燒會的爛漫頁。"
     },
     {
-      "claimId": "C70",
+      "claimId": "C68",
       "articleExcerpt": "Furarito官網說這是保留昭和氣氛的小店，熟客把它當成祕密基地，只有16個座位，連雞內臟串都由店主挑得很嚴…",
       "sourceUrl": "https://furari-to.net/shop/s_14.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 蜂屋 五条創業店",
@@ -636,8 +618,8 @@
       "notes": ""
     },
     {
-      "claimId": "C71",
-      "articleExcerpt": "爛漫：晚上想要小店氣氛的話就去這裡，17:30才開；資訊表 營業17:30～22:00｜公休 週日｜不能刷卡｜Furarito官網",
+      "claimId": "C69",
+      "articleExcerpt": "爛漫資訊表：日文名稱 焼鳥 らんまん｜地址 北海道旭川市5条通7丁目 5・7小路ふらりーと内｜Google 地圖一列｜營業17:30～22:00｜公休 週日｜不能刷卡｜Furarito官網",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
       "sourceQuote": "営業時間 17：30〜22：00／定休日 日曜日／クレジットカード 不可",
@@ -645,34 +627,25 @@
       "notes": "新子燒會頁（2026-12-02 讀）寫 17:00～23:00，和 Furarito 頁不一致；兩頁都沒有日期。正文用範圍較窄的 Furarito 時間，照著去不會撲空，可以接受。"
     },
     {
-      "claimId": "C72",
-      "articleExcerpt": "三代目Kan太郎：店家說人氣第一的是新子燒，用北海道伊達產的嫩雞半隻，以備長炭烤約20分鐘。店家形容裡面多汁，皮烤得脆，再沾店裡的醬汁",
+      "claimId": "C70",
+      "articleExcerpt": "H3 三代目Kan太郎｜備長炭烤約20分鐘，不用等太久；店家說人氣第一的是新子燒…約20分鐘。店家形容裡面多汁，皮烤得脆…醬汁從1947年創業起一直續用",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
       "sourceTitle": "お品書き | 三代目 かん太郎",
       "sourceQuote": "人気NO.1 新子てり焼 北海道伊達産の若鳥の半身を備長炭でじっくりと約20分かけ中はジューシー 皮はパリパリに焼き自慢のタレに付けた",
       "verdict": "verified",
-      "notes": ""
+      "notes": "「不用等太久」是和銀貓「至少30分鐘」比較的推論，有兩邊的店家原文撐，可以。好運日本行那句已刪。"
     },
     {
-      "claimId": "C73",
-      "articleExcerpt": "好運日本行寫醬汁很有層次，和嫩雞很搭，主張不串籤，用筷子吃。醬汁從1947年創業起一直續用",
-      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13958/",
-      "sourceTitle": "三代目かん太郎 | GOOD LUCK TRIP（2026-11-08 更新，店家監修）",
-      "sourceQuote": "深みのあるタレの絶妙な味わいと若鶏の身質の相性は抜群だ。／串に刺さってない焼き鳥を箸で食べるスタイルを提唱（新子燒會：昭和22年の創業から継ぎ足してきたタレ）",
-      "verdict": "verified",
-      "notes": "店家監修頁的編輯文字，沒有【PR】標示。"
-    },
-    {
-      "claimId": "C74",
-      "articleExcerpt": "另一個招牌是烤豬肩排（チャップ），用的是北海道產豬肩里肌，店家說加了道產洋蔥的甜味，讓人想配飯",
+      "claimId": "C71",
+      "articleExcerpt": "另一個招牌是烤豬肩排（チャップ），用的是北海道產豬肩里肌，店家說和洋蔥很搭，讓人想配飯",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
       "sourceTitle": "お品書き | 三代目 かん太郎",
       "sourceQuote": "チャップ 880円 北海道産の豚肩ロースステーキ 備長炭で焼き自慢のタレで食べるチャップは玉ねぎの相性も良くご飯が欲しくなる美味さです。／チャップ丼…北海道産の玉ねぎ…玉ねぎの甘みが加わることで豚丼とは違った味わい",
-      "verdict": "unsupported",
-      "notes": "「加了道產洋蔥的甜味」是菜單上「チャップ丼」（豬肩排丼）的說明；烤豬肩排（チャップ）本身原文是「和洋蔥很搭，讓人想配飯」。把丼的說明安到了烤豬肩排上。"
+      "verdict": "verified",
+      "notes": "第12輪 C74 已解決；原文「玉ねぎの相性も良くご飯が欲しくなる美味さ」。"
     },
     {
-      "claimId": "C75",
+      "claimId": "C72",
       "articleExcerpt": "北海道新聞也寫，炭火慢烤的厚切豬肩里肌配上醬汁很開胃，讓人想扒飯",
       "sourceUrl": "https://www.hokkaido-np.co.jp/article/1279525/",
       "sourceTitle": "＜マチのこだわり味自慢＞チャップ 炭火でじっくり 三代目かん太郎＝旭川市：北海道新聞デジタル（公開導言）",
@@ -681,8 +654,8 @@
       "notes": ""
     },
     {
-      "claimId": "C76",
-      "articleExcerpt": "Kan太郎：不想等太久就選這家，下午3點半就開，可以順便點一份烤豬肩排；資訊表 地址「北海道旭川市3条通13丁目右1」｜營業15:30～22:00（L.O.21:00）｜公休 週日（擺攤時也休）｜官網",
+      "claimId": "C73",
+      "articleExcerpt": "Kan太郎資訊表：日文名稱 三代目 かん太郎｜地址 北海道旭川市3条通13丁目右1｜Google 地圖一列｜營業15:30～22:00（L.O.21:00）｜公休 週日（擺攤時也休）｜官網",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E4%B8%89%E4%BB%A3%E7%9B%AE-%E3%81%8B%E3%82%93%E5%A4%AA%E9%83%8E",
       "sourceTitle": "三代目 かん太郎｜旭川名物“新子焼き”の会",
       "sourceQuote": "●住所／旭川市3条通13丁目右1 ●営業時間／15:30～22:00（L.O.21:00） ●定休日／日曜日（官網公告：食べマルシェ出店の為、お店はお休み）",
@@ -690,7 +663,7 @@
       "notes": ""
     },
     {
-      "claimId": "C77",
+      "claimId": "C74",
       "articleExcerpt": "H3 燒鳥居酒屋燒屋…；把嫩雞切成部位再烤，約20分鐘就上桌，新子燒會官網說醬汁偏濃",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
       "sourceTitle": "焼鳥居酒屋 焼や｜旭川名物“新子焼き”の会",
@@ -699,8 +672,8 @@
       "notes": "第10輪 C64 已解決；出處改成新子燒會官網，正確。"
     },
     {
-      "claimId": "C78",
-      "articleExcerpt": "燒屋：店在東旭川…；資訊表 日文名稱「焼鳥居酒屋 焼や」｜地址「北海道旭川市東旭川北1条5丁目8-20」｜交通 東旭川，往旭山動物園的方向｜營業17:30～24:00｜公休 週日",
+      "claimId": "C75",
+      "articleExcerpt": "燒屋資訊表：日文名稱 焼鳥居酒屋 焼や｜地址 北海道旭川市東旭川北1条5丁目8-20｜Google 地圖一列｜交通、營業17:30～24:00、公休 週日",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
       "sourceTitle": "焼鳥居酒屋 焼や｜旭川名物“新子焼き”の会",
       "sourceQuote": "●住所／旭川市東旭川北1条5丁目8-20 ●営業時間／17:30〜深夜12:00 ●定休日／日曜日",
@@ -708,16 +681,16 @@
       "notes": "「往動物園方向、順路」是地理推論（東旭川在市區與動物園之間），可以。"
     },
     {
-      "claimId": "C79",
-      "articleExcerpt": "H2 旭川成吉思汗推薦…；成吉思汗烤羊肉是北海道的烤羊肉料理，據說是為了推廣吃羊肉才在北海道紮根的。吃法分成烤生肉再沾醬，跟先醃好再烤兩種，鍋子中間凸起，肉汁會流到旁邊的蔬菜上…。羔羊的腥味少，成羊雖然有點個性，但油花多，味道紮實",
+      "claimId": "C76",
+      "articleExcerpt": "H2 旭川成吉思汗推薦3選…；…羔羊的腥味少，成羊的羊味比較重，但油花多，味道紮實",
       "sourceUrl": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/jingisukan_hokkaido.html",
       "sourceTitle": "ジンギスカン／成吉思汗 北海道 | うちの郷土料理：農林水産省",
       "sourceQuote": "生のまま羊肉を焼いてタレにつけて食べる「ジンギスカン」と、あらかじめ…タレに付け込まれた羊肉を焼く…ジンギスカン鍋は中央が盛り上がり…肉汁がまわりの野菜に流れ落ちることで味が染み込み／「ラム」は、臭みが少ない…「マトン」は多少クセはあるが、脂が乗っていてしっかりとした味",
       "verdict": "verified",
-      "notes": "好運日本行「旭川主流是先醃再烤」那一邊沒有混進來。"
+      "notes": "「3選」和底下 H3 數量一致：大黑屋、大雪地、七輪屋共 3 個。「マトンは多少クセはある」寫成「羊味比較重」，可以。"
     },
     {
-      "claimId": "C80",
+      "claimId": "C77",
       "articleExcerpt": "旭川市中心成吉思汗店多，官方觀光手冊形容是柔軟多汁的羔羊肉配在地蔬菜，用炭火或特製醬汁吃",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（PDF）",
@@ -726,8 +699,8 @@
       "notes": "PDF 排版拆字，但這兩句讀得出來。"
     },
     {
-      "claimId": "C81",
-      "articleExcerpt": "H3 成吉思汗大黑屋｜厚切羊排…；招牌是厚切羊排，店家最推的則是一次吃到4種肉的大黑套餐（店家Instagram 2026年3月與4月的貼文）",
+      "claimId": "C78",
+      "articleExcerpt": "H3 成吉思汗大黑屋…；招牌是厚切羊排，店家在Instagram上最推的則是一次吃到4種肉的大黑套餐",
       "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/reel/DVYi1NXkszb/",
       "sourceTitle": "daikokuya_asahikawa Instagram（厚切りチョップ，2026-03-02）",
       "sourceQuote": "\"当店自慢\"の厚切りチョップです！（3月2日）／当店イチオシの大黒セットです！ 4種類のお肉が一度に楽しめる",
@@ -735,7 +708,7 @@
       "notes": "「厚切りチョップ」譯「厚切羊排」，「当店自慢」譯「招牌」；和選擇表一致，沒有講混。"
     },
     {
-      "claimId": "C82",
+      "claimId": "C79",
       "articleExcerpt": "店家說羊肉厚切又柔軟，沾祕傳醬汁或原創香料粉吃",
       "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/p/C-eFLjhBr-W/",
       "sourceTitle": "daikokuya_asahikawa Instagram（通販開始貼文）",
@@ -744,7 +717,7 @@
       "notes": "原文「肉厚で柔らかいジンギスカン（ラム）」是店裡羊肉的共通說法，寫「店家說」，出處對。"
     },
     {
-      "claimId": "C83",
+      "claimId": "C80",
       "articleExcerpt": "Mapple寫醬汁是醬油加水果，甜度壓低",
       "sourceUrl": "https://www.mapple.net/article/43069/",
       "sourceTitle": "旭川必食グルメ！塩ホルモン・新子焼き・ジンギスカンをチェック！ - まっぷるウェブ",
@@ -753,7 +726,7 @@
       "notes": "兩篇都是 Mapple（同一出版社），合起來寫可以；沒有用旅色（可能是付費刊登）。"
     },
     {
-      "claimId": "C84",
+      "claimId": "C81",
       "articleExcerpt": "最後還有收尾的成吉思汗鍋炒飯，是在烤盤邊緣用肉油跟蔬菜湯汁炒的",
       "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/reel/DWL0ICCkYRD/",
       "sourceTitle": "daikokuya_asahikawa Instagram（〆のジン鍋焼き飯，2026-03-22）",
@@ -762,7 +735,7 @@
       "notes": "是常設菜，不是限定活動。"
     },
     {
-      "claimId": "C85",
+      "claimId": "C82",
       "articleExcerpt": "晚上才開，想吃最好先訂位：預約只接開店那一場，每個月下旬開放下個月，沒訂到也可以直接到店裡現場等候，一個人可以坐吧檯。大黑屋在旭川只有這一家，訂位的時候要選對「旭川店」",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -771,7 +744,7 @@
       "notes": ""
     },
     {
-      "claimId": "C86",
+      "claimId": "C83",
       "articleExcerpt": "吃過的人怎麼說（大黑屋）：最受好評的是羊肉沒有羶味",
       "sourceUrl": "https://www.hotpepper.jp/strJ000768835/report/",
       "sourceTitle": "成吉思汗 大黒屋 5丁目支店の口コミ｜ホットペッパーグルメ",
@@ -780,17 +753,17 @@
       "notes": "達門檻；12-03 抽查 Hot Pepper 2026/04 一則內容一致。"
     },
     {
-      "claimId": "C87",
-      "articleExcerpt": "吃過的人怎麼說（大黑屋）：沒訂到位的話，現場抽號碼牌，等1小時前後很常見，晚的時候會更久",
+      "claimId": "C84",
+      "articleExcerpt": "吃過的人怎麼說（大黑屋）：沒訂到位的話，現場抽號碼牌，等1小時前後很常見",
       "sourceUrl": "https://www.hotpepper.jp/strJ000768835/report/",
       "sourceTitle": "成吉思汗 大黒屋 5丁目支店の口コミ｜ホットペッパーグルメ",
       "sourceQuote": "（R6：等候 4travel 5、Hot Pepper 2（2026/04「1時間ほど待ちました」）；抽號碼牌 4travel 2、Hot Pepper 1）",
-      "verdict": "unsupported",
-      "notes": "「抽號碼牌」「等1小時前後很常見」都達門檻。但「晚的時候會更久」只有 4travel 一則（2022/08 寫 4 點 24 組、5 點 42 組），沒有第二個平台。"
+      "verdict": "verified",
+      "notes": "第12輪 C87 已解決（刪掉「晚的時候會更久」）。"
     },
     {
-      "claimId": "C88",
-      "articleExcerpt": "大黑屋資訊表：日文名稱「旭川成吉思汗 大黒屋 旭川五丁目店」｜地址「北海道旭川市4条通5丁目1425番地」｜交通 走路約11分鐘｜營業17:00～23:30（2026年12月查）｜公休 12/31～1/2｜訂位 只接開店那一場｜官網",
+      "claimId": "C85",
+      "articleExcerpt": "大黑屋資訊表：日文名稱 旭川成吉思汗 大黒屋 旭川五丁目店｜地址 北海道旭川市4条通5丁目1425番地｜Google 地圖一列｜…",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
       "sourceQuote": "住所 北海道 旭川市4条通5丁目1425番地（3・4仲通）／全日 17:00～23:30（LO23:00)／年末年始休業期間 12月31日～1月2日",
@@ -798,26 +771,17 @@
       "notes": "官方手冊寫「無休」，意思是沒有固定公休日，和官網的年末年始休業不衝突；照官網寫 12/31～1/2 正確。"
     },
     {
-      "claimId": "C89",
-      "articleExcerpt": "大雪地：一人份、用沒冷凍過的羔羊肉的方案…。晚餐菜單上還有羊舌、帶骨羔羊、北海道產醃漬羔羊，跟蝦夷鹿。菜單只寫了菜名",
+      "claimId": "C86",
+      "articleExcerpt": "大雪地：一人份、用沒冷凍過的羔羊肉的方案，附200克肩里肌…。北海道成吉思汗套餐，一盤同時有100克…羔羊肩里肌跟100克鹽味豬內臟…。晚餐菜單上還有羊舌、帶骨羔羊、北海道產醃漬羔羊，跟蝦夷鹿",
       "sourceUrl": "https://ji-beer.com/restaurant/dinner/",
       "sourceTitle": "大雪地ビール｜ディナーメニュー",
       "sourceQuote": "ラムタン（50g)／骨付きラム（1本）／北海道産 味付けラム／えぞ鹿ジンギスカン （味付）（◆生ラムジンギスカンプラン （お1人様向け）…生ラム肩ロース（200g））",
       "verdict": "verified",
-      "notes": ""
+      "notes": "好運日本行的啤酒那句已刪；套餐內容對得上晚餐菜單。"
     },
     {
-      "claimId": "C90",
-      "articleExcerpt": "好運日本行則寫自釀啤酒裡，富良野大麥順口清爽，Kera Pirka甜味和鮮味突出",
-      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13959/",
-      "sourceTitle": "大雪地ビール館 | GOOD LUCK TRIP（2026-05-19 更新，店家監修）",
-      "sourceQuote": "飲み口が爽やかで飲みやすい「富良野大麦」、甘味と旨味が引き立つ「ケラ・ピルカ」など全5種類のクラフトビール",
-      "verdict": "verified",
-      "notes": "店家監修頁（2026-05-19 更新）的編輯文字，不是評論。"
-    },
-    {
-      "claimId": "C91",
-      "articleExcerpt": "店在明治到大正年間蓋的紅磚倉庫裡…固定有4到5種自釀啤酒。一個人想吃羊肉…都可以去這裡。北海道成吉思汗套餐…100克…100克鹽味豬內臟",
+      "claimId": "C87",
+      "articleExcerpt": "店在明治到大正年間蓋的紅磚倉庫裡，2001年列為文化財，固定有4到5種自釀啤酒。一個人想吃羊肉、大黑屋訂不到、或是1月2日大黑屋還在休的時候，都可以去這裡",
       "sourceUrl": "https://ji-beer.com/restaurant/dinner/",
       "sourceTitle": "大雪地ビール｜ディナーメニュー",
       "sourceQuote": "◆北海道ジンギスカンセット…生ラム肩ロース（100g） 塩ホルモン（100g）",
@@ -825,26 +789,17 @@
       "notes": "套餐內容對得上晚餐菜單「北海道ジンギスカンセット 生ラム肩ロース（100g） 塩ホルモン（100g）」；7～8月週日照開移到最後一行。"
     },
     {
-      "claimId": "C92",
-      "articleExcerpt": "吃過的人怎麼說（大雪地）：最受好評的是自家釀的地啤酒，種類多，可以先比較幾種再點",
+      "claimId": "C88",
+      "articleExcerpt": "吃過的人怎麼說（大雪地）：最受好評的是自釀啤酒，種類多",
       "sourceUrl": "https://www.hotpepper.jp/strJ004004001/report/",
       "sourceTitle": "大雪地ビール館の口コミ｜ホットペッパーグルメ",
       "sourceQuote": "（R8：好喝、種類多 4travel 4、Hot Pepper 4；「先試喝幾種」只有 4travel 2024/09 一則）",
-      "verdict": "unsupported",
-      "notes": "「好喝、種類多」達門檻；「可以先比較幾種再點」只有 4travel 一則，沒有第二個平台。另外「地啤酒」不是台灣說法，全頁其他地方都寫「自釀啤酒」。"
-    },
-    {
-      "claimId": "C93",
-      "articleExcerpt": "吃過的人怎麼說（大雪地）：除了成吉思汗，披薩、炸魚薯條這類下酒菜也有好評",
-      "sourceUrl": "https://www.hotpepper.jp/strJ004004001/report/",
-      "sourceTitle": "大雪地ビール館の口コミ｜ホットペッパーグルメ",
-      "sourceQuote": "（R9：4travel 2024/09、2024/08；Hot Pepper 2026/11/25「ジンギスカン、ビール、ピザも美味しかった」）",
       "verdict": "verified",
-      "notes": "合起來講「下酒菜」達門檻（3 則、2 平台）；炸魚薯條單看只有 1 則，但寫成例子可以。"
+      "notes": "第12輪 C92 已解決；R8「好喝、種類多」4travel 4、Hot Pepper 4，達門檻。"
     },
     {
-      "claimId": "C94",
-      "articleExcerpt": "大雪地資訊表：日文名稱「大雪地ビール館」｜地址「北海道旭川市宮下通り11丁目1604番地の1」｜交通 走路約5分鐘｜營業 午餐11:30～14:00，晚餐17:00～22:00（L.O.21:30）｜公休 週日（7～8月除外）、12/31、1/1｜官網",
+      "claimId": "C89",
+      "articleExcerpt": "大雪地資訊表：日文名稱 大雪地ビール館｜地址 北海道旭川市宮下通り11丁目1604番地の1｜Google 地圖一列｜…",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "店舗概要／アクセス – 大雪地ビール株式会社",
       "sourceQuote": "〒070-0030 北海道旭川市宮下通り11丁目1604番地の1／11：30～14：00 ランチタイム 17：00～22：00 ディナータイム／年末年始は12/31と1/1が休館日（晚餐頁：※last order 21:30；2026年休館日公告：7～8月を除く）",
@@ -852,7 +807,7 @@
       "notes": "只剩一處最後一行；內臟那一節改成「地址與營業時間在上面成吉思汗烤羊肉一節」，成立。"
     },
     {
-      "claimId": "C95",
+      "claimId": "C90",
       "articleExcerpt": "七輪屋（成吉思汗）：把北海道產的薩福克羊整頭買進…6月到12月還有季節限定、沒冷凍過的薩福克羊肉。成吉思汗是圓盤狀的羔羊肉片，店家推薦沒冷凍過的羔羊肉搭檸檬鹽，店家說吃起來清爽",
       "sourceUrl": "http://www.shichirinya.info",
       "sourceTitle": "炭火焼肉ほるもん七輪屋【公式】",
@@ -861,8 +816,8 @@
       "notes": ""
     },
     {
-      "claimId": "C96",
-      "articleExcerpt": "七輪屋兩處資訊表：成吉思汗一節（地址、交通、官網、地圖）與鹽味豬內臟一節（日文名稱、地址、交通、營業17:00～23:00（L.O.22:30）、公休 週二另有不定期公休、付款 只收JCB等四種、官網）一致",
+      "claimId": "C91",
+      "articleExcerpt": "七輪屋兩處資訊表：成吉思汗一節現在補齊（日文名稱、地址、地圖、交通、營業17:00～23:00（L.O.22:30）、公休 週二另有不定期公休、付款 只收JCB等四種、官網），和鹽味豬內臟一節逐格一致",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
       "sourceQuote": "住所 北海道旭川市５条通７丁目 5・7小路ふらりーと内／17：00〜23：00（L.O.22:30）／火曜日／クレジットカード 可（JCB,AMERICANEXPRESS,DC,DINERS）（官網：他、不定休あり）",
@@ -870,8 +825,8 @@
       "notes": "第10輪 C78 已解決；成吉思汗一節的地圖連結換成真網址，解碼為「炭火焼肉ほるもん七輪屋 北海道旭川市5条通7丁目 5・7小路ふらりーと」，和內臟一節相同。"
     },
     {
-      "claimId": "C97",
-      "articleExcerpt": "H2 旭川鹽味豬內臟推薦；鹽味豬內臟是用鹽味醬汁醃過的豬內臟，據說…也發源於旭川。炭火一烤，多餘的油會滴掉，鮮味都集中在肉裡，這是旭川市觀光頁的說法",
+      "claimId": "C92",
+      "articleExcerpt": "H2 旭川鹽味豬內臟（不寫幾選）；…",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d000000a.html",
       "sourceTitle": "食べる | 旭川市",
       "sourceQuote": "かつて養豚業が栄え、新鮮な豚の内臓が入手できたことから食されるようになった旭川発祥と言われる塩ホルモン。炭火で焼くと余分な脂が落ち旨みが凝縮して美味しいと言われています。",
@@ -879,7 +834,7 @@
       "notes": "JAL【PR】、炭屋、きくち家的說法沒有混進來。"
     },
     {
-      "claimId": "C98",
+      "claimId": "C93",
       "articleExcerpt": "七輪屋：把豬內臟切得很薄，店家的菜單形容是「薄薄的卻Q彈」，內臟每天進新鮮的、自己處理。Furarito官網說蔥鹽的口感Q彈滑順，會上癮",
       "sourceUrl": "http://www.shichirinya.info/menu.html",
       "sourceTitle": "【公式】炭火焼肉ほるもん七輪屋＜メニュー",
@@ -888,7 +843,7 @@
       "notes": ""
     },
     {
-      "claimId": "C99",
+      "claimId": "C94",
       "articleExcerpt": "新鮮內臟有旭川醬油、蔥鹽、醬汁、鹽4種口味，醬油口味用的是在地的龜甲日本醬油",
       "sourceUrl": "http://www.shichirinya.info/menu.html",
       "sourceTitle": "【公式】炭火焼肉ほるもん七輪屋＜メニュー",
@@ -897,7 +852,7 @@
       "notes": ""
     },
     {
-      "claimId": "C100",
+      "claimId": "C95",
       "articleExcerpt": "最受歡迎的蔥鹽是前任老闆傳下來的，現任老闆原本是熟客，為了不讓這個味道斷掉才接手",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
@@ -906,7 +861,7 @@
       "notes": "Furarito s_08 原文（ネギ塩ほるもん 前オーナーから受け継いだ一番人気メニュー／現店主も、前オーナーの味に惹かれた常連の一人）；是事實敘述，不是評價，沒標出處可以。"
     },
     {
-      "claimId": "C101",
+      "claimId": "C96",
       "articleExcerpt": "想吃鹽味豬內臟，就晚上去這家…有不定期公休，晚餐最好留個備案",
       "sourceUrl": "http://www.shichirinya.info",
       "sourceTitle": "炭火焼肉ほるもん七輪屋【公式】",
@@ -915,16 +870,16 @@
       "notes": "週二公休在最後一行。"
     },
     {
-      "claimId": "C102",
-      "articleExcerpt": "炸魷魚腳丼一節開頭：北海道新聞寫，魷魚腳Q彈有彈性，甜鹹醬汁的香味開胃，和白飯很搭。SoraNews24的記者吃了以後，覺得醬汁的甜味簡單，讓人安心，魷魚腳很嫩",
+      "claimId": "C97",
+      "articleExcerpt": "炸魷魚腳丼一節開頭：北海道新聞寫天勇的炸魷魚腳丼，魷魚腳Q彈有彈性…。SoraNews24的記者在天勇吃了以後…",
       "sourceUrl": "https://www.hokkaido-np.co.jp/article/1294591/",
       "sourceTitle": "ゲソ丼、海なし旭川でなぜ名物に：北海道新聞デジタル（照片說明）",
       "sourceQuote": "注文の7割を占める天勇のゲソ丼。ゲソのぷりっとした弾力と甘じょっぱいタレの香りが食欲をそそり、ご飯との相性も抜群だ（SoraNews24：在 Tenyu 吃，the sweetness of the sauce was a comfortably simple and reliable taste…tender tentacles）",
-      "verdict": "unsupported",
-      "notes": "兩句原文都是在講天勇這一家的炸魷魚腳丼（北海道新聞是天勇那碗的照片說明；SoraNews24 記者是在天勇吃的），寫在料理整體介紹那一段，會讀成整道料理都是這樣。"
+      "verdict": "verified",
+      "notes": "第12輪 C102 已解決。"
     },
     {
-      "claimId": "C103",
+      "claimId": "C98",
       "articleExcerpt": "炸魷魚腳丼是把魷魚腳天婦羅放在飯上，淋甜鹹的醬汁，是旭川的靈魂美食，多半在當地的蕎麥麵店吃到",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -933,7 +888,7 @@
       "notes": ""
     },
     {
-      "claimId": "C104",
+      "claimId": "C99",
       "articleExcerpt": "點餐時可以選炸魷魚腳丼加蕎麥麵的套餐，Furarito官網說這是店裡遙遙領先的第一名，份量足，店家說便宜、快、好吃三樣都有",
       "sourceUrl": "https://furari-to.net/shop/s_23.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 立ち喰いそば屋 天勇",
@@ -942,7 +897,7 @@
       "notes": "原文 s_23「安く・早く・美味しい！三拍子揃ったお店のダントツ人気セット！…ボリュームも満点！」。「ダントツ人気」＝人氣遠遠領先，「遙遙領先的第一名」強度相當；出處是 Furarito 官網的店家頁，標得對。北海道新聞照片說明另寫佔點單七成（只當核對）。"
     },
     {
-      "claimId": "C105",
+      "claimId": "C100",
       "articleExcerpt": "店家說隱藏人氣是咖哩飯，料切得很大塊",
       "sourceUrl": "https://furari-to.net/shop/s_23.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 立ち喰いそば屋 天勇",
@@ -951,17 +906,17 @@
       "notes": ""
     },
     {
-      "claimId": "C106",
-      "articleExcerpt": "天勇自稱是炸魷魚腳丼的發源店，創業50年以上，北海道新聞的照片說明寫，炸魷魚腳丼佔了點單的七成…早餐、午餐，甚至晚上都吃得到",
+      "claimId": "C101",
+      "articleExcerpt": "天勇自稱是炸魷魚腳丼的發源店，創業50年以上，北海道新聞寫，天勇的炸魷魚腳丼佔了點單的七成…",
       "sourceUrl": "https://www.hokkaido-np.co.jp/article/1294591/",
       "sourceTitle": "ゲソ丼、海なし旭川でなぜ名物に：北海道新聞デジタル（照片說明）",
       "sourceQuote": "注文の7割を占める天勇のゲソ丼（s_23：「ゲソ丼」発祥の立ち食いそば屋…創業から50年以上）",
       "verdict": "verified",
-      "notes": ""
+      "notes": "原文是照片說明「注文の7割を占める天勇のゲソ丼」，寫「北海道新聞寫」可以。"
     },
     {
-      "claimId": "C107",
-      "articleExcerpt": "天勇資訊表：日文名稱「立ち喰いそば屋 天勇」｜地址「北海道旭川市5条通7丁目 5・7小路ふらりーと内」｜交通 走路約11分鐘｜營業 週一到週六9:30～21:00，週日9:30～16:00｜不能刷卡｜Furarito官網",
+      "claimId": "C102",
+      "articleExcerpt": "天勇資訊表：日文名稱 立ち喰いそば屋 天勇｜地址 北海道旭川市5条通7丁目 5・7小路ふらりーと内｜Google 地圖一列｜…",
       "sourceUrl": "https://furari-to.net/shop/s_23.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 立ち喰いそば屋 天勇",
       "sourceQuote": "旭川のソウルフード「ゲソ丼」発祥の立ち食いそば屋です。…創業から50年以上／月～土曜日 9：30～21：00／日曜日 9：30～16：00／クレジットカード 不可",
@@ -969,25 +924,16 @@
       "notes": ""
     },
     {
-      "claimId": "C108",
-      "articleExcerpt": "Furarito一節：…最後一行：位置：5條通7丁目，旭川站走路約11分鐘｜日文地址：「北海道旭川市5条通7丁目右6号・7号」｜官網・地圖",
-      "sourceUrl": "https://furari-to.net/access.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | アクセスマップ",
-      "sourceQuote": "住所 ／ 北海道旭川市5条通7丁目右6号 ・7号／JR旭川駅より徒歩約11分（HOKKAIDO LOVE! 繁中：全長約100公尺…18間；about：アイスキャンドルによる冬季のおもてなし）",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C109",
-      "articleExcerpt": "一天排法：早上9:30天勇…中午蜂屋（週四公休），剛下車的話，離旭川站走路3分鐘的梅光軒旭川本店更順路。下午1點銀貓開門（週一公休），烤至少要30分鐘",
+      "claimId": "C103",
+      "articleExcerpt": "一天排法：…中午到燒鳥小巷5・7小路Furarito（日文地址：北海道旭川市5条通7丁目右6号・7号）的蜂屋五條創業店吃拉麵（週四公休）…",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（旭川観光コンベンション協会，2026年4月，PDF）",
       "sourceQuote": "梅光軒 本店…JR旭川駅より徒歩3分（蜂屋：木曜日；銀貓：月曜日定休，需30分鐘以上）",
       "verdict": "verified",
-      "notes": ""
+      "notes": "Furarito 地址照 access.html「北海道旭川市5条通7丁目右6号・7号」，對。"
     },
     {
-      "claimId": "C110",
+      "claimId": "C104",
       "articleExcerpt": "晚上訂成吉思汗大黑屋開店那一場吃成吉思汗烤羊肉，吃完再走去Furarito或三六街續攤。三六街是僅次於札幌薄野的北海道第二大鬧區，約有1,000家餐飲店",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -996,7 +942,7 @@
       "notes": ""
     },
     {
-      "claimId": "C111",
+      "claimId": "C105",
       "articleExcerpt": "Harete屋台村（旭川はれて屋台村）也歡迎一個人，在5條通8丁目。這是一排小攤位的小吃街，有25家店，座位多是ㄈ字形吧檯，從旭川站走路約15分鐘",
       "sourceUrl": "https://www.asahikawaharete.com/",
       "sourceTitle": "旭川はれて屋台村（瀏覽器）",
@@ -1005,7 +951,7 @@
       "notes": "官網地址「北海道旭川市5条通8丁目1253-1」，寫「5條通8丁目」正確。「座位多是ㄈ字形吧檯」比原文多了「多是」，是收斂的寫法，可以。"
     },
     {
-      "claimId": "C112",
+      "claimId": "C106",
       "articleExcerpt": "最後還想吃一碗拉麵的話，山頭火旭川本店跟菅原拉麵本店都開到22:00，21:30前要點餐",
       "sourceUrl": "https://enfood.jp/sugawara/",
       "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
@@ -1014,7 +960,7 @@
       "notes": ""
     },
     {
-      "claimId": "C113",
+      "claimId": "C107",
       "articleExcerpt": "看更多：[旭川住宿](/places/asahikawa/stay/)｜站前與市中心的飯店比較",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -1023,7 +969,7 @@
       "notes": "sourceUrl 只是格式需要。"
     },
     {
-      "claimId": "C114",
+      "claimId": "C108",
       "articleExcerpt": "12月31日跟1月1日，成吉思汗大黑屋、蜂屋五條創業店、大雪地啤酒館都休息。1月2日，這三家裡只有成吉思汗大黑屋還在休，晚餐可以改去大雪地啤酒館，不過那裡週日公休，7到8月除外",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -1032,7 +978,7 @@
       "notes": "沒有倒退；新增的店沒有被寫進這一塊。"
     },
     {
-      "claimId": "C115",
+      "claimId": "C109",
       "articleExcerpt": "看更多：[旭川](/places/asahikawa/)｜幾月去與自由行怎麼排",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -1041,7 +987,7 @@
       "notes": "sourceUrl 只是格式需要。"
     },
     {
-      "claimId": "C116",
+      "claimId": "C110",
       "articleExcerpt": "延伸資料4條",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -1050,17 +996,17 @@
       "notes": "四條今天打得開；第4條改寫「鹽味內臟與炸魷魚腳丼」和 do-hoku 內容一致。"
     },
     {
-      "claimId": "C117",
-      "articleExcerpt": "資料來源清單（新增各條）",
+      "claimId": "C111",
+      "articleExcerpt": "資料來源清單",
       "sourceUrl": "https://4travel.jp/dm_shisetsu/10900170",
       "sourceTitle": "焼鳥専門 ぎんねこ クチコミ｜フォートラベル（瀏覽器抽查）",
       "sourceQuote": "（逐條重開，見 round12 md）",
-      "verdict": "incorrect",
-      "notes": "新增各條都打得開。要改：北海道新聞銀貓那條標題寫成「うちの郷土料理」，那是農水省的欄目名，原文是「＜マチのこだわり味自慢＞新子焼き…焼き鳥専門ぎんねこ」；4travel 那條只給了銀貓一家的網址，卻標成四家；Hot Pepper 只給了大雪地一家。要補：「焼鳥 らんまん｜新子焼きの会」（爛漫味道那句又用到了）；4travel 大黑屋、天金、大雪地三頁；Hot Pepper 銀貓、大黑屋兩頁（天金四条那一頁研究紀錄沒留網址，請研究者補）。"
+      "verdict": "unsupported",
+      "notes": "第12輪的標題、Hot Pepper 銀貓與大黑屋、爛漫的新子燒會頁、刪好運日本行三條都已改。還剩兩處：（1）4travel 那條仍只有銀貓一家的網址（10900170），卻標成四家；（2）天金四条放的是 Hot Pepper 店家首頁 strJ000303435，評論頁其實存在：https://www.hotpepper.jp/strJ000303435/report/ （12-03 打得開，2026/09、2026/07 兩則都在）。"
     },
     {
-      "claimId": "C118",
-      "articleExcerpt": "seoDescription：旭川拉麵有6家各有不同的湯，新子燒是日本文化廳認定的百年美食，成吉思汗從大黑屋的厚切羊排到一個人的羔羊肉方案。",
+      "claimId": "C112",
+      "articleExcerpt": "seoDescription（沒變）",
       "sourceUrl": "https://www.mapple.net/article/43037/",
       "sourceTitle": "旭川ラーメンおすすめの8店 - まっぷるウェブ",
       "sourceQuote": "（各家湯頭與文化廳認定，見前面各條）",
@@ -1068,8 +1014,8 @@
       "notes": ""
     },
     {
-      "claimId": "C119",
-      "articleExcerpt": "excerpt：旭川拉麵從焦香豬油的蜂屋到清湯鹽味的菅原，新子燒有4家各自的烤法，成吉思汗烤羊肉可以選大黑屋、大雪地啤酒館或七輪屋，還有據說發源於旭川、切得薄又Q彈的鹽味豬內臟與站著吃的炸魷魚腳丼。",
+      "claimId": "C113",
+      "articleExcerpt": "excerpt（沒變）",
       "sourceUrl": "https://enfood.jp/sugawara/",
       "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
       "sourceQuote": "透き通ったスープ（s_14：焦がしラード；七輪屋：ペラペラなのにプリプリ）",
@@ -1078,9 +1024,9 @@
     }
   ],
   "summary": {
-    "verified": 110,
-    "incorrect": 1,
-    "unsupported": 8,
+    "verified": 111,
+    "incorrect": 0,
+    "unsupported": 2,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
