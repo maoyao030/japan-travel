@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-food",
-  "articleSha256": "224686eb1e66855b8356d29018e47e5bc46d6beedc685181b507eaa15f631cb8",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第13輪複查，比對 food-r12..HEAD）2026-12-03",
+  "articleSha256": "ba55443122f542250f764637a6f2f22cc98047ded3e5c2246dbd34ca9b4772d8",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；第14輪確認，比對 food-r13..HEAD）2026-12-03",
   "checkedAt": "2026-12-03",
   "claims": [
     {
@@ -133,12 +133,12 @@
     },
     {
       "claimId": "C15",
-      "articleExcerpt": "蜂屋五條創業店的醬油拉麵（しょうゆラーメン）湯面蓋著整層焦香豬油，吃到最後都燙口，店裡飄的豬油香，Furarito官網說對旭川市民來說就是「故鄉的味道」。Mapple寫湯頭有個性但口味溫和，會一口接一口，等麵的時候還可以看師傅像跳舞一樣甩麵",
+      "articleExcerpt": "蜂屋五條創業店的醬油拉麵（しょうゆラーメン）湯面蓋著整層焦香豬油，吃到最後都燙口，湯頭有個性但口味溫和，會一口接一口，這是Mapple的形容。店裡飄的豬油香對旭川市民來說就是「故鄉的味道」，等麵的時候還可以看師傅像跳舞一樣甩麵，這是Furarito官網的說法。",
       "sourceUrl": "https://www.mapple.net/article/46163/",
       "sourceTitle": "【旭川グルメ】美食タウンで食べたいソウルフード！ - まっぷるウェブ",
       "sourceQuote": "豚骨や魚介をじっくり煮込んだスープは独特ながらも、やさしい味わいで何度でも口に運びたくなる。／表面が焦がしラードで覆われているので、最後までアツアツ（Furarito s_14：お待ちいただく間は踊るような独特な湯切りをお楽しみに）",
-      "verdict": "unsupported",
-      "notes": "出處對調了：「湯面整層焦香豬油、吃到最後都燙口」是 Mapple 寫的（表面が焦がしラードで覆われているので、最後までアツアツ），現在放在句首沒標出處，接著寫「Furarito官網說」；「等麵的時候看師傅甩麵」是 Furarito 官網寫的（お待ちいただく間は踊るような独特な湯切り），現在接在「Mapple寫」那句後面。"
+      "verdict": "verified",
+      "notes": "第13輪 C15 已解決：Mapple（表面が焦がしラードで覆われているので、最後までアツアツ／独特ながらも、やさしい味わいで何度でも口に運びたくなる）與 Furarito（ふるさとのにおい／踊るような独特な湯切り）各自標在句尾，出處對。"
     },
     {
       "claimId": "C16",
@@ -1001,8 +1001,8 @@
       "sourceUrl": "https://4travel.jp/dm_shisetsu/10900170",
       "sourceTitle": "焼鳥専門 ぎんねこ クチコミ｜フォートラベル（瀏覽器抽查）",
       "sourceQuote": "（逐條重開，見 round12 md）",
-      "verdict": "unsupported",
-      "notes": "第12輪的標題、Hot Pepper 銀貓與大黑屋、爛漫的新子燒會頁、刪好運日本行三條都已改。還剩兩處：（1）4travel 那條仍只有銀貓一家的網址（10900170），卻標成四家；（2）天金四条放的是 Hot Pepper 店家首頁 strJ000303435，評論頁其實存在：https://www.hotpepper.jp/strJ000303435/report/ （12-03 打得開，2026/09、2026/07 兩則都在）。"
+      "verdict": "verified",
+      "notes": "第13輪 C111 已解決：4travel 改成四條，各自連到銀貓 10900170、大黑屋 10918319、天金 10200845、大雪地 10209950（研究紀錄與 F1095、F1099、F1091、F1100 的網址一致）；天金 Hot Pepper 改成評論頁 strJ000303435/report/（12-03 打得開）。"
     },
     {
       "claimId": "C112",
@@ -1024,9 +1024,9 @@
     }
   ],
   "summary": {
-    "verified": 111,
+    "verified": 113,
     "incorrect": 0,
-    "unsupported": 2,
+    "unsupported": 0,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
