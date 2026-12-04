@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-jingisukan",
-  "articleSha256": "01dc21f4f2fb01aabcb11d3b4363f894fa60579038fcf07f591b56463b252721",
-  "checker": "事實查核 agent（Opus 5.5；不是作者、不是潤稿者；2026-12-04 逐條重開來源，JavaScript 頁用 Playwright 讀，訂位頁只看說明、沒輸入）",
+  "articleSha256": "ff941846f26313c2394555f2915245030e8644f39d1a13086b7e1b5234a4f718",
+  "checker": "事實查核 agent（Opus 5.5；不是作者、不是潤稿者）第 2 輪複查：上輪 7 處與作者修改第 1 輪改過的句子逐句重對來源",
   "checkedAt": "2026-12-04",
   "claims": [
     {
@@ -16,12 +16,12 @@
     },
     {
       "claimId": "C2",
-      "articleExcerpt": "市中心有很多成吉思汗烤羊肉店，用炭火或特製醬汁烤柔軟多汁的羔羊肉和在地蔬菜",
+      "articleExcerpt": "市中心有很多成吉思汗烤羊肉店，吃得到柔軟多汁的羔羊肉和在地蔬菜，用炭火烤，配特製醬汁吃",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ（日本語）",
       "sourceQuote": "旭川の中心部は、成吉思汗の味わえるお店も豊富。柔らかくジューシーなラム肉や地元の野菜を炭火やこだわりの特製ダレで味わえます。",
       "verdict": "verified",
-      "notes": ""
+      "notes": "原文「炭火や特製ダレで」是並列舉例；正文把兩者都寫出來，是概括市中心的店，強度可以接受。若要更貼原文可寫「用炭火烤、配特製醬汁」前加「多半」（選做）。"
     },
     {
       "claimId": "C3",
@@ -61,105 +61,96 @@
     },
     {
       "claimId": "C7",
-      "articleExcerpt": "旭川這家成吉思汗大黑屋旭川五丁目店（旭川成吉思汗 大黒屋 旭川五丁目店）的招牌是厚切、柔軟的羔羊肉，沾祕傳醬汁吃",
+      "articleExcerpt": "旭川這家成吉思汗大黑屋旭川五丁目店（旭川成吉思汗 大黒屋 旭川五丁目店）的招牌，是沒冷凍過的厚切羔羊肉（生ラム），肉質柔軟，沾祕傳醬汁吃",
       "sourceUrl": "https://daikoku-jgs.com/",
       "sourceTitle": "【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
-      "sourceQuote": "創業当時からのこだわりである肉厚で柔らかいラムは、秘伝のタレにつけるとまさに極上の一品。",
+      "sourceQuote": "創業当時からのこだわりである肉厚で柔らかいラムは、秘伝のタレにつけるとまさに極上の一品。（歴史：こだわりの生ラムは、肉質も柔らかくジューシー）",
       "verdict": "verified",
-      "notes": "店名與官網旭川店頁一致。"
+      "notes": "「厚切羔羊肉」是店家整體的肉（肉厚で柔らかいラム），和 Instagram 的「厚切りチョップ」（厚切羊排，一道菜）是兩件事，正文分開寫是對的。"
     },
     {
       "claimId": "C8",
-      "articleExcerpt": "不過它只接開店那一場的預約，每個月下旬才開放下個月，其他時段只能到店裡現場等候",
+      "articleExcerpt": "不過它只接開店那一場的預約，每個月下旬才開放下個月，其他時段大多只能到店裡現場等候",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
-      "sourceQuote": "当月下旬に翌月の予約が可能となります／ご予約は、混雑を避けるためオープン時間のみ／6名様以上のお客様や宴会ご希望のお客様は、オープン以外のお時間でもご予約をお受けできる場合がございますので、お電話にてお問い合わせください。",
-      "verdict": "unsupported",
-      "notes": "前兩件對。「其他時段只能到店裡現場等候」說死了：6人以上或宴會可以打電話問開店以外的時段（正文第5步自己也寫了）。最小改法：改成「其他時段大多只能到店裡現場等候」，或句尾補「（6人以上可以打電話問）」。"
+      "sourceQuote": "当月下旬に翌月の予約が可能となります／ご予約は、混雑を避けるためオープン時間のみ／6名様以上のお客様や宴会ご希望のお客様は、オープン以外のお時間でもご予約をお受けできる場合がございます",
+      "verdict": "verified",
+      "notes": "上輪 C8 已解決（加「大多」）。"
     },
     {
       "claimId": "C9",
-      "articleExcerpt": "大雪地啤酒館和羊菜亭在日本的餐廳預約網站Hot Pepper上到當天還能網路訂位，所以臨時決定要吃的話，可以先看這兩家",
+      "articleExcerpt": "當天才決定要吃的話，大雪地啤酒館（7、8月只接電話）和羊菜亭在日本的餐廳預約網站Hot Pepper上，到當天都還能網路訂位",
       "sourceUrl": "https://ji-beer.com/jibeerkan/",
       "sourceTitle": "レストラン｜大雪地ビール",
-      "sourceQuote": "※7月・8月のご予約は電話対応のみとさせていただきます。（Hot Pepper：即予約 来店日の当日19時まで受付）",
-      "verdict": "incorrect",
-      "notes": "大雪地啤酒館官網寫7、8月只接電話訂位，正文（這句、選擇表「訂位」欄、啤酒館那節「晚餐分…兩場，可以在Hot Pepper網路訂位」與基本資訊欄「訂位」列）都沒寫這個季節條件。最小改法：這句改成「大雪地啤酒館（7、8月只接電話）和羊菜亭…」，其餘三處各補「7、8月只接電話訂位」。羊菜亭部分正確。"
+      "sourceQuote": "※7月・8月のご予約は電話対応のみとさせていただきます。（Hot Pepper 大雪地：即予約 来店日の当日19時まで受付／羊菜亭：即予約 来店日の当日22時まで受付）",
+      "verdict": "verified",
+      "notes": "上輪 C9 已解決：四處都補了7、8月只接電話。"
     },
     {
       "claimId": "C10",
-      "articleExcerpt": "| 成吉思汗大黑屋旭川五丁目店 | 厚切羊排，還有一次吃4種肉的大黑套餐 | 旭川站走路約11分鐘 | 依月份不同，14:00到17:00，12月是17:00 | 12/31～1/2 | 網路預約或電話，只接開店那一場 |",
+      "articleExcerpt": "| 成吉思汗大黑屋旭川五丁目店 | 沒冷凍過的厚切羔羊肉，沾祕傳醬汁或原創的大黑香料粉 | 旭川站走路約11分鐘 | 開店時間依月份在14:00到17:00之間，12月是17:00 | 12/31～1/2 | 網路或電話，只能訂開店那一場 |",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
-      "sourceQuote": "道順 徒歩11分／営業時間 全日 17:00～23:30／年末年始休業期間 12月31日～1月2日／電話で予約する：0166-24-2424（Instagram：GW期間中は全日14:00オープン／\"当店自慢\"の厚切りチョップ／当店イチオシの大黒セット…4種類のお肉が一度に楽しめる）",
+      "sourceQuote": "道順 徒歩11分／全日 17:00～23:30／年末年始休業期間 12月31日～1月2日（Instagram 2024-08-10：肉厚で柔らかいジンギスカンは 秘伝のたれやオリジナルスパイスにつけると…；GW 14:00オープン）",
       "verdict": "verified",
-      "notes": "Instagram 個人頁 2026-12-04 寫「12月 17:00〜／1月4から11日 14:30〜」，仍在14:00～17:00範圍內。"
+      "notes": ""
     },
     {
       "claimId": "C11",
-      "articleExcerpt": "| 大雪地啤酒館 | 紅磚倉庫裡配自釀啤酒，有一人份方案 | 旭川站走路約5分鐘 | 晚餐17:00～22:00，午餐11:30～14:00 | 週日（7～8月除外）、12/31、1/1 |",
-      "sourceUrl": "https://ji-beer.com/restaurant/access/",
-      "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
-      "sourceQuote": "11：30～14：00 ランチタイム 17：00～22：00 ディナータイム／「毎週日曜日」を休館日／※年末年始は12/31と1/1が休館日（Hot Pepper：日曜日（7月8月は日曜日も営業）；jibeerkan：旭川駅から徒歩5分、明治〜大正時代に建てられたレンガ造りの倉庫）",
+      "articleExcerpt": "| 大雪地啤酒館 | 紅磚倉庫裡配自釀啤酒 | 旭川站走路約5分鐘 | 午餐11:30～14:00、晚餐17:00～22:00，兩餐都有成吉思汗 | 週日（7～8月除外）、12/31、1/1 | 晚餐可網路訂位，分兩場；7、8月只接電話訂位 |",
+      "sourceUrl": "https://ji-beer.com/restaurant/lunch/",
+      "sourceTitle": "大雪地ビール館｜ランチメニュー",
+      "sourceQuote": "LUNCH TIME（11:30～14:00）…ジンギスカン ★生ラムジンギスカンセット（肩ロース100ｇ…）（ディナー：DINNER TIME（17:00～22:00）…生ラムジンギスカンプラン；jibeerkan：※7月・8月のご予約は電話対応のみ）",
       "verdict": "verified",
-      "notes": "訂位欄見 C9。"
+      "notes": "「兩餐都有成吉思汗」午餐、晚餐菜單都有。"
     },
     {
       "claimId": "C12",
-      "articleExcerpt": "| 炭火燒肉七輪屋 | 北海道產薩福克羊，檸檬鹽吃法 | 旭川站走路約11分鐘，在燒鳥小巷5・7小路Furarito裡 | 17:00～23:00 | 週二，另有不定休 | 接宴會預約，電話0166-22-4682 |",
-      "sourceUrl": "http://www.shichirinya.info/menu.html",
-      "sourceTitle": "【公式】炭火焼肉ほるもん七輪屋＜メニュー",
-      "sourceQuote": "季節限定 北海道産 サフォーク生ラム （レモン塩・タレ）（Furarito：※季節限定（6〜12月））",
-      "verdict": "unsupported",
-      "notes": "北海道產薩福克羊只在6～12月，選擇表這格、「訂不到大黑屋」那節開頭「想吃北海道產的薩福克羊，炭火燒肉七輪屋有」與 publication.json 摘要「吃北海道產薩福克羊的七輪屋」都沒帶季節，1～5月去的讀者會撲空。最小改法：三處各補「（6～12月）」。時間、公休、電話、走路11分鐘（furari-to.net/access.html「JR旭川駅より徒歩約11分」）都對。"
+      "articleExcerpt": "| 炭火燒肉七輪屋 | 整頭買進的北海道產薩福克羊（6～12月），配檸檬鹽吃 | …17:00～23:00 | 週二，另有不定休 | 接宴會預約，電話0166-22-4682 |",
+      "sourceUrl": "https://furari-to.net/shop/s_08.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
+      "sourceQuote": "サフォーク（生ラム）（レモン塩・タレ）※季節限定（6〜12月）（官網：北海道産のサフォークを『一頭買い！』／おすすめメニューは「生ラムレモン塩」）",
+      "verdict": "verified",
+      "notes": "上輪 C12 已解決（選擇表、H2 第一段、excerpt 三處都補了6～12月）。「配檸檬鹽吃」：薩福克可選檸檬鹽或醬汁，店家推薦檸檬鹽，特色欄這樣寫可以。"
     },
     {
       "claimId": "C13",
-      "articleExcerpt": "| 羊菜亭 | 三種羊肉一次吃，還有成吉思汗涮涮鍋 | 旭川站走路約10分鐘 | 16:00～23:00 | 出發前打電話0166-73-8073確認 | 網路即時訂位到當天22點 |",
+      "articleExcerpt": "| 羊菜亭 | 除了烤，還有成吉思汗涮涮鍋 | 旭川站走路約10分鐘 | 16:00～23:00 | 出發前打電話0166-73-8073確認 | 網路即時訂位到當天22點 |",
       "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
       "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "アクセス 旭川駅から徒歩10分／月～日、祝日、祝前日: 16:00～23:00／定休日 なし／即予約 来店日の当日22時まで受付／ラム肩肉3種食べ比べセット",
+      "sourceQuote": "アクセス 旭川駅から徒歩10分／16:00～23:00／即予約 来店日の当日22時まで受付 ※曜日、コースによって締切が異なる場合があります／旭川新名物♪成吉思汗(ラム)しゃぶしゃぶ",
       "verdict": "verified",
-      "notes": "公休：Hot Pepper「なし」、官方手冊（2026年4月版）列週三，兩處衝突；Hot Pepper 1月日曆的週三（1/6、1/13）都可訂。正文不寫哪天、改成打電話確認，是保守寫法，可以。電話見觀光協會會員頁。"
+      "notes": "公休兩來源衝突，寫打電話確認可以。"
     },
     {
       "claimId": "C14",
-      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店的招牌是厚切羊排，想多吃幾種的話，主打的大黑套餐一次吃得到4種肉",
-      "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/",
+      "articleExcerpt": "## 成吉思汗大黑屋旭川五丁目店｜厚切羔羊肉，沾祕傳醬汁或原創香料粉",
+      "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/p/C-eFLjhBr-W/",
       "sourceTitle": "旭川成吉思汗　大黒屋　旭川本店(@daikokuya_asahikawa)",
-      "sourceQuote": "\"当店自慢\"の厚切りチョップです！（reel DVYi1NXkszb）／当店イチオシの大黒セットです！4種類のお肉が一度に楽しめるお得なセット（reel DXMaUoyjKLk）",
+      "sourceQuote": "創業当時からのこだわりの肉厚で柔らかいジンギスカンは 秘伝のたれやオリジナルスパイスにつけると",
       "verdict": "verified",
-      "notes": "沒登入讀公開貼文。"
+      "notes": "2026-12-04 重開貼文確認。"
     },
     {
       "claimId": "C15",
-      "articleExcerpt": "店開在旭川市4條通5丁目，從旭川站走路約11分鐘",
-      "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
-      "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
-      "sourceQuote": "住所 北海道 旭川市4条通5丁目1425番地（3・4仲通）／最寄り駅 旭川駅／道順 徒歩11分",
+      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店用的是沒冷凍過的羔羊肉，切得厚、肉質軟嫩，放在炭火燒熱的鍋子上烤",
+      "sourceUrl": "https://daikoku-jgs.com/free/history",
+      "sourceTitle": "大黒屋の歴史｜成吉思汗大黒屋（画像 220627165342）",
+      "sourceQuote": "こだわりの生ラムは、肉質も柔らかくジューシー。炭火で熱したジンギスカン鍋で焼くと…（首頁：肉厚で柔らかいラム）",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C16",
-      "articleExcerpt": "羊肉用的是沒有冷凍過的生羔羊，肉厚又軟嫩，放在炭火燒熱的鍋子上烤",
-      "sourceUrl": "https://daikoku-jgs.com/free/history",
-      "sourceTitle": "大黒屋の歴史｜成吉思汗大黒屋（画像 220627165342）",
-      "sourceQuote": "こだわりの生ラムは、肉質も柔らかくジューシー。炭火で熱したジンギスカン鍋で焼くと…",
-      "verdict": "verified",
-      "notes": "「生ラム」即未冷凍的羔羊；「肉厚」見官網首頁「肉厚で柔らかいラム」。"
-    },
-    {
-      "claimId": "C17",
       "articleExcerpt": "因為炭燒起來幾乎不出水分，肉烤出來外面脆、裡面多汁，流出來的肉汁和油再讓洋蔥這些蔬菜跟著入味",
       "sourceUrl": "https://daikoku-jgs.com/free/company",
       "sourceTitle": "会社概要｜成吉思汗大黒屋（画像 260317121505 / 260317121436）",
-      "sourceQuote": "炭は燃えても水分があまり出ないため、外側がパリッとして中がジューシーに焼き上がります。（歴史：旨みと脂が溢れ出し玉ねぎなどの野菜とも相性抜群）",
+      "sourceQuote": "炭は燃えても水分があまり出ないため、外側がパリッとして中がジューシーに焼き上がります。（農水省：肉からでる肉汁が、縁で焼く野菜に味をつける）",
       "verdict": "verified",
-      "notes": "大黑屋原文是「和洋蔥等蔬菜很搭」，「讓蔬菜入味」的機制由農水省（F1413）支持；建議句尾補標 [F1413]，不改字也可以。"
+      "notes": "已補標 F1413。"
     },
     {
-      "claimId": "C18",
+      "claimId": "C17",
       "articleExcerpt": "烤好的肉可以沾祕傳醬汁，醬汁是醬油加水果調的，甜度壓低",
       "sourceUrl": "https://www.mapple.net/article/43069/",
       "sourceTitle": "成吉思汗 大黒屋 5丁目店｜まっぷる",
@@ -168,35 +159,17 @@
       "notes": "媒體來源（まっぷる兩篇），口味描述，可接受。"
     },
     {
-      "claimId": "C19",
-      "articleExcerpt": "也可以沾店裡原創、以鹽胡椒為底的大黑香料粉（大黒スパイス），吃起來和醬汁是另一種味道，吃得到香氣與風味",
+      "claimId": "C18",
+      "articleExcerpt": "也可以沾店裡原創、以鹽胡椒為底的大黑香料粉（大黒スパイス），吃起來和醬汁是另一種味道",
       "sourceUrl": "https://daikoku-jgs.com/free/company",
       "sourceTitle": "会社概要｜成吉思汗大黒屋（画像 260317121505 / 260317121436）",
-      "sourceQuote": "大黒スパイス 当店オリジナルの塩コショーベースのスパイス!!タレとはまた一味違って、香りや風味も楽しめる人気のスパイスです。",
+      "sourceQuote": "大黒スパイス 当店オリジナルの塩コショーベースのスパイス!!タレとはまた一味違って",
       "verdict": "verified",
-      "notes": "同一格照片裡的罐子標「大黒屋 オリジナルスパイス」，所以「大黒スパイス」「大黒屋スパイス」「オリジナルスパイス」是同一種；正文寫法沒有超出。"
+      "notes": "罐子標「大黒屋 オリジナルスパイス」，和 H2 的「原創香料粉」是同一種。"
     },
     {
-      "claimId": "C20",
-      "articleExcerpt": "烤的時候先把鍋子燒到很燙，用羊油抹過鍋面，冒出濃煙就是可以下肉的溫度，再把蔬菜擺在周圍",
-      "sourceUrl": "https://daikoku-jgs.com/free/howto",
-      "sourceTitle": "美味しい焼き方｜成吉思汗大黒屋（画像 220627164940 / 220627164946）",
-      "sourceQuote": "①お鍋はアッツアツに ②こだわりの羊脂で脂引き 濃い煙が出たら適温 ③彩り野菜で準備万端",
-      "verdict": "verified",
-      "notes": "原文「適温」，接著擺蔬菜再放肉，「可以下肉的溫度」意思一致。"
-    },
-    {
-      "claimId": "C21",
-      "articleExcerpt": "肉放上去就別動，先烤約七成，等邊緣變白、肉鼓起來再翻面，翻過來再烤剩下的三成左右",
-      "sourceUrl": "https://daikoku-jgs.com/free/howto",
-      "sourceTitle": "美味しい焼き方｜成吉思汗大黒屋（画像 220627164940 / 220627164946）",
-      "sourceQuote": "④お肉をお鍋に優しく乗せて触らないでジーッと我慢 ★ここで約7割焼く ⑤縁が白くお肉がプクッとでひっくり返す…★ここで約3割焼く",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C22",
-      "articleExcerpt": "沾什麼也看部位，薄切肩肉沾醬汁最下飯，丁骨羊排和羊菲力則是沾大黑香料粉",
+      "claimId": "C19",
+      "articleExcerpt": "沾什麼要看部位，薄切肩肉沾醬汁最下飯，丁骨羊排和羊菲力則是沾大黑香料粉",
       "sourceUrl": "https://daikoku-jgs.com/free/howto",
       "sourceTitle": "美味しい焼き方｜成吉思汗大黒屋（画像 220627164940 / 220627164946）",
       "sourceQuote": "T-BONEステーキ おすすめの食べ方：大黒屋スパイス／羊のヒレ肉 おすすめの食べ方：大黒屋スパイス／薄切りショルダー おすすめの食べ方：成吉思汗のタレ…一番ご飯に合うお肉です。",
@@ -204,16 +177,25 @@
       "notes": "大黒屋スパイス＝大黑香料粉，見 C19。"
     },
     {
-      "claimId": "C23",
-      "articleExcerpt": "羊菲力切成骰子形，要六面都烤出烤痕，趁中間還是半生的時候吃最好",
+      "claimId": "C20",
+      "articleExcerpt": "烤的時候，肉放上鍋就別動，等邊緣變白、肉鼓起來再翻面",
       "sourceUrl": "https://daikoku-jgs.com/free/howto",
       "sourceTitle": "美味しい焼き方｜成吉思汗大黒屋（画像 220627164940 / 220627164946）",
-      "sourceQuote": "サイコロの形になっているヒレをコロコロと6面焼いてください。写真の様な焼き目がつくように焼きます。中がレアの状態が最高の食べ頃です。",
+      "sourceQuote": "④お肉をお鍋に優しく乗せて触らないでジーッと我慢 ⑤縁が白くお肉がプクッとでひっくり返す",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C24",
+      "claimId": "C21",
+      "articleExcerpt": "店家最自豪的一道是厚切羊排（厚切りチョップ），想多吃幾種的話，主打的大黑套餐一次吃得到4種肉",
+      "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/reel/DVYi1NXkszb/",
+      "sourceTitle": "旭川成吉思汗　大黒屋　旭川本店(@daikokuya_asahikawa)",
+      "sourceQuote": "\"当店自慢\"の厚切りチョップです！（reel DXMaUoyjKLk：当店イチオシの大黒セットです！4種類のお肉が一度に楽しめる）",
+      "verdict": "verified",
+      "notes": "「當店自慢」譯成「最自豪的一道」可以；チョップ就是帶骨羊排。和招牌「厚切羔羊肉」是兩件事。"
+    },
+    {
+      "claimId": "C22",
       "articleExcerpt": "吃到最後，還可以點成吉思汗鍋炒飯收尾，就在烤盤邊緣用積在那裡的肉油和蔬菜湯汁炒",
       "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/reel/DWL0ICCkYRD/",
       "sourceTitle": "旭川成吉思汗　大黒屋　旭川本店(@daikokuya_asahikawa)",
@@ -222,16 +204,16 @@
       "notes": ""
     },
     {
-      "claimId": "C25",
-      "articleExcerpt": "另外店裡有吧檯，一個人也歡迎",
-      "sourceUrl": "https://www.hotpepper.jp/strJ000768835/",
-      "sourceTitle": "成吉思汗 大黒屋 ジンギスカン 5丁目支店｜ホットペッパーグルメ",
-      "sourceQuote": "カウンター あり ：お一人様も大歓迎♪（官網首頁：個室及びカウンターで…お一人様など）",
+      "claimId": "C23",
+      "articleExcerpt": "店開在旭川市4條通5丁目，從旭川站走路約11分鐘，有吧檯，一個人去也歡迎",
+      "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
+      "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
+      "sourceQuote": "住所 北海道 旭川市4条通5丁目1425番地（3・4仲通）／道順 徒歩11分（Hot Pepper：カウンター あり ：お一人様も大歓迎♪）",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C26",
+      "claimId": "C24",
       "articleExcerpt": "- 最受好評的是羊肉沒有羶味[R5]。",
       "sourceUrl": "https://4travel.jp/dm_shisetsu/10918319",
       "sourceTitle": "成吉思汗 大黒屋 五丁目店 クチコミ｜フォートラベル",
@@ -240,7 +222,43 @@
       "notes": "反面說法（普通、醬汁偏酸）研究紀錄有記，正文用「最受好評」沒寫成全部好評，可以。Hot Pepper 第2頁（2026/03那則）分頁要 JavaScript，沒重開，不影響門檻。"
     },
     {
+      "claimId": "C25",
+      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店的開店時間依月份不同，網路訂位能選的時段也跟著變。下表是2026年的開店時間，加上2027年1月上旬；表上沒有的月份，訂位前先打電話0166-24-2424問",
+      "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
+      "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
+      "sourceQuote": "オープン時間の関係で9月、10月、11月で予約時間が変更になっております。（Instagram 個人頁：12月 17:00〜 1月4から11日 14:30〜）",
+      "verdict": "verified",
+      "notes": "選做：1月11日算中旬，「2027年1月上旬」可改「2027年1月4日到11日」，不改也不算錯到讀者。"
+    },
+    {
+      "claimId": "C26",
+      "articleExcerpt": "| 黃金週4月29日～5月6日（2026年） | 14:00 |／| 7月1日～8月31日（2026年） | 14:30 |",
+      "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/reel/DXqkLQIG_GR/",
+      "sourceTitle": "旭川成吉思汗　大黒屋　旭川本店(@daikokuya_asahikawa)",
+      "sourceQuote": "GW期間中は全日14:00オープンとなってます！(4/29～5/6)（reel Dabhg7zy660：7月1日〜8月31日まで旭川本店 OPEN14:30営業）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
       "claimId": "C27",
+      "articleExcerpt": "| 9月 | 15:00 |／| 10月 | 16:00 |／| 11月、12月 | 17:00 |",
+      "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
+      "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
+      "sourceQuote": "9月のご予約は【15:00のみ】…10月のご予約は【16:00のみ】…11月のご予約は【17:00のみ】（Instagram 個人頁：12月 17:00〜）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C28",
+      "articleExcerpt": "| 2027年1月4日～11日 | 14:30 |",
+      "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/",
+      "sourceTitle": "旭川成吉思汗　大黒屋　旭川本店(@daikokuya_asahikawa)",
+      "sourceQuote": "🌟【営業時間】12月 17:00〜 1月4から11日 14:30〜",
+      "verdict": "verified",
+      "notes": "個人頁沒寫年份，2026-12-04 掛著的是這個冬天的時間，即2027年。未登入只讀得到前幾行。"
+    },
+    {
+      "claimId": "C29",
       "articleExcerpt": "1. 先看日期：預約每個月下旬才開放下個月，所以1月的位子要等到12月下旬才訂得到",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
@@ -249,7 +267,7 @@
       "notes": "訂位頁只看「お願い」說明，沒選人數日期、沒輸入。"
     },
     {
-      "claimId": "C28",
+      "claimId": "C30",
       "articleExcerpt": "2. 到大黑屋官網的旭川店頁面，點預約入口進到網路訂位頁，網路訂位24小時都能訂；不想用網路的話，也可以直接打電話0166-24-2424訂位",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
@@ -258,7 +276,7 @@
       "notes": ""
     },
     {
-      "claimId": "C29",
+      "claimId": "C31",
       "articleExcerpt": "3. 進到訂位頁先確認上面寫的是旭川店，因為大黑屋在日本各地和台灣都有分店，訂位頁一開始就會提醒別訂錯店",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
@@ -267,8 +285,8 @@
       "notes": ""
     },
     {
-      "claimId": "C30",
-      "articleExcerpt": "4. 時段只能選開店那一場，因為店家為了避免擁擠，只接開店時間的預約",
+      "claimId": "C32",
+      "articleExcerpt": "4. 時段只能選上表那個月的開店時間，因為店家為了避免擁擠，只接開店那一場的預約",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
       "sourceQuote": "※ご予約は、混雑を避けるためオープン時間のみとなっておりますのでご了承ください。",
@@ -276,7 +294,7 @@
       "notes": ""
     },
     {
-      "claimId": "C31",
+      "claimId": "C33",
       "articleExcerpt": "5. 選人數和日期的時候，如果選項裡沒有預定的人數，就直接打電話給店；6人以上想訂開店以外的時段，也可以打電話問，店家有可能受理",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
@@ -285,7 +303,7 @@
       "notes": "潤稿後的寫法對：6人以上（原文另有「或想辦宴會」，沒寫不算錯）。「有可能受理」對應「お受けできる場合がございます」。"
     },
     {
-      "claimId": "C32",
+      "claimId": "C34",
       "articleExcerpt": "6. 訂好之後不能指定座位，當天也不能改人數，要改期或取消得打電話",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
@@ -294,7 +312,7 @@
       "notes": ""
     },
     {
-      "claimId": "C33",
+      "claimId": "C35",
       "articleExcerpt": "7. 當天要全員到齊才會帶位，超過預約時間沒到的話，位子會被取消、改帶現場等候的客人。沒聯絡也沒到的人，之後可能就不能再訂了",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
@@ -303,40 +321,22 @@
       "notes": "七步的順序與條件都對得上原文。"
     },
     {
-      "claimId": "C34",
-      "articleExcerpt": "| 9月 | 15:00 |／| 10月 | 16:00 |／| 11月、12月 | 17:00 |（表前：開店時間依月份不同，能訂的那一場也就跟著變；下表以外的月份，訂位前先打電話問）",
-      "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
-      "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
-      "sourceQuote": "オープン時間の関係で9月、10月、11月で予約時間が変更になっております。9月のご予約は【15:00のみ】…10月のご予約は【16:00のみ】…11月のご予約は【17:00のみ】（Instagram 個人頁：12月 17:00〜／官網：全日 17:00～23:30）",
-      "verdict": "verified",
-      "notes": "訂位頁沒標年份，2026-10-26 與 2026-12-04 看到同一段，是2026年秋季的公告；和2026年的黃金週、7～8月兩列同一年，可以放同一張表。建議表前那句寫明「以下是2026年的開店時間」。另外 Instagram 個人頁現在寫「1月4から11日 14:30〜」，可以加一列（選做）。"
-    },
-    {
-      "claimId": "C35",
-      "articleExcerpt": "| 7月1日～8月31日（2026年） | 14:30 |／| 黃金週4月29日～5月6日（2026年） | 14:00 |",
-      "sourceUrl": "https://www.instagram.com/daikokuya_asahikawa/reel/Dabhg7zy660/",
-      "sourceTitle": "旭川成吉思汗　大黒屋　旭川本店(@daikokuya_asahikawa)",
-      "sourceQuote": "7月1日〜8月31日まで旭川本店 OPEN14:30営業になります！（reel DXqkLQIG_GR：GW期間中は全日14:00オープンとなってます！(4/29～5/6)）",
-      "verdict": "verified",
-      "notes": "兩則貼文分別在約21週前、31週前，即2026年。"
-    },
-    {
       "claimId": "C36",
-      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店沒訂到位，還是可以直接到店裡現場等候，一個人的話可以坐吧檯",
+      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店沒訂到位，還是可以直接到店裡現場等候。訂位的客人過了預約時間沒到，位子會優先讓給現場等候的客人，所以排著等也有機會提早進去",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
-      "sourceQuote": "お待ちいただいているお客様を優先的にご案内（Hot Pepper：カウンター あり ：お一人様も大歓迎♪）",
+      "sourceQuote": "※ご予約時間を過ぎた際には、お待ちいただいているお客様を優先的にご案内する為キャンセルとさせていただきます。",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C37",
-      "articleExcerpt": "而且訂位的客人過了預約時間沒到，位子就會取消、優先帶現場等候的客人，所以排著等的人也可能因此先進去",
-      "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
-      "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
-      "sourceQuote": "※ご予約時間を過ぎた際には、お待ちいただいているお客様を優先的にご案内する為キャンセルとさせていただきます。",
+      "articleExcerpt": "不想等的話，從旭川站走路5到11分鐘的範圍裡，還有大雪地啤酒館、炭火燒肉七輪屋和羊菜亭吃得到成吉思汗",
+      "sourceUrl": "https://ji-beer.com/jibeerkan/",
+      "sourceTitle": "レストラン｜大雪地ビール",
+      "sourceQuote": "旭川駅から徒歩5分（Furarito access：JR旭川駅より徒歩約11分／羊菜亭 Hot Pepper：旭川駅から徒歩10分）",
       "verdict": "verified",
-      "notes": "「也可能因此先進去」是原文的直接結果，強度用「可能」合適。"
+      "notes": ""
     },
     {
       "claimId": "C38",
@@ -376,7 +376,7 @@
     },
     {
       "claimId": "C42",
-      "articleExcerpt": "各店的訂位規則也不同，像函館五稜郭店整天都可以預約，旭川店卻只接開店那一場",
+      "articleExcerpt": "各店的訂位規則也不一樣，像函館五稜郭店就是整天都可以預約",
       "sourceUrl": "https://daikoku-jgs.com/free/hakodate",
       "sourceTitle": "▶函館五稜郭店｜成吉思汗　大黒屋",
       "sourceQuote": "函館五稜郭店は終日予約が可能です。※旭川店は開店時のみ",
@@ -394,21 +394,21 @@
     },
     {
       "claimId": "C44",
-      "articleExcerpt": "| 營業時間 | 17:00～23:30（最後點餐23:00，2026年12月；開店時間依月份不同） | 公休 | 12/31～1/2 |",
+      "articleExcerpt": "| 營業時間 | 17:00～23:30（最後點餐23:00，2026年12月；開店時間依月份不同） | 公休 | 12/31～1/2 | 訂位 | 網路預約24小時受理，或打電話0166-24-2424 |",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
-      "sourceQuote": "営業時間 全日　17:00～23:30（LO23:00)／年末年始休業期間 12月31日～1月2日",
+      "sourceQuote": "営業時間 全日　17:00～23:30（LO23:00)／年末年始休業期間 12月31日～1月2日／電話で予約する：0166-24-2424（トレタ：ネット予約は24時間いつでも受付中です。）",
       "verdict": "verified",
-      "notes": "Hot Pepper 寫「不定休」、14:30起，是舊資料，以官網為準。"
+      "notes": ""
     },
     {
       "claimId": "C45",
-      "articleExcerpt": "| 菜單與付款 | 日本的餐廳預約網站Hot Pepper的店家頁寫有英文與中文菜單，可以刷卡（VISA、Mastercard、AMEX、Diners、JCB） | 停車 | 沒有停車場，店對面有收費的Times停車場 |",
+      "articleExcerpt": "| 菜單與付款 | 有英文與中文菜單，可以刷卡（VISA、Mastercard、AMEX、Diners、JCB） | 停車 | 沒有停車場，店對面有收費的Times停車場 |",
       "sourceUrl": "https://www.hotpepper.jp/strJ000768835/",
       "sourceTitle": "成吉思汗 大黒屋 ジンギスカン 5丁目支店｜ホットペッパーグルメ",
       "sourceQuote": "備考 英語・中国語のメニュー表あり。／クレジットカード 利用可 ：VISA､マスター､アメックス､DINERS､JCB／駐車場 なし ：店向かいにタイムズ有 （有料）。",
       "verdict": "verified",
-      "notes": "官網也寫「駐車場なし」。"
+      "notes": "拿掉平台名：大黑屋有官網，規則「只有平台、沒有官網時要寫平台」不適用；出處在資料來源。"
     },
     {
       "claimId": "C46",
@@ -430,7 +430,7 @@
     },
     {
       "claimId": "C48",
-      "articleExcerpt": "一個人也吃得到，因為羊肉有一人份的方案，用的是沒冷凍過的生羔羊，附200克肩里肌、香腸2條、芝麻鹽飯糰和蔬菜",
+      "articleExcerpt": "晚餐菜單上有一人份的成吉思汗方案，用的是200克沒冷凍過的羔羊肩里肌，附香腸2條、芝麻鹽飯糰和蔬菜",
       "sourceUrl": "https://ji-beer.com/restaurant/dinner/",
       "sourceTitle": "大雪地ビール｜ディナーメニュー",
       "sourceQuote": "◆生ラムジンギスカンプラン（お1人様向け）生ラム肩ロース（200g）ウィンナー（2本）ごま塩おにぎり（1個）野菜盛り（1人前）",
@@ -439,51 +439,69 @@
     },
     {
       "claimId": "C49",
-      "articleExcerpt": "想一次吃兩樣的話，可以點北海道成吉思汗套餐，一盤同時有100克生羔羊肩里肌和100克鹽味豬內臟",
+      "articleExcerpt": "想一次吃兩樣的話，可以點北海道成吉思汗套餐，一盤同時有100克羔羊肩里肌和100克鹽味豬內臟",
       "sourceUrl": "https://ji-beer.com/restaurant/dinner/",
       "sourceTitle": "大雪地ビール｜ディナーメニュー",
-      "sourceQuote": "◆北海道ジンギスカンセット 生ラム肩ロース（100g）塩ホルモン（100g）野菜盛り（1人前）ごま塩おにぎり（1個）ウィンナー（2本）",
+      "sourceQuote": "◆北海道ジンギスカンセット 生ラム肩ロース（100g）塩ホルモン（100g）",
       "verdict": "verified",
-      "notes": "套餐寫「塩ホルモン」，同一頁菜單的單點是「旭川発祥 豚塩ホルモン」，寫豬可以。"
+      "notes": ""
     },
     {
       "claimId": "C50",
-      "articleExcerpt": "除了這兩種，晚餐菜單上還有羊舌、帶骨羔羊、北海道產醃漬羔羊和蝦夷鹿",
-      "sourceUrl": "https://ji-beer.com/restaurant/dinner/",
-      "sourceTitle": "大雪地ビール｜ディナーメニュー",
-      "sourceQuote": "ラムタン（50g)／骨付きラム（1本）／北海道産 味付けラム／えぞ鹿ジンギスカン（味付）",
+      "articleExcerpt": "除了這兩種，晚餐菜單上還有羊舌、帶骨羔羊、北海道產醃漬羔羊和蝦夷鹿；中午去的話，午餐也有成吉思汗套餐",
+      "sourceUrl": "https://ji-beer.com/restaurant/lunch/",
+      "sourceTitle": "大雪地ビール館｜ランチメニュー",
+      "sourceQuote": "★生ラムジンギスカンセット（肩ロース100ｇ・野菜・ライス・味噌汁・漬物）／★生ラムジンギスカンセット（肩ロース200ｇ…）（ディナー：ラムタン／骨付きラム／北海道産 味付けラム／えぞ鹿ジンギスカン）",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C51",
-      "articleExcerpt": "晚餐分17:00～19:30和19:30～22:00兩場，可以在Hot Pepper網路訂位，當天19點以前都還訂得到，只是18:30到19:00這段不接受訂位",
+      "articleExcerpt": "晚餐分17:00～19:30和19:30～22:00兩場，除了7、8月只接電話訂位，其他月份可以在Hot Pepper網路訂位，到當天19點以前都還訂得到",
       "sourceUrl": "https://www.hotpepper.jp/strJ004004001/",
       "sourceTitle": "大雪地ビール館｜ホットペッパーグルメ",
-      "sourceQuote": "・第1部 ： 17：00～19：30 ・第2部 ： 19：30～22：00 ※18：30～19：00の間は予約不可／即予約 来店日の当日19時まで受付",
+      "sourceQuote": "・第1部 ： 17：00～19：30 ・第2部 ： 19：30～22：00／即予約 来店日の当日19時まで受付（jibeerkan：※7月・8月のご予約は電話対応のみ）",
       "verdict": "verified",
-      "notes": "本句的數字都對；7、8月只接電話的條件算在 C9。"
+      "notes": ""
     },
     {
       "claimId": "C52",
-      "articleExcerpt": "- 最受好評的是自釀啤酒，種類多，可以先比較幾種[R8]。／- 披薩、炸魚薯條這類下酒菜也有好評[R9]。",
-      "sourceUrl": "https://4travel.jp/dm_shisetsu/10209950",
-      "sourceTitle": "大雪地ビール館 クチコミ｜フォートラベル",
-      "sourceQuote": "R8：4travel 多則提到地啤酒種類多、5種試飲或飲み比べ；Hot Pepper「ビールとジンギスカンが最高」等。R9：4travel 2025/03 披薩等下酒菜、2024/08 炸魚薯條「絶品」；Hot Pepper「ピザも美味しかった」。兩條都是兩個平台、合計3則以上。",
+      "articleExcerpt": "不過訂位的時間不能選在18:30到19:00之間，10人以上的宴會除外",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004004001/",
+      "sourceTitle": "大雪地ビール館｜ホットペッパーグルメ",
+      "sourceQuote": "※18：30～19：00の間は予約不可(ただし10名様以上の宴会コースは対象)",
       "verdict": "verified",
-      "notes": "反面（菜色少一點）研究紀錄有記。"
+      "notes": "原文是18:30～19:00這段不能當預約時間，10人以上的宴會套餐（宴会コース）不在此限；正文意思一致。"
     },
     {
       "claimId": "C53",
-      "articleExcerpt": "| 營業時間 | 晚餐17:00～22:00（最後點餐21:30），成吉思汗在晚餐菜單；午餐11:30～14:00（最後點餐13:45） |",
-      "sourceUrl": "https://ji-beer.com/restaurant/lunch/",
-      "sourceTitle": "大雪地ビール館｜ランチメニュー",
-      "sourceQuote": "LUNCH TIME（11:30～14:00）※last order 13:45…ジンギスカン ★生ラムジンギスカンセット（肩ロース100ｇ・野菜・ライス・味噌汁・漬物）",
-      "verdict": "incorrect",
-      "notes": "午餐菜單也有成吉思汗（生羔羊成吉思汗套餐100克或200克），「成吉思汗在晚餐菜單」會讓人以為中午吃不到。最小改法：刪掉「，成吉思汗在晚餐菜單」，或改成「午餐也有成吉思汗套餐」。時間與最後點餐都對（官網晚餐 last order 21:30）。"
+      "articleExcerpt": "- 最受好評的是自釀啤酒，種類很多[R8]。／- 披薩、炸魚薯條這類配啤酒的菜，評價也不錯[R9]。",
+      "sourceUrl": "https://4travel.jp/dm_shisetsu/10209950",
+      "sourceTitle": "大雪地ビール館 クチコミ｜フォートラベル",
+      "sourceQuote": "R8：4travel 多則提到地啤酒種類多、試飲比較；Hot Pepper「ビールとジンギスカンが最高」等。R9：4travel 披薩等下酒菜、炸魚薯條「絶品」；Hot Pepper「ピザも美味しかった」。兩條都是兩個平台、合計3則以上。",
+      "verdict": "verified",
+      "notes": ""
     },
     {
       "claimId": "C54",
+      "articleExcerpt": "| 營業時間 | 晚餐17:00～22:00（最後點餐21:30）；午餐11:30～14:00（最後點餐13:45），午餐也有成吉思汗套餐 |",
+      "sourceUrl": "https://ji-beer.com/restaurant/lunch/",
+      "sourceTitle": "大雪地ビール館｜ランチメニュー",
+      "sourceQuote": "LUNCH TIME（11:30～14:00）※last order 13:45／★生ラムジンギスカンセット（ディナー：DINNER TIME（17:00～22:00）※last order 21:30）",
+      "verdict": "verified",
+      "notes": "上輪 C53 已解決。"
+    },
+    {
+      "claimId": "C55",
+      "articleExcerpt": "| 訂位 | 晚餐可在Hot Pepper網路訂位，到當天19點；7、8月只接電話訂位 | 菜單與付款 | 有英文菜單，可以刷卡、PayPay | 停車 | 有停車場，晚餐用餐的客人免費 |",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004004001/",
+      "sourceTitle": "大雪地ビール館｜ホットペッパーグルメ",
+      "sourceQuote": "即予約 来店日の当日19時まで受付／英語メニュー あり／クレジットカード 利用可／QRコード決済 利用可 ：PayPay…／駐車場 あり ：…ディナーはお食事されたお客様は無料（jibeerkan：7月・8月のご予約は電話対応のみ）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C56",
       "articleExcerpt": "| 地址 | 旭川站走路約5分鐘，宮下通11丁目，日文地址：〒070-0030 北海道旭川市宮下通り11丁目1604番地の1 | 停車 | 有停車場，晚餐用餐的客人免費 |",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
@@ -492,8 +510,8 @@
       "notes": "官網連結 /restaurant/access/ 打得開。"
     },
     {
-      "claimId": "C55",
-      "articleExcerpt": "炭火燒肉七輪屋（炭火焼肉ほるもん七輪屋）把北海道產的薩福克（サフォーク）羊整頭買進，所以吃得到稀少部位",
+      "claimId": "C57",
+      "articleExcerpt": "### 炭火燒肉七輪屋｜整頭買進的北海道產薩福克羊／炭火燒肉七輪屋（炭火焼肉ほるもん七輪屋）把北海道產的薩福克（サフォーク）羊整頭買進，所以吃得到稀少部位",
       "sourceUrl": "http://www.shichirinya.info",
       "sourceTitle": "炭火焼肉ほるもん七輪屋【公式】",
       "sourceQuote": "北海道産のサフォークを『一頭買い！』一頭買いだからこそサフォークの希少部位をお楽しみいただけます。",
@@ -501,8 +519,8 @@
       "notes": ""
     },
     {
-      "claimId": "C56",
-      "articleExcerpt": "6月到12月還有季節限定的北海道產薩福克生羔羊肉，檸檬鹽和醬汁兩種吃法都能選；菜單上另外也有澳洲產的生羔羊肉，同樣可以選檸檬鹽或醬汁",
+      "claimId": "C58",
+      "articleExcerpt": "這種北海道產的薩福克羊是季節限定，只有6月到12月吃得到，用的是沒冷凍過的羔羊肉，可以選檸檬鹽或醬汁。所以這段時間去旭川、又想吃北海道產的羊，可以把這家排進去。另外菜單上也有澳洲產、沒冷凍過的羔羊肉，同樣可以選檸檬鹽或醬汁",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
       "sourceQuote": "サフォーク（生ラム）（レモン塩・タレ）※季節限定（6〜12月）（menu.html：オーストラリア産 生ラム （レモン塩・タレ））",
@@ -510,7 +528,7 @@
       "notes": ""
     },
     {
-      "claimId": "C57",
+      "claimId": "C59",
       "articleExcerpt": "店開在旭川的燒鳥小巷5・7小路Furarito（5・7小路ふらりーと）裡，從旭川站走路約11分鐘",
       "sourceUrl": "https://furari-to.net/access.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと アクセス",
@@ -519,16 +537,16 @@
       "notes": "走路分鐘在 access.html，不在資料來源列的 about.html；建議資料來源補一條 access.html。"
     },
     {
-      "claimId": "C58",
-      "articleExcerpt": "菜單上也有傳統的圓盤狀成吉思汗羊肉，不過店家推薦的是生羔羊肉配檸檬鹽",
+      "claimId": "C60",
+      "articleExcerpt": "想吃老派的成吉思汗，菜單上也有切成圓片的羔羊肉（ラム円盤）；不過店家推薦的是沒冷凍過的羔羊肉配檸檬鹽，吃起來清爽",
       "sourceUrl": "http://www.shichirinya.info",
       "sourceTitle": "炭火焼肉ほるもん七輪屋【公式】",
-      "sourceQuote": "ジンギスカンは昔ながらのラム円盤。おすすめメニューは「生ラムレモン塩」。",
+      "sourceQuote": "ジンギスカンは昔ながらのラム円盤。おすすめメニューは「生ラムレモン塩」。さっぱりと味わうジンギスカンをぜひお試しください！",
       "verdict": "verified",
-      "notes": ""
+      "notes": "ラム円盤是捲起冷凍後切成的圓片羔羊肉，「切成圓片的羔羊肉」對；「老派」對應「昔ながら」。"
     },
     {
-      "claimId": "C59",
+      "claimId": "C61",
       "articleExcerpt": "| 營業時間 | 17:00～23:00（最後點餐22:30） | 公休 | 週二，另有不定休（看店內公告、Facebook或打電話） | 訂位 | 接宴會預約，電話0166-22-4682 |",
       "sourceUrl": "http://www.shichirinya.info",
       "sourceTitle": "炭火焼肉ほるもん七輪屋【公式】",
@@ -537,7 +555,7 @@
       "notes": ""
     },
     {
-      "claimId": "C60",
+      "claimId": "C62",
       "articleExcerpt": "| 座位 | 吧檯6席、下沉式暖桌5桌（共29人） | 付款 | 可以刷卡，能用的卡是JCB、美國運通、DC、Diners |",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
@@ -546,52 +564,52 @@
       "notes": ""
     },
     {
-      "claimId": "C61",
-      "articleExcerpt": "羊菜亭是旭川的成吉思汗專賣店，羊肉只用出生未滿1年的小羊，除了成吉思汗也有羊肉涮涮鍋",
+      "claimId": "C63",
+      "articleExcerpt": "### 羊菜亭｜除了烤，還有成吉思汗涮涮鍋／羊菜亭是旭川的成吉思汗專賣店，除了烤羊肉，還有成吉思汗涮涮鍋，吃法是包著蔬菜，沾自家製的柑橘醋（ポン酢）吃",
       "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
       "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "旭川成吉思汗専門店／牛肉にも引けを取らないやわらかさが特徴のラムは、生後1年未満の仔羊のみを使用／旭川新名物♪成吉思汗(ラム)しゃぶしゃぶ",
+      "sourceQuote": "旭川成吉思汗専門店／北海道発祥のラムしゃぶしゃぶ。…たっぷりの野菜を巻いて自家製ポン酢で食べるのが新名物成吉思汗しゃぶ流◎",
       "verdict": "verified",
-      "notes": ""
+      "notes": "上輪 C64 已解決（柑橘醋、限定成吉思汗涮涮鍋）。"
     },
     {
-      "claimId": "C62",
-      "articleExcerpt": "成吉思汗有生羔羊肩里肌、羊舌、薩福克雜交種和法式羊排，想一次比較的話，可以點生羔羊肩里肌、羊舌和薩福克雜交種各放一份的三拼",
+      "claimId": "C64",
+      "articleExcerpt": "烤的成吉思汗有沒冷凍過的羔羊肩里肌、羊舌、薩福克雜交種和法式羊排，想一次比較的話，可以點羔羊肩里肌、羊舌和薩福克雜交種各放一份的三拼",
       "sourceUrl": "https://www.hotpepper.jp/strJ003473820/food/",
       "sourceTitle": "羊菜亭のメニュー｜ホットペッパーグルメ",
       "sourceQuote": "生ラム肩ロース100g／ラムタン100g／ラムフレンチラック(1本)／サフォーククロス100g／ラム肩肉3種食べ比べセット ｢生ラム肩ロース｣｢ラムタン｣｢サフォーククロス｣",
       "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C63",
-      "articleExcerpt": "烤好的羊肉可以沾特製醬汁，也可以改配特製鹽胡椒，或北海道名產的山葵（辣根，山わさび）",
-      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
-      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "特選の成吉思汗しゃぶしゃぶは…こだわりの2種のお肉を特製ダレにてお召し上がりください◎厳選した成吉思汗はラム肩ロース、高級品種サフォーク、その他各部位をご提供！特製塩コショウ、北海道の名産山わさびでどうぞお召し上がりください♪",
-      "verdict": "unsupported",
-      "notes": "原文的「特製ダレ」是給涮涮鍋（特選成吉思汗しゃぶしゃぶ）的，烤的成吉思汗只寫特製鹽胡椒與山葵。最小改法：改成「烤好的羊肉配特製鹽胡椒，或北海道名產的山葵（辣根，山わさび）吃」。"
-    },
-    {
-      "claimId": "C64",
-      "articleExcerpt": "涮涮鍋則是沾自家製的柚子醋（ポン酢）",
-      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
-      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "北海道発祥のラムしゃぶしゃぶ。…たっぷりの野菜を巻いて自家製ポン酢で食べるのが新名物成吉思汗しゃぶ流◎／（同頁）羊菜亭の特選ラムしゃぶしゃぶ…羊菜亭特選ダレでお召し上がりください",
-      "verdict": "unsupported",
-      "notes": "兩個問題：①原文只寫「ポン酢」，沒寫柚子；ポン酢是柑橘汁加醋，台灣常見叫法有「柑橘醋」「柚子醋」，但「柚子醋」會讓人以為是柚子做的，超出來源。②同頁另一段寫特選涮涮鍋配特製醬汁，所以不是涮涮鍋都沾ポン酢。最小改法：改成「成吉思汗涮涮鍋是包著蔬菜，沾自家製的柑橘醋（ポン酢）吃」。"
+      "notes": "「沒冷凍過的」只修飾肩里肌，和原文「生ラム肩ロース」一致。"
     },
     {
       "claimId": "C65",
-      "articleExcerpt": "另外還有獵人直送的蝦夷鹿。一個人可以坐吧檯，擁擠的時候用餐時間是90分鐘",
+      "articleExcerpt": "烤好的羊肉配特製鹽胡椒，或北海道名產的辣根（山わさび）吃",
       "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
       "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "猟師直送の新鮮なジビエメニューも◎／お一人様からお気軽にご利用いただけるカウンター席／混雑時のお席時間は90分とさせていただきます。",
+      "sourceQuote": "厳選した成吉思汗はラム肩ロース、高級品種サフォーク、その他各部位をご提供！特製塩コショウ、北海道の名産山わさびでどうぞお召し上がりください♪",
+      "verdict": "verified",
+      "notes": "上輪 C63 已解決。山わさび是西洋山葵（horseradish），中文是「辣根」，不是台灣說的山葵（wasabi），寫「辣根」正確。"
+    },
+    {
+      "claimId": "C66",
+      "articleExcerpt": "另外還有獵人直送的蝦夷鹿",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
+      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
+      "sourceQuote": "猟師直送の新鮮なジビエメニューも◎（料理頁：エゾシカロース…猟師から直接仕入）",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C66",
+      "claimId": "C67",
+      "articleExcerpt": "店開在3條通5丁目，從旭川站走路約10分鐘，一個人去可以坐吧檯。當天才決定要吃的話，可以在Hot Pepper上網路訂位，到當天22點都還訂得到。擁擠的時候，用餐時間限制在90分鐘",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
+      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
+      "sourceQuote": "住所 北海道旭川市３条通５丁目 アクセス 旭川駅から徒歩10分／お一人様からお気軽にご利用いただけるカウンター席／即予約 来店日の当日22時まで受付 ※曜日、コースによって締切が異なる場合があります／混雑時のお席時間は90分",
+      "verdict": "verified",
+      "notes": "原文附註截止時間依星期與套餐可能不同，正文沒寫，屬可接受的簡化。"
+    },
+    {
+      "claimId": "C68",
       "articleExcerpt": "| 日文名稱 | 旭川成吉思汗専門店 羊菜亭 | 地址 | 旭川站走路約10分鐘，3條通5丁目，日文地址：北海道旭川市3条通5丁目634-3 コジビル1階 | 公休 | 出發前打電話0166-73-8073確認 |",
       "sourceUrl": "https://www.atca.jp/menberinfo/%E6%97%AD%E5%B7%9D%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E5%B0%82%E9%96%80%E5%BA%97%E3%80%80%E7%BE%8A%E8%8F%9C%E4%BA%AD/",
       "sourceTitle": "旭川成吉思汗専門店　羊菜亭｜旭川観光コンベンション協会",
@@ -600,44 +618,44 @@
       "notes": "協會會員頁的網址就連到 Hot Pepper 店家頁，所以 Hot Pepper 是店家自己維護的頁面。"
     },
     {
-      "claimId": "C67",
-      "articleExcerpt": "| 營業時間 | 16:00～23:00（最後點餐22:30，Hot Pepper店家頁） | 訂位 | 網路即時訂位到當天22點 | 座位 | 40席，有吧檯 | 付款 | 可以刷卡、PayPay、支付寶、微信支付 |",
-      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
-      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "16:00～23:00 （料理L.O. 22:30 ドリンクL.O. 22:30）／即予約 来店日の当日22時まで受付／総席数 40席／カウンター あり／クレジットカード 利用可／QRコード決済 利用可 ：…PayPay…支付宝（Alipay）、微信支付（WeChat Pay）",
-      "verdict": "verified",
-      "notes": "Hot Pepper 原文「※曜日、コースによって締切が異なる場合があります」，正文沒寫，可接受。"
-    },
-    {
-      "claimId": "C68",
-      "articleExcerpt": "| 羊菜亭 | 2026年底到2027年初，Hot Pepper的訂位日曆標了12月31日、1月1日、1月2日休 |",
-      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
-      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
-      "sourceQuote": "ネット予約の空席状況 2026年12月 31 休／2027年01月 1 休 2 休 3 ◎",
-      "verdict": "verified",
-      "notes": "2026-12-04 開日曆翻到1月確認。"
-    },
-    {
       "claimId": "C69",
-      "articleExcerpt": "| 成吉思汗大黑屋旭川五丁目店 | 12月31日到1月2日 |／| 大雪地啤酒館 | 12月31日、1月1日（每週日也休，7～8月除外） |",
+      "articleExcerpt": "| 營業時間 | 16:00～23:00（最後點餐22:30） | 訂位 | 網路即時訂位到當天22點 | 座位 | 40席，有吧檯 | 菜單與付款 | 有英文菜單，可以刷卡、PayPay、支付寶、微信支付 |",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
+      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
+      "sourceQuote": "16:00～23:00 （料理L.O. 22:30）／即予約 来店日の当日22時まで受付／総席数 40席／カウンター あり／英語メニュー あり／クレジットカード 利用可／QRコード決済 利用可 ：…PayPay…支付宝（Alipay）、微信支付（WeChat Pay）",
+      "verdict": "verified",
+      "notes": "羊菜亭沒有自己的官網，觀光協會會員頁把 Hot Pepper 店家頁列為它的網址，所以這頁算店家自己維護的頁面；出處已列在資料來源。"
+    },
+    {
+      "claimId": "C70",
+      "articleExcerpt": "以2026年底到2027年初來說，12月31日和1月1日，成吉思汗大黑屋旭川五丁目店、大雪地啤酒館和羊菜亭三家都休息",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
-      "sourceQuote": "※年末年始は12/31と1/1が休館日（大黒屋官網：年末年始休業期間 12月31日～1月2日）",
+      "sourceQuote": "※年末年始は12/31と1/1が休館日（大黒屋官網：年末年始休業期間 12月31日～1月2日／羊菜亭 Hot Pepper 日曆：2026年12月31日 休、2027年1月1日 休、2日 休）",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C70",
-      "articleExcerpt": "所以以2026年底到2027年初來說，1月2日大黑屋和羊菜亭都休息，大雪地啤酒館只要那天不是週日就有開",
+      "claimId": "C71",
+      "articleExcerpt": "到了1月2日，大黑屋和羊菜亭還在休，這天是星期六，大雪地啤酒館有開",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
-      "sourceQuote": "※年末年始は12/31と1/1が休館日",
+      "sourceQuote": "「毎週日曜日」を休館日／※年末年始は12/31と1/1が休館日",
       "verdict": "verified",
-      "notes": "2027年1月2日是週六，所以這天有開；正文的條件句也不算錯，可以直接寫「1月2日是週六，大雪地啤酒館有開」（選做）。"
+      "notes": "2027年1月2日是星期六（日曆確認），不是週日也不是12/31、1/1，所以有開。"
     },
     {
-      "claimId": "C71",
-      "articleExcerpt": "可以，成吉思汗大黑屋旭川五丁目店、羊菜亭和炭火燒肉七輪屋都有吧檯，炭火燒肉七輪屋的吧檯有6席。大雪地啤酒館則是有一人份的羊肉方案",
+      "claimId": "C72",
+      "articleExcerpt": "| 大黑屋 | 12月31日到1月2日 |／| 大雪地啤酒館 | 12月31日、1月1日（每週日也休，7～8月除外） |／| 羊菜亭 | 12月31日到1月2日（2026年底到2027年初） |",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003473820/",
+      "sourceTitle": "しゃぶしゃぶ×ジンギスカン　旭川成吉思汗専門店　羊菜亭｜ホットペッパーグルメ",
+      "sourceQuote": "ネット予約の空席状況 2026年12月 31 休／2027年01月 1 休 2 休 3 ◎",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C73",
+      "articleExcerpt": "可以，成吉思汗大黑屋旭川五丁目店、羊菜亭和炭火燒肉七輪屋都有吧檯，炭火燒肉七輪屋的吧檯有6席。大雪地啤酒館則是晚餐菜單上有一人份的成吉思汗方案",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
       "sourceQuote": "カウンター６席（大黒屋 Hot Pepper：カウンター あり／羊菜亭 Hot Pepper：カウンター あり／大雪地ビール館：生ラムジンギスカンプラン（お1人様向け））",
@@ -645,7 +663,7 @@
       "notes": ""
     },
     {
-      "claimId": "C72",
+      "claimId": "C74",
       "articleExcerpt": "成吉思汗大黑屋旭川五丁目店和炭火燒肉七輪屋都沒有停車場，去大黑屋的話可以停店對面收費的Times停車場",
       "sourceUrl": "https://furari-to.net/shop/s_08.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
@@ -654,25 +672,25 @@
       "notes": ""
     },
     {
-      "claimId": "C73",
-      "articleExcerpt": "大雪地啤酒館就方便得多，它有自己的停車場，晚餐用餐的客人免費",
+      "claimId": "C75",
+      "articleExcerpt": "大雪地啤酒館就方便得多，有停車場，晚餐用餐的客人免費",
       "sourceUrl": "https://www.hotpepper.jp/strJ004004001/",
       "sourceTitle": "大雪地ビール館｜ホットペッパーグルメ",
       "sourceQuote": "駐車場 あり ：ランチは1時間無料券お渡し致します。ディナーはお食事されたお客様は無料でご利用いただけます",
-      "verdict": "unsupported",
-      "notes": "來源只寫「有停車場」，午餐是給1小時免費券，看起來像共用或特約停車場，「自己的」超出來源；而且只有 Hot Pepper 這一個來源，正文沒標。最小改法：改成「大雪地啤酒館就方便得多，Hot Pepper的店家頁寫有停車場，晚餐用餐的客人免費」。"
-    },
-    {
-      "claimId": "C74",
-      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店在Hot Pepper的店家頁寫有英文與中文菜單，大雪地啤酒館和羊菜亭則有英文菜單",
-      "sourceUrl": "https://www.hotpepper.jp/strJ004004001/",
-      "sourceTitle": "大雪地ビール館｜ホットペッパーグルメ",
-      "sourceQuote": "英語メニュー あり（大黒屋 Hot Pepper：英語・中国語のメニュー表あり／羊菜亭 Hot Pepper：英語メニュー あり）",
       "verdict": "verified",
-      "notes": "三家都只來自 Hot Pepper；句首已點明 Hot Pepper，可接受。"
+      "notes": "上輪 C73 已解決（拿掉「自己的」）。只有 Hot Pepper 一個來源，但店家有官網、規則要求寫平台的情況不適用；出處在資料來源。"
     },
     {
-      "claimId": "C75",
+      "claimId": "C76",
+      "articleExcerpt": "成吉思汗大黑屋旭川五丁目店有英文與中文菜單，大雪地啤酒館和羊菜亭則有英文菜單",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000768835/",
+      "sourceTitle": "成吉思汗 大黒屋 ジンギスカン 5丁目支店｜ホットペッパーグルメ",
+      "sourceQuote": "英語・中国語のメニュー表あり（大雪地 Hot Pepper：英語メニュー あり／羊菜亭 Hot Pepper：英語メニュー あり）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C77",
       "articleExcerpt": "看更多：[旭川美食](/places/asahikawa/food/)｜到旭川還有哪幾樣要吃／看更多：[旭川拉麵](/places/asahikawa/food/ramen/)｜拉麵怎麼選、拉麵村怎麼去／看更多：[旭川新子燒](/places/asahikawa/food/shinkoyaki/)｜帶翅膀的烤嫩雞去哪吃",
       "sourceUrl": "https://offpathnotes.com/places/asahikawa/food/",
       "sourceTitle": "旭川美食吃什麼？拉麵、新子燒、成吉思汗去哪吃",
@@ -681,28 +699,46 @@
       "notes": "三條說明在對應頁的小標題裡都有。注意：2026-12-04 線上 /food/ramen/ 與 /food/shinkoyaki/ 都回 404，這頁上線前兩頁要先上線，否則拿掉連結行。"
     },
     {
-      "claimId": "C76",
-      "articleExcerpt": "seoTitle／title：旭川成吉思汗推薦，大黑屋怎麼預約、訂不到去哪吃；seoDescription：旭川成吉思汗大黑屋怎麼預約、開店時間與現場等候怎麼排，訂不到時有大雪地啤酒館、炭火燒肉七輪屋、羊菜亭三家可選。",
+      "claimId": "C78",
+      "articleExcerpt": "seoTitle：旭川成吉思汗推薦，大黑屋怎麼預約、訂不到去哪吃；seoDescription：旭川成吉思汗大黑屋怎麼預約、各月開店時間與現場等候，訂不到時還有大雪地啤酒館、炭火燒肉七輪屋、羊菜亭三家可選。",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川五丁目店（トレタ予約）",
-      "sourceQuote": "ご予約は、混雑を避けるためオープン時間のみ",
+      "sourceQuote": "当月下旬に翌月の予約が可能となります／9月のご予約は【15:00のみ】…",
       "verdict": "verified",
-      "notes": "標題與描述沒有新事實。摘要 excerpt 的七輪屋季節條件見 C12。"
+      "notes": "沒有新事實。"
     },
     {
-      "claimId": "C77",
-      "articleExcerpt": "資料來源 33 條連結",
-      "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
-      "sourceTitle": "▶旭川店 - 【公式】旭川でおすすめのジンギスカン・焼肉｜成吉思汗　大黒屋",
-      "sourceQuote": "2026-12-04 逐條重開：官網6頁、トレタ、Instagram（未登入可讀個人頁與貼文）、Hot Pepper 5頁、4travel 2頁、觀光協會2頁、まっぷる2頁、大雪地ビール4頁、七輪屋2頁、Furarito 2頁、旭川市手冊PDF 2份、農水省2頁、HOKKAIDO LOVE!、きた北海道都回200。",
+      "claimId": "C79",
+      "articleExcerpt": "excerpt：旭川的成吉思汗大黑屋招牌是沒冷凍過的厚切羔羊肉，只接開店那一場預約，每月下旬開放下個月；訂不到的話，還有紅磚倉庫裡配自釀啤酒的大雪地啤酒館、吃得到北海道產薩福克羊（6～12月）的七輪屋和有涮涮鍋的羊菜亭。",
+      "sourceUrl": "https://furari-to.net/shop/s_08.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | 炭火焼肉旭川ほるもん七輪屋",
+      "sourceQuote": "サフォーク（生ラム）※季節限定（6〜12月）（大黒屋官網：肉厚で柔らかいラム／トレタ：当月下旬に翌月の予約／オープン時間のみ）",
       "verdict": "verified",
-      "notes": "建議補一條 Furarito access.html（七輪屋走路11分鐘的出處）。"
+      "notes": "上輪 C12 的 excerpt 部分已解決。"
+    },
+    {
+      "claimId": "C80",
+      "articleExcerpt": "新標題：大雪地啤酒館｜紅磚倉庫裡配自釀啤酒；訂不到大黑屋那節第一段「想邊喝自釀啤酒邊吃，可以去大雪地啤酒館；想吃北海道產的薩福克羊（6～12月），炭火燒肉七輪屋有；想換成涮涮鍋的吃法，就去羊菜亭」",
+      "sourceUrl": "https://ji-beer.com/jibeerkan/",
+      "sourceTitle": "レストラン｜大雪地ビール",
+      "sourceQuote": "明治〜大正時代に建てられたレンガ造りの倉庫です。（do-hoku：地ビールは、常時４～５種類！…ジンギスカンを一緒に食べながら）",
+      "verdict": "verified",
+      "notes": "四個新標題的賣點都有原文：紅磚倉庫與自釀啤酒（jibeerkan、do-hoku）、整頭買進的北海道產薩福克羊（七輪屋官網）、成吉思汗涮涮鍋（羊菜亭 Hot Pepper）、祕傳醬汁或原創香料粉（大黑屋 Instagram 2024-08-10）。"
+    },
+    {
+      "claimId": "C81",
+      "articleExcerpt": "資料來源 34 條連結（新增 furari-to.net/access.html）",
+      "sourceUrl": "https://furari-to.net/access.html",
+      "sourceTitle": "アクセス｜5・7小路ふらりーと",
+      "sourceQuote": "JR旭川駅より徒歩約11分",
+      "verdict": "verified",
+      "notes": "新增那條打得開；其餘 33 條第 1 輪已逐條確認。"
     }
   ],
   "summary": {
-    "verified": 70,
-    "incorrect": 2,
-    "unsupported": 5,
+    "verified": 81,
+    "incorrect": 0,
+    "unsupported": 0,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
