@@ -37,6 +37,7 @@ description: Polish (with Opus 4.6, via the japan-travel-writer subagent) a fact
 
 用逗號接在一起的幾件事，讀者要看得出彼此的關係：轉折（但、不過）、原因、補救、先後。看不出關係的句子讀起來像在念資料表。
 
+- **第一步刪過的地方一定回頭接**（Darren 2026-12-04：「這段毫無因果關係跟連結詞啊」）：刪掉出處、細節之後，原本靠那些字連著的句子會變成一句一句並排。刪完把整段重讀一次，每兩句之間講得出是因為、所以、不過、如果還是另外才算完；兩件事沒關係就用「另外」或分段，不硬寫「所以」。派潤稿者時，指示裡「刪」和「接」的份量要一樣，不能只強調刪。
 - 有關係就寫出來：「不供早餐，不過隔壁就是Seicomart。」
 - 沒關係的拆開，或回第一步刪掉不重要的那件。
 - **寫出關係不等於併成一句**：一句講一件事和它的轉折或原因就好。一句裡有三個以上逗號，通常是塞了兩件事，在兩件事之間斷句。原本分開的兩句不要為了接上關係詞而合併（2026-10-31 試跑：併句後平均每句逗號從1.3升到1.5、每句字數從37升到42）。
@@ -67,7 +68,7 @@ description: Polish (with Opus 4.6, via the japan-travel-writer subagent) a fact
    - 寫作 Skill 的 `fact_tags.py <資料夾>`（產生 `reader-preview.md`）、`audit_answer_first.py <reader-preview.md> --article-type <頁型> --reference-review <研究記錄>`、`check-voice.mjs --final <reader-preview.md>`（只擋 AI 腔句型、括號外的日文與日式漢字詞、「官方沒寫」這類用字；數字只記錄）。
 4. **意義比對**：派一個沒參與潤稿的子代理，照 `agents/meaning-drift.md` 做。先給它 `node .agents/skills/japan-travel-polish/scripts/check-modifiers.mjs <before-reader-preview.md> <reader-preview.md>` 的輸出當線索（修飾詞前後次數不同的句子；只是線索，次數變了不一定錯），以及 `check-polish.mjs` 印出的「刪掉的事實」。
 5. 潤稿者只改意義比對列出的「不可接受」與「遺失」，盡量保留潤稿後的寫法，再重跑第 3 步。
-6. 交給驗收。事實查核只需要重看新加的推論句與被改到的句子。
+6. 交給驗收。事實查核只需要重看新加的推論句與被改到的句子。潤稿之後一定重跑偏好審查（寫作 Skill `references/preference-review.md`，至少 W 題「每兩句之間是什麼關係」），不能只跑意義比對與事實查核：那兩關只看事實有沒有跑掉，不看句子有沒有接起來（2026-12-04 旭川美食漏掉的原因）。
 
 ## 推論的界線
 
