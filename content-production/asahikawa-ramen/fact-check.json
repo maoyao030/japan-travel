@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "articleId": "asahikawa-ramen",
+  "articleSha256": "98a446ebdd5a886171bc828f81e52de72eb3d297dbde99c21b285d0ab545cea1",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非潤稿者；第 1 輪，見 fact-check-round1.md）",
+  "checkedAt": "2026-12-04",
+  "claims": [
+    {
+      "claimId": "C1",
+      "articleExcerpt": "H1：旭川拉麵推薦6選，青葉、蜂屋到拉麵村各家湯頭怎麼挑",
+      "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
+      "sourceTitle": "市内ラーメン店｜旭川観光コンベンション協会",
+      "sourceQuote": "「醤油と言えば旭川ラーメン」と言われるようになり",
+      "verdict": "verified",
+      "notes": "標題無事實數字，六家與拉麵村皆在正文有來源。"
+    },
+    {
+      "claimId": "C2",
+      "articleExcerpt": "旭川市內光是拉麵專門店就約有200家，連菜單上有拉麵的店算進去超過400家，「說到醬油就是旭川拉麵」這句話也早就傳遍全國",
+      "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
+      "sourceTitle": "市内ラーメン店｜旭川観光コンベンション協会",
+      "sourceQuote": "「醤油と言えば旭川ラーメン」と言われるようになり、その知名度は全国区となりました。市内にはラーメン専門店が200軒前後、メニューの一つでラーメンを提供している店を含めると400軒以上",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F923／F1211。"
+    },
+    {
+      "claimId": "C3",
+      "articleExcerpt": "這裡冬天會冷到零下20度以下，所以端上桌的拉麵，湯面都浮著一層油，把熱留在湯裡，讓湯不容易冷",
+      "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
+      "sourceTitle": "市内ラーメン店｜旭川観光コンベンション協会",
+      "sourceQuote": "冬場の氷点下20度を超える厳しい寒さのため、表面に油を浮かせた冷めにくいスープとし",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F925；F1221 天金官網同樣寫「氷点下が当たり前の旭川ならではのくふう」。"
+    },
+    {
+      "claimId": "C4",
+      "articleExcerpt": "旭川拉麵的湯頭據說是這樣來的：以前旭川養豬業興盛…加了小魚乾、昆布這類魚介壓掉腥味、補上香氣，才有了現在豬骨湯加魚介湯的雙湯頭",
+      "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
+      "sourceTitle": "市内ラーメン店｜旭川観光コンベンション協会",
+      "sourceQuote": "かつて旭川は養豚業が盛んだったこともあり、廃棄する骨まで活用しようと豚骨のスープが考え出され…煮干しや昆布など魚介類を合わせるようになったと言われています",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。「據說」保留了原文「と言われています」的強度。"
+    },
+    {
+      "claimId": "C5",
+      "articleExcerpt": "為了讓這種浮著油、不容易冷的湯充分沾上，用的是顏色偏白、含水少的捲麵",
+      "sourceUrl": "https://www.atca.jp/kankouspoy/%e5%b8%82%e5%86%85%e3%83%a9%e3%83%bc%e3%83%a1%e3%83%b3%e5%ba%97/",
+      "sourceTitle": "市内ラーメン店｜旭川観光コンベンション協会",
+      "sourceQuote": "表面に油を浮かせた冷めにくいスープとし、そのスープを十分にからませるために色白で水分が少ない中太の縮れ麺",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。"
+    },
+    {
+      "claimId": "C6",
+      "articleExcerpt": "湯是清爽的醬油味，底下卻喝得出豬骨的厚度和深度，口味也偏鹹",
+      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d000000a.html",
+      "sourceTitle": "食べる｜旭川市観光",
+      "sourceQuote": "あっさりとした醤油味の中に豚骨の深みがあり、しっかりとしたコクを感じられるスープ（F1037）／濃いめで辛口のラーメンだ（まっぷる F1039）",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。「偏鹹」只有まっぷる一個來源（旅遊書的一般描述），當成拉麵口味的描述可接受；若要更穩可寫「口味偏重」。"
+    },
+    {
+      "claimId": "C7",
+      "articleExcerpt": "麵用的是含水量低的捲麵，所以很吸湯，吃起來也滑溜好入口",
+      "sourceUrl": "https://www.ana.co.jp/ja/jp/domestic/theme/here_we_go_japan/asahikawa",
+      "sourceTitle": "旭川｜ANA",
+      "sourceQuote": "低加水の中細縮れ麺。スープをよく吸い、ツルツルとした喉越しがたまりません。",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。F1038、F1039、F999 一致。"
+    },
+    {
+      "claimId": "C8",
+      "articleExcerpt": "北海道的拉麵大致分成札幌味噌、函館鹽味、旭川醬油三種，所以第一次來旭川，先點一碗醬油拉麵，最能吃到和另外兩個城市不一樣的味道",
+      "sourceUrl": "https://www5b.biglobe.ne.jp/~aoba1948/",
+      "sourceTitle": "旭川らうめん青葉",
+      "sourceQuote": "北海道には大きく分類して、札幌、旭川、函館とそれぞれ特徴をもったラーメンを生み出しました。札幌は「みそ」、函館は「塩」、そして旭川は「醤油」",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1200。「先點醬油最能吃到不一樣」是本站的建議，由三分法推得出。"
+    },
+    {
+      "claimId": "C9",
+      "articleExcerpt": "選擇表 青葉本店：豬骨雞骨加昆布、小魚乾的醬油雙湯頭｜走路約6分鐘｜週三｜吃不到，下午5點左右就收",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "定休日 水曜／営業時間 9:30〜14:00、15:00〜17:30／JR各線「旭川」駅から徒歩6分",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1202（店家監修，17:30）、F1204 るるぶ（15～17時、水曜休、徒歩8分）。兩個來源的打烊時間 17:00／17:30 不同，「下午5點左右」兩者都涵蓋，可接受。"
+    },
+    {
+      "claimId": "C10",
+      "articleExcerpt": "選擇表 蜂屋五條創業店：湯面蓋滿焦香豬油的醬油拉麵｜走路約10分鐘｜週四｜平常晚上8點前就收，7月下旬到9月中旬開到晚上9點",
+      "sourceUrl": "https://h389300.gorp.jp/",
+      "sourceTitle": "蜂屋 五条創業店 オフィシャルページ（ぐるなび）",
+      "sourceQuote": "\"regular_open\":\"10:30～20:00\\r\\n※7月下旬～9月中旬は10:30～21:00（L.O.20:50）\"／\"regular_closed\":\"木曜日\"／\"walk\":\"徒歩10分\"",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1205；Furarito 頁（F929）寫 10:30〜19:50，官方手冊（F1000）與好運日本行（F1206）都是週四休。走路：ぐるなび 10 分、Furarito 協會頁 11 分（F952），寫「約10分鐘」可接受。"
+    },
+    {
+      "claimId": "C11",
+      "articleExcerpt": "選擇表 梅光軒旭川本店：濃郁但尾韻清爽的醬油雙湯頭，叉燒用稀少的品種豬｜走路3分鐘｜不定休｜吃得到，營業到晚上9點",
+      "sourceUrl": "https://baikohken.com/shop",
+      "sourceTitle": "店舗一覧｜旭川ラーメン 梅光軒",
+      "sourceQuote": "旭川本店 …不定休…11:00～15:30（L.O.15:00） 17:00～21:00（L.O.20:30）／（手冊）JR旭川駅より徒歩3分／100頭に3頭しかいないという貴重なかみこみ豚",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。瀏覽器讀取。「品種豬」原文只說「100頭に3頭しかいない貴重なかみこみ豚」，沒說是品種；建議改「叉燒用稀少的Kamikomi豬」。不影響放行。"
+    },
+    {
+      "claimId": "C12",
+      "articleExcerpt": "選擇表 天金四條店：豬骨為底，湯面的豬油封住熱氣｜平和通買物公園附近｜不定休｜吃得到，營業到晚上8點半",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
+      "sourceTitle": "天金について｜らーめんや天金",
+      "sourceQuote": "トンコツをベースにした深いコクのあるスープ…ラードを加えて表面に油膜をつくり、スープの熱を逃がさないようにしている／4条店…営業時間 11:00-20:30(ラストオーダー20:00) 不定休",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1006、F1007、F1221。"
+    },
+    {
+      "claimId": "C13",
+      "articleExcerpt": "選擇表 菅原拉麵本店：不用鹽味醬汁的清湯鹽味｜走路約10分鐘｜不定休｜吃得到，營業到晚上10點",
+      "sourceUrl": "https://enfood.jp/sugawara/",
+      "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
+      "sourceQuote": "塩ダレを一切使用せず、本物の塩をそのまま使う…営業時間 11:00～22:00(LO21:30) 定休日 不定休／（手冊）JR旭川駅より徒歩10分（駐車場10台）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1009、F1010、F1223。"
+    },
+    {
+      "claimId": "C14",
+      "articleExcerpt": "選擇表 山頭火旭川本店：白濁豬骨湯的鹽味｜平和通買物公園附近｜週四，遇假日照開｜吃得到，營業到晚上10點，湯用完會提早收",
+      "sourceUrl": "https://www.santouka.co.jp/shop-jp/hokkaido/area01-001",
+      "sourceTitle": "旭川本店 - らーめん山頭火",
+      "sourceQuote": "営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM） ※スープが無くなり次第終了させていただく場合がございます 定休日／木曜（但し、木曜が祝日の場合は通常営業致します）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F937、F1224。"
+    },
+    {
+      "claimId": "C15",
+      "articleExcerpt": "旭川市區這六家拉麵店裡，想喝醬油雙湯頭看青葉和梅光軒，想試焦香豬油看蜂屋，天金是豬骨為底，想吃鹽味就看菅原與山頭火",
+      "sourceUrl": "https://baikohken.com/menu",
+      "sourceTitle": "メニュー｜旭川ラーメン 梅光軒",
+      "sourceQuote": "トンコツと鶏ガラの「動物系」と、昆布や煮干しの「魚介系」のWスープ",
+      "verdict": "verified",
+      "notes": "整理句，各店分類與下方各節的來源一致。"
+    },
+    {
+      "claimId": "C16",
+      "articleExcerpt": "旭川拉麵青葉本店（旭川らぅめん青葉 本店）從1947年的路邊攤做起，傳到第二代、第三代，湯還是照創業時的做法，不煮沸、用小火慢慢熬",
+      "sourceUrl": "https://www5b.biglobe.ne.jp/~aoba1948/",
+      "sourceTitle": "旭川らうめん青葉",
+      "sourceQuote": "「青葉」は昭和22年、初代村山吉弥が屋台から始めました。…沸騰させずに弱火で煮出したスープは、二代目村山敏久、三代目村山有一が、創業当時のやり方を頑なに守り続けています。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F931。店名：官網原頁寫「らうめん」（大寫う，cp932 0x82A4），好運日本行（店家監修）與 Tabelog 寫「らぅめん」。正文用「らぅめん」可接受，但資訊表日文名稱的事實編號建議改標 F1202，不要只標 F931。"
+    },
+    {
+      "claimId": "C17",
+      "articleExcerpt": "招牌的醬油拉麵，湯是豬骨、雞骨加利尻昆布、柴魚、小魚乾和蔬菜熬出來的雙湯頭，再調上醬油醬汁，配的是中細捲麵",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "「正油らぅめん」が看板メニュー。一日掛けて煮出した豚骨と鶏ガラの動物系スープと、利尻昆布や鰹節、アジの煮干しなどの魚介類と野菜から取ったスープのＷスープに醤油ダレを加えたラーメン…中細の縮れ麺",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1203、F931。"
+    },
+    {
+      "claimId": "C18",
+      "articleExcerpt": "醬油以外還有鹽味和味噌，各自也有加奶油或加叉燒的版本，所以兩個人以上去的話，可以各點一種口味來比",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "メニューは正油のほかに味噌ラーメンや塩ラーメンなどもあるので、2人以上で行く場合…それぞれのラーメンにバター入りやチャーシュー麺も用意されている。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1203。"
+    },
+    {
+      "claimId": "C19",
+      "articleExcerpt": "帶小孩去，菜單上也有兒童拉麵",
+      "sourceUrl": "https://www5b.biglobe.ne.jp/~aoba1948/",
+      "sourceTitle": "旭川らうめん青葉",
+      "sourceQuote": "〇メニュー 醤油ラーメン…塩ラーメン…味噌ラーメン…お子様ラーメン",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1201。官網菜單是舊式網頁（©2001），沒寫更新日；只寫有兒童拉麵、不寫價格可接受。"
+    },
+    {
+      "claimId": "C20",
+      "articleExcerpt": "店在2條通8丁目的二條大樓名店街（2条ビル名店街）裡，從旭川站走路約6分鐘，沒有停車場",
+      "sourceUrl": "https://www5b.biglobe.ne.jp/~aoba1948/",
+      "sourceTitle": "旭川らうめん青葉",
+      "sourceQuote": "場所：旭川市２条８丁目２条ビル名店街／（好運日本行）JR各線「旭川」駅から徒歩6分／（るるぶ）駐車場 なし",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。地址 F931、走路 F1202／F1232、停車場 F1204。「沒有停車場」只有るるぶ一個平台來源，可接受但重查時要再找第二來源。"
+    },
+    {
+      "claimId": "C21",
+      "articleExcerpt": "中午14:00到15:00休息，下午5點左右就收，週三公休，想吃就要趕在傍晚前去",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "定休日 水曜／営業時間 9:30〜14:00、15:00〜17:30",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。るるぶ（F1204）9時30分～14時、15～17時、水曜(祝日の場合は翌日)。「左右」涵蓋兩者。"
+    },
+    {
+      "claimId": "C22",
+      "articleExcerpt": "店裡不能刷卡，所以要帶現金，另外也不能訂位、不能外帶",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "クレジットカード 不可／席の予約は可能ですか？ 不可／テイクアウトは可能ですか？ 不可",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1202（店家監修 FAQ）。"
+    },
+    {
+      "claimId": "C23",
+      "articleExcerpt": "如果是在拉麵村吃青葉，那是同一家老店的分店，公休是週四，不是週三",
+      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Hantai.pdf",
+      "sourceTitle": "旭川観光ガイド（繁體中文版）",
+      "sourceQuote": "●青葉 0166-47-2681 週四",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1208；日文版同樣「●青葉 0166-47-2681 木曜日」；拉麵村官網「昭和22年創業、屋台から始まった」同一家。"
+    },
+    {
+      "claimId": "C24",
+      "articleExcerpt": "青葉資訊表：日文名稱、地址 北海道旭川市2条通8丁目 2条ビル名店街、Google 地圖、營業時間 9:30～14:00、15:00～下午5點左右、公休週三、不接受訂位、不能刷卡、官網",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "住所 北海道旭川市2条8丁目 2条ビル名店街／定休日 水曜／営業時間 9:30〜14:00、15:00〜17:30／クレジットカード 不可",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。Google 地圖搜尋網址格式正確（api=1&query=），解碼後是「旭川らぅめん青葉 本店 北海道旭川市2条通8丁目 2条ビル名店街」，打得開（HTTP 200）。官網網址打得開。"
+    },
+    {
+      "claimId": "C25",
+      "articleExcerpt": "蜂屋五條創業店（蜂屋 五条創業店）的醬油拉麵（しょうゆラーメン）湯面蓋著整層焦香豬油，吃到最後都還燙口，湯頭有個性，口味卻很溫和",
+      "sourceUrl": "https://www.mapple.net/article/46163/",
+      "sourceTitle": "旭川ラーメン｜まっぷる（蜂屋ほか）",
+      "sourceQuote": "豚骨や魚介をじっくり煮込んだスープは独特ながらも、やさしい味わいで…表面が焦がしラードで覆われているので、最後までアツアツ",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。F1057。"
+    },
+    {
+      "claimId": "C26",
+      "articleExcerpt": "那層焦香豬油是用豬油加豬脂肪、柴魚等一起炒焦做的，所以香氣和一般豬油不同，而且豬油放得越多，湯色越深、風味也越強",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13918/",
+      "sourceTitle": "蜂屋 五条創業店｜好運日本行",
+      "sourceQuote": "色の濃さは焦がしラードの量によって変化するようで、ラードの量を増やすごとにスープから感じられる風味が強烈になっていく（F1206）／寸胴鍋に良質なラードと豚の脂身、鰹節などの節類を加え焦がします…蜂屋のラードは他店とは異なり独特な風味（F1054）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1206 重開確認（2026-07-04 更新，監修：蜂屋）；F1054 沿用。「所以香氣不同」的因果在 F1054 同一段裡，撐得住。"
+    },
+    {
+      "claimId": "C27",
+      "articleExcerpt": "店裡飄著豬油香，等麵的時候還可以看師傅像跳舞一樣甩麵",
+      "sourceUrl": "https://furari-to.net/shop/s_14.html",
+      "sourceTitle": "蜂屋 五条創業店｜5・7小路ふらりーと",
+      "sourceQuote": "店内に漂うラードの香りは旭川市民にとって「ふるさとのにおい」です。お待ちいただく間は踊るような独特な湯切りをお楽しみに。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F928（頁面是 UTF-16，用程式解碼）。"
+    },
+    {
+      "claimId": "C28",
+      "articleExcerpt": "除了招牌的醬油拉麵，店裡還有店家原創的煎餃、炙燒叉燒麵跟白蔥拉麵",
+      "sourceUrl": "https://furari-to.net/shop/s_14.html",
+      "sourceTitle": "蜂屋 五条創業店｜5・7小路ふらりーと",
+      "sourceQuote": "ぎょうざ 当店オリジナルのぎょうざです。／炙りチャーシューメン／白ねぎラーメン",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F993。"
+    },
+    {
+      "claimId": "C29",
+      "articleExcerpt": "蜂屋五條創業店從2024年第一屆起，連續三屆入選Tabelog（食べログ）這個日本餐廳評價網站每年選出的「拉麵 HOKKAIDO 百名店」",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2024/",
+      "sourceTitle": "ラーメン HOKKAIDO 百名店 2024｜食べログ",
+      "sourceQuote": "初選出 蜂屋 五条創業店 北海道 旭川市（2024）；2025、2026 名單也都有「蜂屋 五条創業店」",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。2023 版網址 404，2024 版每家都標「初選出」，第一屆成立。"
+    },
+    {
+      "claimId": "C30",
+      "articleExcerpt": "店就在燒鳥小巷5・7小路Furarito裡，不過平常晚上8點前就收，夏天（7月下旬到9月中旬）才開到晚上9點，所以想在逛Furarito那天吃一碗，要排在中午或下午",
+      "sourceUrl": "https://h389300.gorp.jp/",
+      "sourceTitle": "蜂屋 五条創業店 オフィシャルページ（ぐるなび）",
+      "sourceQuote": "\"regular_open\":\"10:30～20:00\\r\\n※7月下旬～9月中旬は10:30～21:00（L.O.20:50）\"／（Furarito）住所 北海道旭川市５条通７丁目 5・7小路ふらりーと内 営業時間 10：30〜19：50",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。潤稿新加的「不過」：位置與打烊時間兩件事都有來源，轉折是編輯判斷，沒有加新事實，可以接受。"
+    },
+    {
+      "claimId": "C31",
+      "articleExcerpt": "蜂屋還有一家旭川本店（蜂屋 本店）在3條通15丁目，也入選百名店，不過它週三公休，和週四休的五條創業店不一樣",
+      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
+      "sourceTitle": "旭川観光ガイド（日本語版）",
+      "sourceQuote": "●蜂屋 本店 旭川市３条通１５丁目左８号 0166-23-3729 水曜日／●蜂屋 五条創業店 旭川市５条通７丁目右6号 0166-22-3343 木曜日",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1000、F1230；百名店 2026 名單有「蜂屋 旭川本店」（F1231）。"
+    },
+    {
+      "claimId": "C32",
+      "articleExcerpt": "蜂屋資訊表：地址 北海道旭川市5条通7丁目右6号、Google 地圖、旭川站走路約10分鐘（Furarito內），有停車場5台、10:30～19:50，7月下旬到9月中旬延長到21:00、公休週四、12/31、1/1、不能刷卡",
+      "sourceUrl": "https://furari-to.net/shop/s_14.html",
+      "sourceTitle": "蜂屋 五条創業店｜5・7小路ふらりーと",
+      "sourceQuote": "営業時間 10：30〜19：50 定休日 12月31日、1月1日…クレジットカード 不可 駐車場／あり（5台）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。週四休：手冊 F1000、ぐるなび F1205、好運日本行 F1206；停車 ぐるなび「有：専用無料5台」。地圖搜尋網址解碼為「蜂屋 五条創業店 北海道旭川市5条通7丁目右6号」，打得開。"
+    },
+    {
+      "claimId": "C33",
+      "articleExcerpt": "梅光軒旭川本店（梅光軒 旭川本店）的招牌是醬油拉麵（醤油ラーメン），醬汁用叉燒的滷汁加濃口醬油調成",
+      "sourceUrl": "https://baikohken.com/menu",
+      "sourceTitle": "メニュー｜旭川ラーメン 梅光軒",
+      "sourceQuote": "チャーシューの煮汁と濃口醤油を合わせた自家製醤油だれをブレンド。梅光軒の顔となる一杯です。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。瀏覽器讀取（官網要 JavaScript）。"
+    },
+    {
+      "claimId": "C34",
+      "articleExcerpt": "湯是濃郁有深度、尾韻卻清爽的雙湯頭，配的是有嚼勁的中細捲麵，湯沾得多",
+      "sourceUrl": "https://baikohken.com/about",
+      "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒",
+      "sourceQuote": "こってり奥深いのに後味あっさりの通称「こっさりスープ」…「Wベース」…通常よりもちぢれが強く、より多くのスープが絡みます。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。「有嚼勁」來自まっぷる（F1060「コシの強い特製中細縮れ麺」）。"
+    },
+    {
+      "claimId": "C35",
+      "articleExcerpt": "配料裡的極粗筍乾雖然大塊，卻軟得一咬就斷",
+      "sourceUrl": "https://baikohken.com/about",
+      "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒",
+      "sourceQuote": "極太メンマ。大きいのに柔らかくてさっくり。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。"
+    },
+    {
+      "claimId": "C36",
+      "articleExcerpt": "叉燒用的是Kamikomi豬（かみこみ豚）的後腿肉，油花像和牛一樣漂亮。店家自稱這種豬一百頭裡只有3頭，梅光軒全部買下，所以只有這裡吃得到",
+      "sourceUrl": "https://baikohken.com/about",
+      "sourceTitle": "梅光軒について｜旭川ラーメン 梅光軒",
+      "sourceQuote": "和牛並みの美しい霜降り肉から生まれるチャーシュー。100頭に3頭しかいないという貴重なかみこみ豚のもも肉を梅光軒では全量買い付け",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。「店家自稱」標示正確。"
+    },
+    {
+      "claimId": "C37",
+      "articleExcerpt": "醬油是招牌，不過吃過以後最多人回頭再點的是鹽味拉麵，味道最簡單，最直接喝得到肉骨高湯加魚介高湯的雙湯頭",
+      "sourceUrl": "https://baikohken.com/menu",
+      "sourceTitle": "メニュー｜旭川ラーメン 梅光軒",
+      "sourceQuote": "塩ラーメン リピート率No.1の塩ラーメン。Wスープをダイレクトに味わえ、引き算を極めたクセになる味わいです。",
+      "verdict": "unsupported",
+      "notes": "本輪 2026-12-04 重開來源確認。「回頭率No.1」是店家菜單自己寫的比較級，沒有第三方數據；正文寫成本站陳述的事實，強度超出。同段 Kamikomi 豬已用「店家自稱」，這句也要標。另「最直接」原文只有「ダイレクトに」，沒有「最」。建議改：「醬油是招牌，不過店家說回頭再點最多的是鹽味拉麵，味道最簡單，直接喝得到肉骨高湯加魚介高湯的雙湯頭」。"
+    },
+    {
+      "claimId": "C38",
+      "articleExcerpt": "辣味噌拉麵只有部分店家才吃得到，梅光軒旭川本店就是其中一家",
+      "sourceUrl": "https://baikohken.com/menu",
+      "sourceTitle": "メニュー｜旭川ラーメン 梅光軒",
+      "sourceQuote": "辛味噌ラーメン 本店・旭川道の駅店・新千歳空港店",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1004、F1220。"
+    },
+    {
+      "claimId": "C39",
+      "articleExcerpt": "這家店從旭川站走過去只要3分鐘，剛下車就吃得到標準的旭川醬油拉麵，不過店是中午跟傍晚各開一段，下午3點半到5點之間沒開",
+      "sourceUrl": "https://baikohken.com/shop",
+      "sourceTitle": "店舗一覧｜旭川ラーメン 梅光軒",
+      "sourceQuote": "旭川本店…11:00～15:30（L.O.15:00） 17:00～21:00（L.O.20:30）／（手冊）JR旭川駅より徒歩3分",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1001、F1002。"
+    },
+    {
+      "claimId": "C40",
+      "articleExcerpt": "梅光軒資訊表：地址 旭川市2条8丁目 買物公園ピアザビルB1F、Google 地圖、旭川站走路3分鐘在平和通買物公園上的大樓地下1樓、11:00～15:30（最後點餐15:00）、17:00～21:00（最後點餐20:30）、不定期公休、官網",
+      "sourceUrl": "https://baikohken.com/shop",
+      "sourceTitle": "店舗一覧｜旭川ラーメン 梅光軒",
+      "sourceQuote": "〒070-0032 旭川市2条8丁目 買物公園ピアザビルB1F 不定休 …11:00～15:30（L.O.15:00） 17:00～21:00（L.O.20:30）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。地圖搜尋網址解碼為「梅光軒 旭川本店 北海道旭川市2条通8丁目 買物公園ピアザビルB1F」，打得開。"
+    },
+    {
+      "claimId": "C41",
+      "articleExcerpt": "拉麵屋天金四條店（らーめんや天金 4条店）的湯以豬骨為底，味道濃，喝起來卻清爽",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
+      "sourceTitle": "天金について｜らーめんや天金",
+      "sourceQuote": "トンコツをベースにした深いコクのあるスープ／（GoTrip!）コッテリなのにアッサリ",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1006／F1221 重開；F1062；F1064（GoTrip! 文末店舗資訊是「らーめんや天金 四条店」，對象正確）。"
+    },
+    {
+      "claimId": "C42",
+      "articleExcerpt": "湯看起來有點濁，是因為湯面加了豬油，做了一層保溫的油膜",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
+      "sourceTitle": "天金について｜らーめんや天金",
+      "sourceQuote": "スープが少し濁っているように見えるのは、ラードを加えて表面に油膜をつくり、スープの熱を逃がさないようにしているから。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。天金的油：店家官網（A）明寫「ラード」＝豬油，正文照官網寫「豬油」是對的。F1064 GoTrip!（2018，C）另寫「実はこの脂の層はラードではない」，與店家矛盾，以店家為準、不採用。正文下一句只寫「這層油」，沒有提成分，兩句不矛盾。"
+    },
+    {
+      "claimId": "C43",
+      "articleExcerpt": "也因為湯被這層油封住，要等夾起麵的那一刻，熱氣和香味才一起衝上來",
+      "sourceUrl": "https://news.livedoor.com/article/detail/14317951/",
+      "sourceTitle": "GoTrip!（livedoor ニュース転載）らーめんや天金",
+      "sourceQuote": "旭川ラーメンの表面はラードに覆われているため、湯気が立たない。しかしながら、ひとたび麺を持ち上げると、ラードに閉じ込められた熱が一気に湯気となって、ラーメンの香りとともに鼻腔をくすぐる",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。因果在原文同一段裡。原文這裡也寫「ラード」，與官網一致；不要在正文加「不是豬油」。"
+    },
+    {
+      "claimId": "C44",
+      "articleExcerpt": "麵是含水量低的中粗捲麵，所以容易沾湯，配料的叉燒有咬勁，筍乾脆脆的",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
+      "sourceTitle": "天金について｜らーめんや天金",
+      "sourceQuote": "スープに絡みやすい、加水率の低い中太の縮れ麺…しっかりと歯ごたえのある本格チャーシュー…コリっとした食感がクセになるメンマ",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1062。"
+    },
+    {
+      "claimId": "C45",
+      "articleExcerpt": "如果吃過豬骨湯加魚介湯的典型雙湯頭，想比較以豬骨為底的湯，天金就是現成的對照",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
+      "sourceTitle": "天金について｜らーめんや天金",
+      "sourceQuote": "トンコツをベースにした深いコクのあるスープ／（拉麵村官網・天金村店）野菜や魚を一切使わず、豚骨・鶏ガラを丸2日間とろ火でじっくり煮こんで作るスープ",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。四條店官網只寫「トンコツをベース」，沒寫不用魚；「不用魚、和雙湯頭對照」的依據是拉麵村店的自介（F983），標的 F1006、F86 撐不起「對照」。同一家店、可以接受，但建議補標 F983，或把句子改成「天金的湯以豬骨為底，和魚介味明顯的雙湯頭不同」時仍要標 F983。不影響放行。"
+    },
+    {
+      "claimId": "C46",
+      "articleExcerpt": "天金四條店和蜂屋五條創業店一樣，從2024年第一屆起連續三屆入選Tabelog「拉麵 HOKKAIDO 百名店」",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2024/",
+      "sourceTitle": "ラーメン HOKKAIDO 百名店 2024｜食べログ",
+      "sourceQuote": "初選出 らーめんや天金 四条店 北海道 旭川市（2024）；2025、2026 名單也都有",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1103。"
+    },
+    {
+      "claimId": "C47",
+      "articleExcerpt": "吃過的人怎麼說：評價兩極，湯頭偏清爽、不厚重，喜歡這一味的會想再去，愛重口味的會覺得不夠（讀 4travel 與 Hot Pepper 的評論整理，2026年12月查）",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000303435/",
+      "sourceTitle": "らーめんや天金 四条店｜ホットペッパーグルメ",
+      "sourceQuote": "（確認摘要）R7：4travel 最新 6 則中 2 則、Hot Pepper 2026 年 2 則中 1 則提到湯清爽／不夠濃，兩個平台合計 3 則",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。R7 2026-12-03 研究紀錄；本輪只確認 Hot Pepper 頁打得開，沒重讀評論。兩平台、三則，達門檻；好壞兩面都寫。"
+    },
+    {
+      "claimId": "C48",
+      "articleExcerpt": "天金資訊表：地址 北海道旭川市4条通9丁目1704-31、平和通買物公園附近、11:00～20:30（最後點餐20:00）、不定期公休、可以刷卡、電子錢包與PayPay、官網",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000303435/",
+      "sourceTitle": "らーめんや天金 四条店｜ホットペッパーグルメ",
+      "sourceQuote": "カード可（VISA、Master、JCB、AMEX、Diners）電子マネー可（交通系電子マネー（Suicaなど）…QRコード決済可（PayPay、d払い、楽天ペイ、auPAY）／（官網）4条店 旭川市4条通9丁目1704-31 営業時間 11:00-20:30(ラストオーダー20:00) 不定休",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。付款 F938 本輪重開 Hot Pepper 一致（平台，店家官網沒寫付款）。地圖搜尋網址解碼為「らーめんや天金 4条店 北海道旭川市4条通9丁目1704-31」，打得開。「平和通買物公園附近」依 F1116 推得，4条通9丁目在買物公園 8 丁目一帶旁，可接受。"
+    },
+    {
+      "claimId": "C49",
+      "articleExcerpt": "菅原拉麵本店（ラーメン すがわら 本店）的鹽味拉麵不用鹽味醬汁，直接用鹽調味，跟一般鹽味拉麵的做法不一樣",
+      "sourceUrl": "https://enfood.jp/sugawara/",
+      "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
+      "sourceQuote": "塩ダレを一切使用せず、本物の塩をそのまま使う塩ラーメンの常識を覆す本格塩ラーメン。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1009、F1223。"
+    },
+    {
+      "claimId": "C50",
+      "articleExcerpt": "清澈透明的湯頭喝下去，會順順地滲進身體",
+      "sourceUrl": "https://www.mapple.net/article/43037/",
+      "sourceTitle": "旭川ラーメン｜まっぷる",
+      "sourceQuote": "スーッと身体にしみ入る透明なスープが特徴の塩ラーメン。",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。F1065；「透き通ったスープ」官網 F1009。"
+    },
+    {
+      "claimId": "C51",
+      "articleExcerpt": "店裡的點單將近六成是這碗鹽味拉麵，另外炒飯也很受歡迎",
+      "sourceUrl": "https://enfood.jp/sugawara/",
+      "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
+      "sourceQuote": "注文の６割近くを占める「塩ラーメン」が当店の代名詞です。／（手冊）「塩ラーメン」と「チャーハン」が人気。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1009、F1010。"
+    },
+    {
+      "claimId": "C52",
+      "articleExcerpt": "因為菅原拉麵本店開到晚上10點，晚上才到旭川、又不想吃重口味的時候，還吃得到這碗清湯",
+      "sourceUrl": "https://enfood.jp/sugawara/",
+      "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
+      "sourceQuote": "営業時間 11:00～22:00(LO21:30)",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。"
+    },
+    {
+      "claimId": "C53",
+      "articleExcerpt": "菅原資訊表：地址 北海道旭川市七条通7丁目右32 七福ビル1F、旭川站走路約10分鐘，有停車場10台、11:00～22:00（最後點餐21:30）、不定期公休、付款「各種付款方式都可以用」、官網",
+      "sourceUrl": "https://enfood.jp/sugawara/",
+      "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
+      "sourceQuote": "住所 北海道旭川市七条通7丁目右32 七福ビル １Ｆ…営業時間 11:00～22:00(LO21:30) 定休日 不定休 カード決済 各種決済対応…駐車場 10台",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。付款：原文欄位名是「カード決済」、內容「各種決済対応」，意思是可以刷卡、各種卡與付款方式都能用。「各種付款方式都可以用」沒有超出原文，但讀者看不出可以刷卡；建議表格寫「可以刷卡（各種付款方式）」。不影響放行。地圖搜尋網址解碼為「あさひかわ塩らーめん すがわら 北海道旭川市7条通7丁目右32 七福ビル」（官網店名），打得開。"
+    },
+    {
+      "claimId": "C54",
+      "articleExcerpt": "山頭火旭川本店的招牌是鹽味拉麵，白濁的豬骨湯上放一顆梅乾，一入口是溫和的味道，過一下才變成很有厚度的鮮味",
+      "sourceUrl": "https://www.santouka.co.jp/story",
+      "sourceTitle": "山頭火物語｜らーめん山頭火",
+      "sourceQuote": "口にした瞬間やさしい味わいが広がり、少したつと深いコクと旨味に変わる。／ラーメンどんぶりらしからぬ反りのない器に小梅を添えた山頭火のしおらーめん",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1067、F980。"
+    },
+    {
+      "claimId": "C55",
+      "articleExcerpt": "一般的旭川拉麵口味偏鹹，這碗湯卻控制了鹹度，喝起來溫潤",
+      "sourceUrl": "https://www.santouka.co.jp/story",
+      "sourceTitle": "山頭火物語｜らーめん山頭火",
+      "sourceQuote": "塩分を控え、素材や製法に手間と時間をかけるのは、創業の原点でもある「家族に食べさせたい、美味しくて体にやさしいらーめん」／（まっぷる F1039）濃いめで辛口のラーメンだ",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。潤稿新加的推論句：山頭火「塩分を控え」官網原文有；「一般偏鹹」是まっぷる對旭川拉麵的一般描述。兩件都有來源，轉折沒有加新事實，可以接受。"
+    },
+    {
+      "claimId": "C56",
+      "articleExcerpt": "再加上這鍋湯熬好之後為了保留香氣不再煮沸，所以喝起來可能不覺得燙，是小孩到老人都能放心吃的溫度",
+      "sourceUrl": "https://www.santouka.co.jp/story",
+      "sourceTitle": "山頭火物語｜らーめん山頭火",
+      "sourceQuote": "旨みと香りを大切にしたいという想いから、再沸騰させることはいたしません。そのため、熱々には感じられないかもしれませんが、お子様からお年寄りまで安心して美味しくお召し上がりいただける温度帯であると考えております。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。原文是店家「と考えております」，正文「是…溫度」略強；可接受，若要更穩可寫「店家說是小孩到老人都能放心吃的溫度」。"
+    },
+    {
+      "claimId": "C57",
+      "articleExcerpt": "除了招牌的鹽味，山頭火還有醬油、味噌跟辣味噌口味可以選，叉燒則是一夾就散開",
+      "sourceUrl": "https://www.santouka.co.jp/menu",
+      "sourceTitle": "おしながき｜らーめん山頭火",
+      "sourceQuote": "ほんのり香る魚の風味と、どこか懐かしい素朴な味わい／山頭火自慢の豚骨スープに赤味噌をブレンド／厳選した三種類の唐辛子を加えた「辛味噌らーめん」／ほろりと崩れるやわらかチャーシュー",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1068、F1225。"
+    },
+    {
+      "claimId": "C58",
+      "articleExcerpt": "山頭火旭川本店營業到晚上10點，不過湯用完就會提早收，所以晚上想吃白濁湯的鹽味拉麵，別拖到太晚",
+      "sourceUrl": "https://www.santouka.co.jp/shop-jp/hokkaido/area01-001",
+      "sourceTitle": "旭川本店 - らーめん山頭火",
+      "sourceQuote": "営業時間／11：00 AM - 10：00 PM （ラストオーダー 9：30PM） ※スープが無くなり次第終了させていただく場合がございます",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。"
+    },
+    {
+      "claimId": "C59",
+      "articleExcerpt": "山頭火資訊表：日文名稱 らーめん山頭火 旭川本店、地址 北海道旭川市1条通8丁目348番地6 MANNY BLD 1F、11:00～22:00（最後點餐21:30）、週四（遇假日照開）、官網",
+      "sourceUrl": "https://www.santouka.co.jp/shop-jp/hokkaido/area01-001",
+      "sourceTitle": "旭川本店 - らーめん山頭火",
+      "sourceQuote": "らーめん山頭火 旭川本店 …定休日／木曜（但し、木曜が祝日の場合は通常営業致します）…北海道旭川市1条通8丁目348番地6 MANNY BLD 1F",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。地圖搜尋網址解碼為「らーめん山頭火 旭川本店 北海道旭川市1条通8丁目348番地6」，打得開。"
+    },
+    {
+      "claimId": "C60",
+      "articleExcerpt": "旭川拉麵村（あさひかわラーメン村）在旭川市永山的購物中心Powers（パワーズ）一角，把7家拉麵店集中在一起，免費入場。除了這7家，還有一家全國名店期間限定進駐的拉麵Caravan",
+      "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
+      "sourceTitle": "店舗紹介｜あさひかわラーメン村",
+      "sourceQuote": "（首頁）ショッピングセンター「パワーズ」の一角に位置します。営業時間 11:00～20:00 入場無料／（店舗紹介）青葉・いってつ庵・一心・天金・山頭火・さいじょう・梅光軒／ラーメンキャラバン 全国の名店が期間限定でやってくる！",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F87、F90、F985、F1214、F1215。官網首頁寫「８軒」是把 Caravan 算進去，正文 7 家＋Caravan 一致。"
+    },
+    {
+      "claimId": "C61",
+      "articleExcerpt": "村裡有一張拉麵碗造型的巨大長椅，筷子夾著麵浮在半空中，是拍照的地方",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13921/",
+      "sourceTitle": "あさひかわラーメン村｜好運日本行",
+      "sourceQuote": "麺を持つ箸が空中に浮かぶ巨大なラーメン丼型ベンチは、記念写真のスポット",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。F984。"
+    },
+    {
+      "claimId": "C62",
+      "articleExcerpt": "拉麵村各店小表（青葉、一徹庵、一心、天金、山頭火、Saijo、梅光軒的特色）",
+      "sourceUrl": "https://www.ramenmura.com/shopinfo.html",
+      "sourceTitle": "店舗紹介｜あさひかわラーメン村",
+      "sourceQuote": "青葉…昭和22年創業、屋台から始まった…海の幸、陸の幸をブレンド！化学調味料は一切使わない／いってつ庵…和食から取り入れた数種類の魚だしを豚骨とブレンド／一心…毎日店内で製麺する自家製麺は、小麦の風味と食感を大切に／天金…野菜や魚を一切使わず、豚骨・鶏ガラを丸2日間とろ火で／山頭火…ただひたすら飽きない、食べやすいをモットーに／さいじょう…烏骨鶏を丸ごと煮込み…コクのあるあっさりスープ…道産小麦100％の特性麺は、中細縮れ麺／梅光軒…トン骨、鶏ガラベースに野菜と魚介のうまみを加えた秘伝のスープに、自家製中細ちぢれ麺",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。七格特色逐格對過。山頭火一格的「白濁的鹽味豬骨湯」來自山頭火官網（F936），不是村店自介，同一家店可接受。"
+    },
+    {
+      "claimId": "C63",
+      "articleExcerpt": "拉麵村各店小表的公休：青葉週四、一徹庵無休、一心週三、天金週二、山頭火無休、Saijo週四、梅光軒不定期公休",
+      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Hantai.pdf",
+      "sourceTitle": "旭川観光ガイド（繁體中文版）",
+      "sourceQuote": "●青葉 0166-47-2681 週四 ●山頭火 0166-47-7405 無休 ●天金 0166-48-3918 週二 ●Ittetsuan 0166-47-7855 無休 ●Saijo 0166-46-3949 週四 ●梅光軒 0166-46-5540 不定期公休 ●一心 080-4503-2042 週三",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1208；日文版逐筆一致；天金官網村店「火曜日定休」、梅光軒官網村店「不定休」一致。"
+    },
+    {
+      "claimId": "C64",
+      "articleExcerpt": "旭川拉麵村的7家店各有自己的入口，不是美食街的形式，不過每一家都有迷你或半碗拉麵，兩個人也可以點一碗分著吃",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13921/",
+      "sourceTitle": "あさひかわラーメン村｜好運日本行",
+      "sourceQuote": "フードコート形式ですか？ それぞれの入口がある個店が7店舗隣接している施設です。／2人で1杯などの注文も大丈夫ですか？ はい、大丈夫です。食べ歩きに最適なミニ・ハーフラーメンも全店ございます。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1217（2026-10-31 更新，監修：あさひかわラーメン村）。"
+    },
+    {
+      "claimId": "C65",
+      "articleExcerpt": "村裡的店不接受訂位，付款準備現金或PayPay",
+      "sourceUrl": "https://www.ramenmura.com/",
+      "sourceTitle": "あさひかわラーメン村",
+      "sourceQuote": "（好運日本行）ご来店のお客様を優先しておりますのでご予約はできません。クレジットカード 利用不可／（官網）その他 ユニバーサルトイレ・外国語メニュー・PayPay,LINEPay,Alipay",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1217、F1214。官網另列 LINE Pay、Alipay，正文只寫 PayPay 是省略，不算錯。"
+    },
+    {
+      "claimId": "C66",
+      "articleExcerpt": "另外要分清楚，Tabelog百名店入選的是旭川市區的天金四條店，不是拉麵村裡的天金",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2026/",
+      "sourceTitle": "ラーメン HOKKAIDO 百名店 2026｜食べログ",
+      "sourceQuote": "らーめんや天金 四条店 北海道 旭川市",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1231。"
+    },
+    {
+      "claimId": "C67",
+      "articleExcerpt": "在旭川站搭JR石北本線往上川、網走方向的普通或快速列車，因為特急不停南永山站，搭到特急就會過站",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php",
+      "sourceTitle": "駅発時刻表｜JR北海道乗換案内",
+      "sourceQuote": "旭川 上川・網走方面：8:31網特、12:38網特、17:08網特、19:05網特；南永山 上川・遠軽方面 2026-12-07：7:12 8:13 10:11 13:58 15:18 16:41 17:41 18:43 20:04 22:07（特急的時刻不在南永山的發車表裡）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。2026-12-04 用 JR 北海道乗換案内的資料端點（SearchEkihatsuTime.php，2026-12-07 週一、12-06 週日）重抓。F468。"
+    },
+    {
+      "claimId": "C68",
+      "articleExcerpt": "南永山站是旭川四條、新旭川之後的第3站，坐約10分鐘就到，在這裡下車",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php",
+      "sourceTitle": "駅発時刻表｜JR北海道乗換案内",
+      "sourceQuote": "旭川 13:48 → 南永山 13:58；10:01 → 10:11；16:31 → 16:41（站序取自 timetable.csv：旭川四条 next_node 4462…南永山 4516）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F468、F469、F1218。"
+    },
+    {
+      "claimId": "C69",
+      "articleExcerpt": "出站後走約7分鐘到拉麵村",
+      "sourceUrl": "https://www.visit-hokkaido.jp/spot/detail_11227.html",
+      "sourceTitle": "あさひかわラーメン村｜HOKKAIDO LOVE!",
+      "sourceQuote": "●徒歩：JR南永山駅から約7分",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1213；好運日本行同樣「JR北海道「南永山」駅から徒歩7分」。"
+    },
+    {
+      "claimId": "C70",
+      "articleExcerpt": "回程在南永山站搭往旭川的車，9:37那班之後要等到15:58才有下一班，後面還有17:01、18:35",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php",
+      "sourceTitle": "駅発時刻表｜JR北海道乗換案内",
+      "sourceQuote": "南永山 旭川方面（2026-12-07）：6:57 7:46 8:22 9:37 15:58 17:01 18:35 19:34 21:11（12-06 週日沒有 7:46）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1219。"
+    },
+    {
+      "claimId": "C71",
+      "articleExcerpt": "所以搭電車最順的排法，是搭旭川站13:48發的車，13:58到南永山，回程搭15:58那班，錯過的話下一班是17:01",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php",
+      "sourceTitle": "駅発時刻表｜JR北海道乗換案内",
+      "sourceQuote": "旭川 上川・網走方面 13時48；南永山 上川・遠軽方面 13時58；南永山 旭川方面 15時58、17時01",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。南永山 13:58 是發車時刻，當到站時刻用（差距在一分鐘內），F1218 已註明。「錯過的話下一班是17:01」與時刻表一致。"
+    },
+    {
+      "claimId": "C72",
+      "articleExcerpt": "如果搭10:01那班，10:11到站，走到時還沒到11:00的開門時間，回程又要等到15:58",
+      "sourceUrl": "https://www.ramenmura.com/",
+      "sourceTitle": "あさひかわラーメン村",
+      "sourceQuote": "営業時間 11:00～20:00／（JR）旭川 10時01 → 南永山 10時11；南永山 旭川方面 9:37 之後 15:58",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1218、F1219、F88。10:11＋走 7 分鐘＝10:18，早於 11:00。"
+    },
+    {
+      "claimId": "C73",
+      "articleExcerpt": "去回小表（2026年12月時刻）：旭川站到南永山站 10:01→10:11、13:48→13:58、15:08（快速）→15:18、16:31→16:41、17:31→17:41；南永山站到旭川站 9:37、15:58、17:01、18:35、19:34、21:11",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php",
+      "sourceTitle": "駅発時刻表｜JR北海道乗換案内",
+      "sourceQuote": "旭川 上川・網走方面：10時 遠01／13時 48／15時 網快08／16時 31／17時 伊31；南永山 上川・遠軽方面：10時 遠11／13時 58／15時 網快18／16時 41／17時 伊41；南永山 旭川方面：9時 37／15時 58／17時 01／18時 35／19時 34／21時 11",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。每一格逐筆對過，週一與週日都一致。15:08 標「快」正確。表頭「2026年12月時刻」對（資料依 JR 時刻表令和 8 年 12 月號）。3 月改點後要重查。"
+    },
+    {
+      "claimId": "C74",
+      "articleExcerpt": "開車的話，從旭川站約20分鐘、從旭山動物園約15分鐘，停車場免費，有2,000個停車位",
+      "sourceUrl": "https://www.ramenmura.com/access.html",
+      "sourceTitle": "アクセス｜あさひかわラーメン村",
+      "sourceQuote": "自動車の場合 旭川鷹栖インターチェンジより20分 旭山動物園より15分 旭川空港より30分 ＪＲ旭川駅より20分／（HOKKAIDO LOVE!）駐車場 2,000台、無料",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F89、F440、F1213。"
+    },
+    {
+      "claimId": "C75",
+      "articleExcerpt": "看更多：[旭川交通](/places/asahikawa/transport/)｜石北本線往網走方向的班次",
+      "sourceUrl": "https://jrhokkaidonorikae.com/ekihatsu/ekihatsu.php",
+      "sourceTitle": "駅発時刻表｜JR北海道乗換案内",
+      "sourceQuote": "（站內頁）asahikawa-transport reader-preview.md 的 H2「從旭川往稚內與上川、網走方向」，內文「從旭川往上川方向一天大約12班」",
+      "verdict": "verified",
+      "notes": "連結行說明對得到交通頁的 H2 與內文；那一頁沒有南永山站的時刻，讀者點過去只會看到整體班數與特急，說明沒有超出那一頁的內容，可以接受。"
+    },
+    {
+      "claimId": "C76",
+      "articleExcerpt": "Tabelog（食べログ）是日本的餐廳評價網站，「拉麵 HOKKAIDO 百名店」是它依網站上的分數，從北海道的拉麵店選出前100名的年度名單，2026年版在12月1日公布",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2026/",
+      "sourceTitle": "ラーメン HOKKAIDO 百名店 2026｜食べログ",
+      "sourceQuote": "発表日：2026年12月1日／選出基準日：2026年10月8日／選出基準日時点で、第一ジャンルが「ラーメン」…点数上位100店を選出",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F939、F1231。"
+    },
+    {
+      "claimId": "C77",
+      "articleExcerpt": "旭川市入選7家：蜂屋旭川本店、拉麵專門味特本店、蜂屋五條創業店、拉麵專門鶴屋、拉麵專門向日葵、拉麵屋天金四條店和生薑拉麵Mizuno",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2026/",
+      "sourceTitle": "ラーメン HOKKAIDO 百名店 2026｜食べログ",
+      "sourceQuote": "蜂屋 五条創業店／味特 本店／ラーメン専門 ひまわり／蜂屋 旭川本店／生姜ラーメン みづの／ラーメン専門 つるや／らーめんや天金 四条店（各家都標「北海道 旭川市」，共 7 家）",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。7 家逐一對過；正文沒寫分數、沒寫誰落榜（青葉本店 2024、2025 有、2026 沒有，正文沒提，符合 spec）。"
+    },
+    {
+      "claimId": "C78",
+      "articleExcerpt": "其中蜂屋五條創業店和拉麵屋天金四條店，從2024年第一屆起連續三屆都在名單裡",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2024/",
+      "sourceTitle": "ラーメン HOKKAIDO 百名店 2024｜食べログ",
+      "sourceQuote": "2024 旭川市：初選出 蜂屋 旭川本店／らーめんや天金 四条店／ラーメン専門 つるや／生姜ラーメン みづの／旭川らぅめん青葉 本店／蜂屋 五条創業店；2025 旭川市：青葉本店・つるや・味特 本店（初選出）・ひまわり（初選出）・天金 四条店・蜂屋 五条創業店・蜂屋 旭川本店・みづの",
+      "verdict": "incorrect",
+      "notes": "本輪 2026-12-04 重開來源確認。「其中…兩家連續三屆」讓讀者以為只有這兩家。2024、2025、2026 三屆都在名單的旭川店其實有五家：蜂屋旭川本店、蜂屋五條創業店、拉麵專門鶴屋、拉麵屋天金四條店、生薑拉麵Mizuno（F1103 研究紀錄只記了兩家，不完整，要更正）。建議改：「其中蜂屋旭川本店、蜂屋五條創業店、拉麵專門鶴屋、拉麵屋天金四條店和生薑拉麵Mizuno，從2024年第一屆起連續三屆都在名單裡」；或刪掉這句。蜂屋五條、天金兩節「連三屆」的寫法本身沒錯，可留。"
+    },
+    {
+      "claimId": "C79",
+      "articleExcerpt": "生薑拉麵Mizuno的招牌就是生薑拉麵，放了大量磨碎的生薑，用的是從高知縣叫來、一般市場少見的大生薑",
+      "sourceUrl": "https://www.atca.jp/miduno/",
+      "sourceTitle": "【会員報】生姜ラーメン みづの – 旭川観光コンベンション協会",
+      "sourceQuote": "何と言っても看板メニューは生姜ラーメン…すりおろした生姜がたっぷり入ったラーメン…生姜は一般市場に流通しない大生姜を高知県から取り寄せているそうです。",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1228（2015-10-03 文章）。原文高知生薑是「そうです」（傳聞），正文寫成確定；招牌與磨碎生薑不太會變，可接受，建議改「據說是從高知縣叫來的大生薑」。"
+    },
+    {
+      "claimId": "C80",
+      "articleExcerpt": "菜單上也有醬油、鹽味和味噌，所以不吃生薑的人也點得到",
+      "sourceUrl": "https://www.atca.jp/miduno/",
+      "sourceTitle": "【会員報】生姜ラーメン みづの – 旭川観光コンベンション協会",
+      "sourceQuote": "主なメニュー 生姜ラーメン…しょう油…しお…みそ（投稿日: 2015年10月3日）",
+      "verdict": "unsupported",
+      "notes": "本輪 2026-12-04 重開來源確認。唯一來源是 2015 年協會會員報，菜單是會變的店家資訊，11 年前的菜單不能當現況（2026-11-02 規則：會變的要有現行官方來源）。Mizuno 沒有官網；Tabelog 店頁 2026-12-04 用瀏覽器開出現「現在アクセスが集中しています」，沒有繞過，無法確認。建議刪掉這句（潤稿新加的推論句也一起刪），或找到現行來源再寫。"
+    },
+    {
+      "claimId": "C81",
+      "articleExcerpt": "另外店沒有停車場，開車去要自己找地方停",
+      "sourceUrl": "https://www.atca.jp/miduno/",
+      "sourceTitle": "【会員報】生姜ラーメン みづの – 旭川観光コンベンション協会",
+      "sourceQuote": "駐車場：なし 座席：24席 出前：なし（投稿日: 2015年10月3日）",
+      "verdict": "unsupported",
+      "notes": "本輪 2026-12-04 重開來源確認。同上，2015 年的停車資訊不能當現況；官方手冊（F1230）與協會會員頁（F1229）都沒寫停車。建議刪掉；若要保留，需現行來源。"
+    },
+    {
+      "claimId": "C82",
+      "articleExcerpt": "旭川拉麵青葉本店和蜂屋五條創業店都不能刷卡，所以要帶現金",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/16685/",
+      "sourceTitle": "旭川らぅめん青葉 本店｜好運日本行",
+      "sourceQuote": "クレジットカード 不可／（Furarito）クレジットカード 不可",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1202、F929；好運日本行蜂屋頁（F1206）也寫「利用不可」。"
+    },
+    {
+      "claimId": "C83",
+      "articleExcerpt": "想刷卡的話，拉麵屋天金四條店可以刷卡、電子錢包與PayPay，菅原拉麵本店也是各種付款方式都可以用，至於拉麵村的青葉、天金等店，付款則是準備現金或PayPay",
+      "sourceUrl": "https://enfood.jp/sugawara/",
+      "sourceTitle": "あさひかわ塩ラーメンすがわら｜株式会社エンフード",
+      "sourceQuote": "カード決済 各種決済対応／（Hot Pepper）カード可…電子マネー可…QRコード決済可（PayPay…）／（拉麵村）PayPay,LINEPay,Alipay",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F938、F1009、F1214。"
+    },
+    {
+      "claimId": "C84",
+      "articleExcerpt": "蜂屋旭川本店在3條通15丁目，週三休／味特本店在3條通7丁目，週日休／鶴屋在4條通19丁目，週一休／向日葵在5條通9丁目，週六日與假日休／Mizuno在常盤通2丁目，週三休",
+      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
+      "sourceTitle": "旭川観光ガイド（日本語版）",
+      "sourceQuote": "●蜂屋 本店 旭川市３条通１５丁目左８号…水曜日／ラーメン専門 味特 本店 旭川市３条通７丁目つかさビル１Ｆ 0166-23-6574 日曜日／ラーメン専門 つるや 旭川市４条通１９丁目左１０号 0166-31-5814 月曜日／向日葵（ひまわり） 旭川市5条通9丁目 0166-24-3304 土曜日・日曜日・祝日／生姜ラーメン みづの 旭川市常盤通２丁目 0166-22-5637 水曜日",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1227、F1229、F1230；繁中版 F1209 用電話號碼逐筆對過一致（味特 7丁目店是週一、別家，正文寫本店週日正確）。"
+    },
+    {
+      "claimId": "C85",
+      "articleExcerpt": "菅原拉麵本店2026年底的安排是12月29日到1月1日休業，1月2日到4日開到下午5點，湯用完就收",
+      "sourceUrl": "https://enfood.jp/sugawara/?p=1675",
+      "sourceTitle": "年末年始の営業日のお知らせ – すがわら",
+      "sourceQuote": "12/29(火)～1/1(金) 休業／1/2(土)～1/4(月)通し時短営業 11：00～17：00 ※スープなくなり次第終了",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1119；公告本文是圖片，下載圖片親自看過。"
+    },
+    {
+      "claimId": "C86",
+      "articleExcerpt": "山頭火旭川本店2025年底是12月31日、1月1日休業，1月2日11:00到18:30",
+      "sourceUrl": "https://www.santouka.co.jp/shop-jp/hokkaido/area01-001",
+      "sourceTitle": "旭川本店 - らーめん山頭火",
+      "sourceQuote": "（F1118 PDF）旭川本店 2025/12/31 休業日／2026/1/1 休業日／2026/1/2 11AM-6：30PM (L.O. 6PM)",
+      "verdict": "verified",
+      "notes": "沿用上一輪（2026-12-02～12-04）已查過的事實，本輪抽查對象與強度。只寫 2025 那一季並標年份，符合「只查到一季就只寫那一季」。2026 年公告尚未出（官網店頁 2026-12-04 仍無）。"
+    },
+    {
+      "claimId": "C87",
+      "articleExcerpt": "拉麵屋天金四條店2025年底則是12月31日11:00到15:00，1月1日休業，1月2日11:00到17:00",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/index.html",
+      "sourceTitle": "らーめんや天金｜旭川ラーメン天金",
+      "sourceQuote": "誠に勝手ながら2025年の年末年始の営業時間を以下の通り…・4条店 12月31日 11:00-15:00 1月1日 休業 1月2日 11:00-17:00",
+      "verdict": "verified",
+      "notes": "本輪 2026-12-04 重開來源確認。F1007。"
+    },
+    {
+      "claimId": "C88",
+      "articleExcerpt": "看更多：[旭川美食](/places/asahikawa/food/)｜新子燒、成吉思汗與過年營業",
+      "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2026/",
+      "sourceTitle": "（站內頁）旭川美食 reader-preview.md",
+      "sourceQuote": "H2「旭川新子燒推薦3選」「旭川成吉思汗推薦3選」、H3「12月31日到1月2日，旭川哪些餐廳會休？」",
+      "verdict": "verified",
+      "notes": "連結行說明三件事都是那一頁小標題真的有的。sourceUrl 只是格式需要，依據是 content-production/asahikawa-food/reader-preview.md。"
+    }
+  ],
+  "summary": {
+    "verified": 84,
+    "incorrect": 1,
+    "unsupported": 3,
+    "outdated": 0,
+    "unreachable": 0,
+    "not-stated": 0
+  }
+}
