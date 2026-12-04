@@ -1,12 +1,21 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-shinkoyaki",
-  "articleSha256": "38b8e644034a3cb969a9e8be0190da4a573b7c1fc007e43e24e430ebdbeda265",
-  "checker": "事實查核 agent（Opus 5.5，非作者、非潤稿者；2026-12-04 以瀏覽器重開全部來源）",
+  "articleSha256": "8ac812402f025a3a8875013e8e54d14419df9b540c044b6c733b8f12aa54e936",
+  "checker": "事實查核 agent（Opus 5.5，非作者、非潤稿者；第 2 輪複查，2026-12-04 以瀏覽器重開來源）",
   "checkedAt": "2026-12-04",
   "claims": [
     {
       "claimId": "C1",
+      "articleExcerpt": "傍晚的旭川市中心，燒鳥小巷5・7小路Furarito（5・7小路ふらりーと）飄著炭火烤肉的焦香…皮一咬下去就「啪」地脆開，熱騰騰的肉汁跟著流出來",
+      "sourceUrl": "https://www.visit-hokkaido.jp/spot/detail_12197.html",
+      "sourceTitle": "ふらりーと｜観光スポット｜【公式】北海道の観光・旅行情報サイト HOKKAIDO LOVE!",
+      "sourceQuote": "夕暮れ時には、炭火で肉を焼く香ばしい匂いが漂い…パリッと音を立てる皮の香ばしさと、あふれ出す熱々の肉汁",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C2",
       "articleExcerpt": "旭川位在北海道幾乎正中央，是北海道的第二大城",
       "sourceUrl": "https://www.visit-hokkaido.jp/area/detail_1204.html",
       "sourceTitle": "北海道はやわかり |【公式】北海道の観光・旅行情報サイト HOKKAIDO LOVE!",
@@ -15,40 +24,31 @@
       "notes": ""
     },
     {
-      "claimId": "C2",
-      "articleExcerpt": "傍晚走進市中心的燒鳥小巷5・7小路Furarito（5・7小路ふらりーと），巷子裡飄著炭火烤肉的焦香…皮一咬下去就「啪」地脆開，熱騰騰的肉汁跟著流出來",
-      "sourceUrl": "https://www.visit-hokkaido.jp/spot/detail_12197.html",
-      "sourceTitle": "ふらりーと｜観光スポット｜【公式】北海道の観光・旅行情報サイト HOKKAIDO LOVE!",
-      "sourceQuote": "夕暮れ時には、炭火で肉を焼く香ばしい匂いが漂い…パリッと音を立てる皮の香ばしさと、あふれ出す熱々の肉汁",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
       "claimId": "C3",
-      "articleExcerpt": "新子燒是戰後在旭川出現的，那時候肉很貴、平常不常吃得到，所以烤上半隻雞是難得的大餐",
+      "articleExcerpt": "這道半隻雞的燒鳥就是戰後在這裡出現的。那時候肉很貴、平常不常吃得到，所以烤上半隻雞是難得的大餐",
       "sourceUrl": "https://www.shinkoyaki.com/about",
       "sourceTitle": "新子焼きについて | 旭川名物“新子焼き”の会",
-      "sourceQuote": "戦後の旭川で新子焼きは誕生しました。…当時肉は高価な食材で、頻繁に食べられるものではありませんでした",
+      "sourceQuote": "戦後の旭川で新子焼きは誕生しました。若鶏の半身を素焼きにした豪快な焼き鳥…当時肉は高価な食材で、頻繁に食べられるものではありませんでした",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C4",
-      "articleExcerpt": "以前旭川人過聖誕節也不吃火雞，而是把新子燒帶回家吃",
+      "articleExcerpt": "旭川人過聖誕節不吃火雞，而是把新子燒帶回家吃",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/shinkoyaki/",
       "sourceTitle": "新子焼きとは | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
       "sourceQuote": "それ以降、クリスマスに七面鳥ならぬ新子焼きを家に持ち帰って食べるなど旭川市民に親しまれてきた",
-      "verdict": "incorrect",
-      "notes": "來源是「一直以來」不是「以前」（Kan太郎 2024-11 仍在收聖誕節新子燒預約）；「也」把它接成上一句「難得的大餐」的延伸，來源沒有這層關係。最小改法：刪「以前」「也」，寫「旭川人過聖誕節不吃火雞，而是把新子燒帶回家吃」。"
+      "verdict": "verified",
+      "notes": "第 1 輪 C4 已解決（刪「以前」「也」）。"
     },
     {
       "claimId": "C5",
-      "articleExcerpt": "名字據說是因為料理界把年輕的叫「新子」，烤嫩雞就叫新子燒，烤老雞則叫山賊燒",
+      "articleExcerpt": "名字據說是因為料理界把年輕的叫「新子」，所以烤嫩雞叫新子燒，烤老雞則叫山賊燒",
       "sourceUrl": "https://www.shinkoyaki.com/about",
       "sourceTitle": "新子焼きについて | 旭川名物“新子焼き”の会",
       "sourceQuote": "料理の世界では若いもんを新子っていうから、若鶏を焼いたのは新子焼き、親鳥を焼いたのは山賊焼きって呼び分ければいいべさってなったんだとさ",
       "verdict": "verified",
-      "notes": "「據說」有保留，來源是方言傳說口吻。"
+      "notes": "「據說」保留。"
     },
     {
       "claimId": "C6",
@@ -57,25 +57,25 @@
       "sourceTitle": "新子焼きについて | 旭川名物“新子焼き”の会",
       "sourceQuote": "今でも新子焼きは庶民のごちそうとして愛され続けている世代を超えた旭川のソウルフードです",
       "verdict": "verified",
-      "notes": "「庶民のごちそう」「世代を超えた」支持；「吃得起」由「庶民」推得，可接受。"
+      "notes": ""
     },
     {
       "claimId": "C7",
-      "articleExcerpt": "旭川有30家以上的燒鳥店、居酒屋在賣，這在全日本只有旭川",
+      "articleExcerpt": "市內有30家以上的燒鳥店、居酒屋在賣，有這麼多家在賣新子燒的城市，全日本只有旭川",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイド（日本語版）",
       "sourceQuote": "新子焼きは全国でもめずらしく、提供している店が30軒以上あるのは旭川だけ！",
       "verdict": "verified",
-      "notes": "「只有旭川」指的是「有30家以上在賣」這件事，強度和觀光手冊一致；文化廳頁寫「30店舗以上」。"
+      "notes": "強度和手冊一致，比第 1 輪寫得更準。"
     },
     {
       "claimId": "C8",
-      "articleExcerpt": "所以2021年度也被日本文化廳認定為百年美食",
+      "articleExcerpt": "2021年度，新子燒也被日本文化廳認定為「未來的百年美食」",
       "sourceUrl": "https://www.bunka.go.jp/seisaku/shokubunka/foodculture/hyakunenfood/jirei/list_sa.html",
       "sourceTitle": "さ 名前別100年フード一覧",
       "sourceQuote": "未来の100年フード部門〜目指せ、100年！〜 令和3年度認定 新子焼き",
-      "verdict": "incorrect",
-      "notes": "兩個問題：(1) 文化廳沒有說認定是因為「30家以上、只有旭川」，「所以」是潤稿加的因果；(2) 認定的是「未來的100年美食部門（目標100年）」，只寫「百年美食」會讓人以為已有百年歷史。最小改法：「2021年度也被日本文化廳認定為『未來的百年美食』」，刪「所以」。"
+      "verdict": "verified",
+      "notes": "第 1 輪 C8 已解決：沒有「所以」，類別寫對。"
     },
     {
       "claimId": "C9",
@@ -106,34 +106,52 @@
     },
     {
       "claimId": "C12",
-      "articleExcerpt": "一個人去也點得到新子燒，因為燒鳥專門銀貓的一人份和燒鳥泥鰍Yoshiya的一份都是半隻雞，這兩家也都有吧檯可以坐",
-      "sourceUrl": "https://www.ginneko.co.jp/",
-      "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
-      "sourceQuote": "新子焼き 一人前 2,000円 北海道中札内産生若鶏の半身／30席(カウンター12席…)（Furarito よしや頁：新子 若鶏の半身焼き／カウンター11席）",
+      "articleExcerpt": "新子燒用的嫩雞幾乎不是旭川在地產的，因為戰後旭川養豬場多、養雞場少，店家就向伊達、知床這些北海道其他地方進雞",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/shinkoyaki/",
+      "sourceTitle": "新子焼きとは | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
+      "sourceQuote": "新子焼きの原料である若鶏に地元産はほとんどない。旭川には戦後、養豚場は多かったが、養鶏場は少なく伊達や知床など他の道内産鶏を仕入れた。",
       "verdict": "verified",
-      "notes": "銀貓標「一人前」＝半隻，Yoshiya 一份＝半隻，都有吧檯；因果可接受。"
+      "notes": "新寫的一段；因果與來源一致（店家官網的說法）。"
     },
     {
       "claimId": "C13",
-      "articleExcerpt": "三代目Kan太郎和東旭川的燒鳥居酒屋燒屋大約20分鐘，燒鳥專門銀貓至少30分鐘，忙的時候會等到1小時以上",
-      "sourceUrl": "https://www.ginneko.co.jp/index-tw",
-      "sourceTitle": "焼鳥専門ぎんねこ（繁體中文頁）",
-      "sourceQuote": "下單後開始炭烤，需30分鐘以上，繁忙時段可能需1小時以上。（Kan太郎菜單：約20分かけ／新子燒會燒屋：焼き時間は20分ほどで御提供できます）",
+      "articleExcerpt": "到現在，三代目Kan太郎用的還是伊達產的雞，燒鳥專門銀貓則用中札內產的雞",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
+      "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
+      "sourceQuote": "北海道伊達産の若鳥の半身（銀貓官網：生後4~5週の北海道中札内産の生若鶏のみを使用）",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C14",
-      "articleExcerpt": "最早開門的是下午1點的銀貓…三代目Kan太郎在市中心的3條通，新子燒烤得比較快。燒屋和鳥料理小野木在東旭川，離旭山動物園不遠",
+      "articleExcerpt": "最早開門的是下午1點的燒鳥專門銀貓。三代目Kan太郎在市中心的3條通，新子燒烤得比較快。燒鳥居酒屋燒屋和鳥料理小野木在東旭川，離旭山動物園不遠",
       "sourceUrl": "https://furari-to.net/shop/s_06.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥専門 ぎんねこ",
-      "sourceQuote": "営業時間 13:00～22：00（L.O.21：30）（爛漫 17:30、よしや 15:30；小野木：旭山動物園より車で５分；Hot Pepper 燒屋：東旭川駅 動物園近く）",
+      "sourceQuote": "営業時間 13:00～22：00（L.O.21：30）（爛漫 17:30、よしや 15:30；Kan太郎 約20分 對 銀貓 30分以上；小野木：旭山動物園より車で５分；Hot Pepper 燒屋：東旭川駅 動物園近く）",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C15",
-      "articleExcerpt": "燒鳥專門銀貓…門口那塊寫著「不准直接走過去」的狸貓招牌就是記號",
+      "articleExcerpt": "大標題與 seoTitle：旭川新子燒去哪吃？燒鳥小巷3家到旭山動物園附近",
+      "sourceUrl": "https://furari-to.net/about.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | ふらりーとについて",
+      "sourceQuote": "仕事帰りの会社員や市中心部のホテルの宿泊客がふらりと立ち寄る焼き鳥横丁（Furarito 店家頁：ぎんねこ、らんまん、よしや 都在小路內；小野木：旭山動物園より車で５分；Hot Pepper 燒屋：動物園近く）",
+      "verdict": "verified",
+      "notes": "「燒鳥小巷3家」＝銀貓、爛漫、Yoshiya；「旭山動物園附近」＝小野木（開車5分）、燒屋（Hot Pepper 標動物園近く），用「附近」不用「旁」強度合適。"
+    },
+    {
+      "claimId": "C16",
+      "articleExcerpt": "燒鳥專門銀貓｜沒冷凍的中札內嫩雞，醬汁、鹽或各半",
+      "sourceUrl": "https://www.ginneko.co.jp/",
+      "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
+      "sourceQuote": "北海道産の冷凍していない生のお肉だけを使用…生後4~5週の北海道中札内産の生若鶏のみを使用／味付け タレ・塩・ハーフ&ハーフ",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C17",
+      "articleExcerpt": "門口那塊寫著「不准直接走過去」的狸貓招牌就是記號",
       "sourceUrl": "https://furari-to.net/shop/s_06.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥専門 ぎんねこ",
       "sourceQuote": "「素通りは許しませんぞ」と書かれた、たぬきの看板が目印",
@@ -141,16 +159,16 @@
       "notes": ""
     },
     {
-      "claimId": "C16",
+      "claimId": "C18",
       "articleExcerpt": "銀貓的新子燒用北海道中札內產、沒冷凍過的連翅膀半隻嫩雞，先用炭火烤，烤好才裹上祕傳醬汁",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
-      "sourceQuote": "北海道産の冷凍していない生のお肉だけを使用…生後4~5週の北海道中札内産の生若鶏のみを使用（Furarito：手羽も含む半身を、炭火で焼き上げ秘伝のタレに絡めた）",
+      "sourceQuote": "北海道産の冷凍していない生のお肉だけを使用…北海道中札内産の生若鶏（Furarito：手羽も含む半身を、炭火で焼き上げ秘伝のタレに絡めた）",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C17",
+      "claimId": "C19",
       "articleExcerpt": "甜鹹的醬汁和炭火的焦香把半隻雞整個包住",
       "sourceUrl": "https://www.hokkaido-np.co.jp/article/1140147/",
       "sourceTitle": "＜マチのこだわり味自慢＞新子焼き　地域も元気に　焼き鳥専門ぎんねこ＝旭川市　：北海道新聞デジタル",
@@ -159,26 +177,35 @@
       "notes": ""
     },
     {
-      "claimId": "C18",
+      "claimId": "C20",
       "articleExcerpt": "店家自稱這醬汁從創業用到今天，是別處吃不到的味道",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
       "sourceQuote": "秘伝のタレは創業からの継ぎ足し、他では味わえない旨さです",
       "verdict": "verified",
-      "notes": "有「店家自稱」，沒有變成本站斷言。"
+      "notes": "保留「店家自稱」。"
     },
     {
-      "claimId": "C19",
-      "articleExcerpt": "不想吃醬汁的話也可以選鹽，或醬汁跟鹽各半。…烤豬肩排（チャップ焼き）店家就推薦點醬汁口味，還有把醬汁淋滿白飯的醬汁拌飯",
+      "claimId": "C21",
+      "articleExcerpt": "不想吃醬汁的話也可以選鹽，或醬汁跟鹽各半。這醬汁也不只用在新子燒上，店裡還有把醬汁淋滿白飯的醬汁拌飯",
       "sourceUrl": "https://www.ginneko.co.jp/osinagaki",
       "sourceTitle": "おしながき｜焼鳥専門ぎんねこ",
-      "sourceQuote": "味付け たれ、しお、ハーフ＆ハーフ／ちゃっぷ焼き…たれ (おすすめ)・しお／タレかけご飯 ご飯にぎんねこのタレをたっぷりかけました。",
+      "sourceQuote": "味付け たれ、しお、ハーフ＆ハーフ／タレかけご飯 ご飯にぎんねこのタレをたっぷりかけました。",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C20",
-      "articleExcerpt": "燒鳥專門銀貓不接受訂位，坐下來每人至少要點一杯飲料，也會收一道含座位費的小菜。官網有繁體中文頁",
+      "claimId": "C22",
+      "articleExcerpt": "燒鳥專門銀貓下午1點就開門，不用等到晚上就吃得到新子燒",
+      "sourceUrl": "https://www.ginneko.co.jp/",
+      "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
+      "sourceQuote": "営業時間 13:00〜22:00  月曜日定休",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C23",
+      "articleExcerpt": "這家不接受訂位，坐下來每人至少要點一杯飲料，也會收一道含座位費的小菜。官網有繁體中文頁",
       "sourceUrl": "https://www.ginneko.co.jp/index-tw",
       "sourceTitle": "焼鳥専門ぎんねこ（繁體中文頁）",
       "sourceQuote": "本店無提供預約服務。／每位顧客請至少點一杯飲品。／本店將提供每人一道小菜（含座位費500日圓）。",
@@ -186,8 +213,8 @@
       "notes": ""
     },
     {
-      "claimId": "C21",
-      "articleExcerpt": "銀貓的外帶只有新子燒、烤豬肩排和雞翅三樣，要在前一天以前打電話訂，付款只收現金",
+      "claimId": "C24",
+      "articleExcerpt": "銀貓的外帶只有新子燒、烤豬肩排（ちゃっぷ焼き）和雞翅三樣，要在前一天以前打電話訂，付款只收現金",
       "sourceUrl": "https://www.ginneko.co.jp/",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
       "sourceQuote": "お持ち帰りは現在、次の３種のみ…ご注文は前日までにお電話からお受けいたします。新子焼き／ちゃっぷ焼き／手羽先（繁中頁：外帶僅限現金支付）",
@@ -195,52 +222,52 @@
       "notes": ""
     },
     {
-      "claimId": "C22",
+      "claimId": "C25",
       "articleExcerpt": "吃過的人怎麼說：新子燒送上桌會先問要不要拍照，拍完才剪開",
       "sourceUrl": "https://4travel.jp/dm_shisetsu/10900170",
       "sourceTitle": "焼鳥専門 ぎんねこ クチコミ・アクセス・周辺情報｜旭川 - フォートラベル",
-      "sourceQuote": "4travel 最新8則（2021/08～2024/02）中3則提到先拍照再切；Hot Pepper 使用者3則中2則（2026/04、2018/04）同樣說法，另ご当地グルメガイド2020/08一則",
+      "sourceQuote": "4travel 最新8則中3則提到先拍照再切；Hot Pepper 使用者3則中2則（2026/04、2018/04）同樣說法",
       "verdict": "verified",
       "notes": "兩平台合計5則。"
     },
     {
-      "claimId": "C23",
-      "articleExcerpt": "吃過的人怎麼說：烤的這段時間，大多先點烤豬肩排（チャップ焼き）或幾支串燒配著吃，豬肩排軟嫩",
+      "claimId": "C26",
+      "articleExcerpt": "吃過的人怎麼說：烤的這段時間，先點烤豬肩排或幾支串燒配著吃",
       "sourceUrl": "https://4travel.jp/dm_shisetsu/10900170",
       "sourceTitle": "焼鳥専門 ぎんねこ クチコミ・アクセス・周辺情報｜旭川 - フォートラベル",
-      "sourceQuote": "4travel 最新8則中明寫「等的時候點串燒」1則（2022/07），另1則因為要等改點豬肩排；Hot Pepper 使用者1則（2026/04）邊吃豬肩排邊等。豬肩排軟嫩：4travel 1則、Hot Pepper 1則（講的是豬肩排丼）",
-      "verdict": "unsupported",
-      "notes": "「邊等邊點別的」兩平台合計約3則，勉強過門檻；但「大多」是比例說法，11則裡只有3則提到，撐不住；「豬肩排軟嫩」只有2則（其中1則是丼），不到3則。最小改法：刪「大多」與「，豬肩排軟嫩」，寫「烤的這段時間，先點烤豬肩排或幾支串燒配著吃」。"
+      "sourceQuote": "4travel：等的時候點串燒1則（2022/07）、因為要等改點豬肩排1則（2022/05）；Hot Pepper：邊吃豬肩排邊等1則（2026/04）",
+      "verdict": "verified",
+      "notes": "第 1 輪 C23 已解決：拿掉「大多」與「軟嫩」後，兩平台合計3則。"
     },
     {
-      "claimId": "C24",
-      "articleExcerpt": "吃過的人怎麼說：店很小，但店員隨和，一個人去也自在",
-      "sourceUrl": "https://4travel.jp/dm_shisetsu/10900170",
-      "sourceTitle": "焼鳥専門 ぎんねこ クチコミ・アクセス・周辺情報｜旭川 - フォートラベル",
-      "sourceQuote": "店小：4travel 3則、Hot Pepper 2則（2018、2020）；店員隨和：4travel 3則、Hot Pepper 2則（2026/04、2018/04）；一個人去自在：只有4travel 2則（2023/03、2022/11），Hot Pepper 沒有",
-      "verdict": "unsupported",
-      "notes": "前兩點達門檻；「一個人去也自在」只在一個平台。最小改法：刪「，一個人去也自在」。"
+      "claimId": "C27",
+      "articleExcerpt": "吃過的人怎麼說：店很小，但店員隨和",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000264638/report/",
+      "sourceTitle": "ぎんねこ酒場(和食)の口コミ | ホットペッパーグルメ",
+      "sourceQuote": "店小：4travel 3則、Hot Pepper 2則；店員隨和：4travel 3則、Hot Pepper 2則（2026/04、2018/04）",
+      "verdict": "verified",
+      "notes": "第 1 輪 C24 已解決。"
     },
     {
-      "claimId": "C25",
+      "claimId": "C28",
       "articleExcerpt": "吃過的人怎麼說：醬汁和鹽都有人愛，偏好鹽味的比較多",
       "sourceUrl": "https://www.hotpepper.jp/strJ000264638/report/",
       "sourceTitle": "ぎんねこ酒場(和食)の口コミ | ホットペッパーグルメ",
-      "sourceQuote": "偏好鹽：4travel 2則（2023/03、2022/07）、Hot Pepper 1則（2026/09）；兩種都說好吃：4travel 1則、Hot Pepper 1則；沒有人寫偏好醬汁",
-      "verdict": "verified",
-      "notes": "剛好3則，沒有寫成鹽比較好吃，可以。"
-    },
-    {
-      "claimId": "C26",
-      "articleExcerpt": "燒鳥專門銀貓 地址 北海道旭川市5条通7丁目右6；營業時間 13:00～22:00（最後點餐21:30）；公休 週一；停車用附近的收費停車場",
-      "sourceUrl": "https://www.ginneko.co.jp/",
-      "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
-      "sourceQuote": "〒070-0035 北海道旭川市5条通7丁目右6／13:00〜22:00  月曜日定休／駐車場は近隣の有料駐車場をご使用ください（最後點餐：Furarito 頁 L.O.21：30）",
+      "sourceQuote": "偏好鹽：4travel 2則、Hot Pepper 1則（2026/09）；兩種都說好吃：4travel 1則、Hot Pepper 1則；沒有人寫偏好醬汁",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C27",
+      "claimId": "C29",
+      "articleExcerpt": "燒鳥專門銀貓 地址 北海道旭川市5条通7丁目右6；營業時間 13:00～22:00（最後點餐21:30）；公休 週一；停車用附近的收費停車場",
+      "sourceUrl": "https://www.ginneko.co.jp/",
+      "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
+      "sourceQuote": "〒070-0035 北海道旭川市5条通7丁目右6／13:00〜22:00  月曜日定休／駐車場は近隣の有料駐車場をご使用ください（Furarito 頁 L.O.21：30）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C30",
       "articleExcerpt": "旭川站走路約11分鐘（燒鳥小巷5・7小路Furarito內）",
       "sourceUrl": "https://furari-to.net/access.html",
       "sourceTitle": "旭川 5・7小路 ふらりーとふらりーと |　アクセスマップ",
@@ -249,25 +276,25 @@
       "notes": ""
     },
     {
-      "claimId": "C28",
-      "articleExcerpt": "燒鳥爛漫…用柔軟的北海道伊達產的雞慢慢炭烤，醬汁甜度低又清爽，所以吃得出雞肉本身的鮮味",
+      "claimId": "C31",
+      "articleExcerpt": "燒鳥爛漫｜甜度低的清爽醬汁，吃得出伊達雞的鮮味；用柔軟的北海道伊達產的雞慢慢炭烤，醬汁甜度低又清爽，所以吃得出雞肉本身的鮮味",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5-%E3%82%89%E3%82%93%E3%81%BE%E3%82%93",
       "sourceTitle": "焼鳥 らんまん",
       "sourceQuote": "柔らかな道産伊達鶏をじっくり炭焼き。甘さ控えめのあっさりタレは肉の旨味がよく分かる",
       "verdict": "verified",
+      "notes": "「伊達雞的鮮味」＝道產伊達雞＋肉の旨味，成立。"
+    },
+    {
+      "claimId": "C32",
+      "articleExcerpt": "這醬汁是1946年創業傳下來的，店家也請客人把新子燒直接用手抓著，吸著手指吃",
+      "sourceUrl": "https://furari-to.net/shop/s_19.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
+      "sourceQuote": "1946年の創業以来しっかりと受け継がれてきたタレが味の決め手です。／名物の新子は手づかみで指をしゃぶりながらどうぞ。",
+      "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C29",
-      "articleExcerpt": "新子燒端上來，就直接用手抓著，吃到吸手指",
-      "sourceUrl": "https://furari-to.net/shop/s_19.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
-      "sourceQuote": "名物の新子は手づかみで指をしゃぶりながらどうぞ。",
-      "verdict": "verified",
-      "notes": "店家頁的吃法，不是吃的人的反應。"
-    },
-    {
-      "claimId": "C30",
+      "claimId": "C33",
       "articleExcerpt": "店裡保留昭和的氣氛，只有16個座位，是熟客的祕密基地",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
@@ -276,70 +303,61 @@
       "notes": ""
     },
     {
-      "claimId": "C31",
+      "claimId": "C34",
+      "articleExcerpt": "店家很重視客人之間的交流，晚上想在小店裡邊吃邊聊的話，很適合去這家",
+      "sourceUrl": "https://furari-to.net/shop/s_19.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
+      "sourceQuote": "お客様同士のつながりを大切にしていることから、常連さんの隠れ家的存在として親しまれているアットホームなお店です。／営業時間 17：30〜22：00",
+      "verdict": "verified",
+      "notes": "「很適合」是有事實撐的編輯判斷（店家自述重視客人之間的交流、16席小店、晚上才開），沒有評價口味，可以。"
+    },
+    {
+      "claimId": "C35",
       "articleExcerpt": "店主連雞內臟串都挑得很嚴，看不上眼的那天就不進貨，所以雞內臟串不是天天吃得到",
       "sourceUrl": "https://furari-to.net/shop/s_19.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
       "sourceQuote": "店主が厳しい目で吟味するもつは、気に入らなければ仕入れない日もあるほど。",
       "verdict": "verified",
-      "notes": "潤稿新加的推論：有不進貨的日子→不是天天有，邏輯成立。"
-    },
-    {
-      "claimId": "C32",
-      "articleExcerpt": "爛漫17:30才開門…營業時間 17:30～22:00；公休 週日；不能刷卡；沒有停車場",
-      "sourceUrl": "https://furari-to.net/shop/s_19.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
-      "sourceQuote": "営業時間 17：30〜22：00／定休日 日曜日／クレジットカード 不可／駐車場 なし",
-      "verdict": "verified",
-      "notes": "新子燒會頁寫 17:00～23:00，兩個店家方來源不一致；正文用 Furarito 頁（2026-12-04 重讀仍是 17:30～22:00），公休一致。重查時再比。"
-    },
-    {
-      "claimId": "C33",
-      "articleExcerpt": "燒鳥爛漫 訂位 打電話問（0166-23-7712）",
-      "sourceUrl": "https://furari-to.net/shop/s_19.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
-      "sourceQuote": "電話番号 0166-23-7712",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C34",
-      "articleExcerpt": "燒鳥泥鰍Yoshiya…招牌是續用了約90年的祕傳醬汁。…新子燒菜單上只寫「新子」，一樣是嫩雞半隻去烤，雞胸、雞腿、雞翅幾個部位不同的味道一次都吃得到",
-      "sourceUrl": "https://furari-to.net/shop/s_18.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
-      "sourceQuote": "約90年間、継ぎ足し育ててきた秘伝の「たれ」が自慢／新子 1,200円 若鶏の半身焼きです。むね肉、もも肉、手羽各部位の異なるおいしさを一度にすべて味わえます。",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C35",
-      "articleExcerpt": "店裡人氣第一的其實是烤豬肩排，一整片豬肉下去烤",
-      "sourceUrl": "https://furari-to.net/shop/s_18.html",
-      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
-      "sourceQuote": "チャップ 650円 豚肉の一枚焼き。…当店の一番人気です。",
-      "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C36",
-      "articleExcerpt": "Yoshiya下午3點半就開，比同一條巷子的燒鳥爛漫早兩個鐘頭",
+      "articleExcerpt": "爛漫 營業時間 17:30～22:00；公休 週日；不能刷卡；沒有停車場；訂位 打電話問（0166-23-7712）",
+      "sourceUrl": "https://furari-to.net/shop/s_19.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥 らんまん",
+      "sourceQuote": "電話番号 0166-23-7712／営業時間 17：30〜22：00／定休日 日曜日／クレジットカード 不可／駐車場 なし",
+      "verdict": "verified",
+      "notes": "新子燒會頁寫 17:00～23:00，兩個店家方來源不一致；正文用 Furarito 頁，重查時再比。"
+    },
+    {
+      "claimId": "C37",
+      "articleExcerpt": "燒鳥泥鰍Yoshiya…招牌是續用了約90年的祕傳醬汁。這家的新子燒菜單上只寫「新子」",
       "sourceUrl": "https://furari-to.net/shop/s_18.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
-      "sourceQuote": "営業時間 15：30〜21：30（L.O.20：30）（爛漫 17：30〜）",
+      "sourceQuote": "約90年間、継ぎ足し育ててきた秘伝の「たれ」が自慢／新子 1,200円 若鶏の半身焼きです。",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C37",
-      "articleExcerpt": "吧檯後面還有小包廂",
+      "claimId": "C38",
+      "articleExcerpt": "燒鳥泥鰍Yoshiya｜人氣第一的烤豬肩排；店裡人氣第一的其實是烤豬肩排，一整片豬肉直接下去烤",
       "sourceUrl": "https://furari-to.net/shop/s_18.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
-      "sourceQuote": "少人数で盛り上がりたい方は奥の小部屋をご案内いたします。",
-      "verdict": "incorrect",
-      "notes": "來源是「店的裡面（奥）有小房間」，沒說在吧檯後面；「吧檯後面」是潤稿加的。最小改法：「店裡面還有小包廂」。"
+      "sourceQuote": "チャップ 650円 豚肉の一枚焼き。子どもから年配の方まで幅広くお楽しみいただける当店の一番人気です。",
+      "verdict": "verified",
+      "notes": ""
     },
     {
-      "claimId": "C38",
+      "claimId": "C39",
+      "articleExcerpt": "店裡有11個吧檯座位，一個人去坐吧檯就好；幾個朋友一起去的話，店裡面還有小包廂",
+      "sourceUrl": "https://furari-to.net/shop/s_18.html",
+      "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
+      "sourceQuote": "収容人数 カウンター11席、小上がり4／少人数で盛り上がりたい方は奥の小部屋をご案内いたします。",
+      "verdict": "verified",
+      "notes": "第 1 輪 C37 已解決。"
+    },
+    {
+      "claimId": "C40",
       "articleExcerpt": "店名裡的泥鰍是夏天的季節料理，6月中旬到9月才吃得到，到了冬天12月到2月則換成鵪鶉",
       "sourceUrl": "https://furari-to.net/shop/s_18.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
@@ -348,8 +366,8 @@
       "notes": ""
     },
     {
-      "claimId": "C39",
-      "articleExcerpt": "Yoshiya 營業時間 15:30～21:30（最後點餐20:30）；公休 週日；不能刷卡；沒有停車場；電話 0166-22-1616",
+      "claimId": "C41",
+      "articleExcerpt": "Yoshiya 營業時間 15:30～21:30（最後點餐20:30）；公休 週日；不能刷卡；沒有停車場；訂位 打電話問（0166-22-1616）",
       "sourceUrl": "https://furari-to.net/shop/s_18.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
       "sourceQuote": "電話番号 0166-22-1616／営業時間 15：30〜21：30（L.O.20：30）／定休日 日曜日／クレジットカード 不可／駐車場 なし",
@@ -357,53 +375,62 @@
       "notes": ""
     },
     {
-      "claimId": "C40",
-      "articleExcerpt": "三代目Kan太郎（三代目 かん太郎）是旭川市區3條通的燒鳥店，人氣第一的是新子燒",
+      "claimId": "C42",
+      "articleExcerpt": "三代目Kan太郎（三代目 かん太郎）是旭川市區3條通的燒鳥店…人氣第一的是新子燒。這裡的新子燒叫「新子照燒」",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
       "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
       "sourceQuote": "人気NO.1 新子てり焼（新子燒會：●住所／旭川市3条通13丁目右1）",
       "verdict": "verified",
-      "notes": "日文原名以官網、新子燒會、glossary.json 的「三代目 かん太郎」為準，正文正確；names.md 的「三代目 Kan太郎」寫錯。"
-    },
-    {
-      "claimId": "C41",
-      "articleExcerpt": "這道新子燒用北海道伊達產的半隻嫩雞，以備長炭烤約20分鐘，裡面多汁、皮烤得脆，再沾店裡的醬汁",
-      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
-      "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
-      "sourceQuote": "北海道伊達産の若鳥の半身を備長炭でじっくりと約20分かけ中はジューシー皮はパリパリに焼き自慢のタレに付けた若鳥の半身焼きです。",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C42",
-      "articleExcerpt": "比起燒鳥專門銀貓至少要等30分鐘，這裡的新子燒烤得比較快，加上下午3點半就開，適合不想等太久的人",
-      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
-      "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
-      "sourceQuote": "約20分かけ（銀貓繁中頁：需30分鐘以上；新子燒會：営業時間／15:30～22:00）",
-      "verdict": "verified",
-      "notes": "潤稿新加的比較：20分鐘對30分鐘以上，兩邊都是店家寫的烤製時間，成立。"
+      "notes": "日文原名「三代目 かん太郎」與官網、glossary.json 一致。"
     },
     {
       "claimId": "C43",
-      "articleExcerpt": "端上來也不串籤，因為這家主張新子燒要用筷子吃",
-      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13958/",
-      "sourceTitle": "三代目かん太郎 - メニュー、ランチ・ディナー予算、、口コミ & アクセス & 周辺情報 | GOOD LUCK TRIP",
-      "sourceQuote": "串に刺さってない焼き鳥を箸で食べるスタイルを提唱している。",
-      "verdict": "incorrect",
-      "notes": "來源說的是燒鳥整體（不串籤、用筷子吃的燒鳥），不是針對新子燒；新子燒本來就是半隻雞、不串籤，「因為…」的因果是潤稿加的。最小改法：「這家提倡燒鳥不串籤、用筷子吃」。"
+      "articleExcerpt": "離旭川站前的行人徒步區平和通買物公園約5個丁目",
+      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d053286.html",
+      "sourceTitle": "旭川八景 | 旭川市",
+      "sourceQuote": "平和通買物公園は、昭和47年（1972年）に開設された全国初の恒久的な歩行者天国です。JR旭川駅から北へ約1km",
+      "verdict": "verified",
+      "notes": "「約5個丁目」由買物公園在7、8丁目之間（F1116）推得，合理。"
     },
     {
       "claimId": "C44",
-      "articleExcerpt": "另一個招牌是烤豬肩排（チャップ），把厚切的北海道產豬肩里肌用炭火慢烤，沾醬汁吃，很下飯",
-      "sourceUrl": "https://www.hokkaido-np.co.jp/article/1279525/",
-      "sourceTitle": "＜マチのこだわり味自慢＞チャップ　炭火でじっくり　三代目かん太郎＝旭川市：北海道新聞デジタル",
-      "sourceQuote": "炭火でじっくりと焼き上げた厚切りの北海道産豚肩ロース肉とタレが食欲をそそる。ご飯をかき込みたくなる。…「新子焼き」と並ぶ看板メニューだ。",
+      "articleExcerpt": "北海道伊達產的半隻嫩雞用備長炭烤約20分鐘，裡面多汁、皮脆",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
+      "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
+      "sourceQuote": "北海道伊達産の若鳥の半身を備長炭でじっくりと約20分かけ中はジューシー皮はパリパリに焼き自慢のタレに付けた",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C45",
-      "articleExcerpt": "店裡還有豬舌根（たんもと），一頭豬只取得到20克，所以數量有限",
+      "articleExcerpt": "再沾上1947年創業續到今天的醬汁，醬汁和清淡的雞胸肉特別搭",
+      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E4%B8%89%E4%BB%A3%E7%9B%AE-%E3%81%8B%E3%82%93%E5%A4%AA%E9%83%8E",
+      "sourceTitle": "三代目 かん太郎",
+      "sourceQuote": "昭和22年の創業から継ぎ足してきたタレは、淡泊なムネ肉との相性抜群です。",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C46",
+      "articleExcerpt": "不想等太久的話，這家很適合",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
+      "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
+      "sourceQuote": "約20分かけ（銀貓繁中頁：需30分鐘以上）",
+      "verdict": "verified",
+      "notes": "20分鐘對銀貓30分鐘以上，判斷有事實撐。"
+    },
+    {
+      "claimId": "C47",
+      "articleExcerpt": "這家也提倡燒鳥不串籤、用筷子吃",
+      "sourceUrl": "https://www.gltjp.com/ja/directory/item/13958/",
+      "sourceTitle": "三代目かん太郎 - メニュー、ランチ・ディナー予算、、口コミ & アクセス & 周辺情報 | GOOD LUCK TRIP",
+      "sourceQuote": "串に刺さってない焼き鳥を箸で食べるスタイルを提唱している。",
+      "verdict": "verified",
+      "notes": "第 1 輪 C43 已解決。"
+    },
+    {
+      "claimId": "C48",
+      "articleExcerpt": "三代目Kan太郎｜…一頭豬只取20克的豬舌根；店裡還有豬舌根（たんもと），一頭豬只取得到20克，所以數量有限",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
       "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
       "sourceQuote": "「たんもと」 とは豚の舌の根もとの部分です。豚一頭から20ｇしかとれない為、数量限定の一品",
@@ -411,44 +438,62 @@
       "notes": ""
     },
     {
-      "claimId": "C46",
-      "articleExcerpt": "三代目Kan太郎 地址 北海道旭川市3条通13丁目右1；營業時間 15:30～22:00（最後點餐21:00）；公休 週日",
-      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E4%B8%89%E4%BB%A3%E7%9B%AE-%E3%81%8B%E3%82%93%E5%A4%AA%E9%83%8E",
-      "sourceTitle": "三代目 かん太郎",
-      "sourceQuote": "●住所／旭川市3条通13丁目右1 ●営業時間／15:30～22:00（L.O.21:00） ●定休日／日曜日（官網公告也寫 15:30 ～ 22:00 (LO.21:00)）",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C47",
-      "articleExcerpt": "9月中旬到旭川的美食活動（食べマルシェ）擺攤時也休",
-      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/post-all/",
-      "sourceTitle": "投稿 | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
-      "sourceQuote": "2026年：9月19日～21日は食べマルシェ出店の為、お店はお休み…22日は振替でお休み／2025年：9月13日～15日",
-      "verdict": "verified",
-      "notes": ""
-    },
-    {
-      "claimId": "C48",
-      "articleExcerpt": "旭川市3條通13丁目，離平和通買物公園約5個丁目",
-      "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2100/d053286.html",
-      "sourceTitle": "旭川八景 | 旭川市",
-      "sourceQuote": "平和通買物公園は…JR旭川駅から北へ約1km",
-      "verdict": "verified",
-      "notes": "買物公園在7、8丁目之間（研究記錄 F1116 用店家官方地址推得），3条13丁目距約5個丁目，推算合理。另：資料來源清單把這頁標成「平和通買物公園｜旭川市」，實際頁名是「旭川八景｜旭川市」。"
-    },
-    {
       "claimId": "C49",
-      "articleExcerpt": "燒鳥居酒屋燒屋（焼鳥居酒屋 焼や）…新子燒用北海道產的半隻嫩雞，以備長炭和在地做的木炭慢慢烤，因為先切成幾個部位再烤，大約20分鐘就能上桌。醬汁偏濃，是用昆布、雞爪、蔗糖、男山的日本酒和本味醂調出來的",
-      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
-      "sourceTitle": "焼鳥居酒屋 焼や",
-      "sourceQuote": "北海道産の若鶏半身を備長炭と地元で作られた木炭でじっくり焼き、昆布やモミジ、キビ砂糖、男山の日本酒、本みりんなど…やや濃いめのタレ…鶏肉は部位ごとに切り分けて焼くので焼き時間は20分ほどで御提供できます。",
+      "articleExcerpt": "烤豬肩排丼加了北海道產的洋蔥一起用備長炭烤，洋蔥的甜味讓它吃起來和一般的豬肉丼不一樣",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/menu/",
+      "sourceTitle": "お品書き | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
+      "sourceQuote": "チャップ丼…北海道産の豚肩ロースと北海道産の玉ねぎを備長炭で焼き自慢のタレをたっぷり! 玉ねぎの甘みが加わることで豚丼とは違った味わいが生まれます。",
       "verdict": "verified",
       "notes": ""
     },
     {
       "claimId": "C50",
-      "articleExcerpt": "新子燒以外，店裡的招牌是一大塊的玉子燒，串燒也用炭火烤得外脆內多汁",
+      "articleExcerpt": "三代目Kan太郎 地址 北海道旭川市3条通13丁目右1；營業時間 15:30～22:00（最後點餐21:00）；公休 週日",
+      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E4%B8%89%E4%BB%A3%E7%9B%AE-%E3%81%8B%E3%82%93%E5%A4%AA%E9%83%8E",
+      "sourceTitle": "三代目 かん太郎",
+      "sourceQuote": "●住所／旭川市3条通13丁目右1 ●営業時間／15:30～22:00（L.O.21:00） ●定休日／日曜日",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C51",
+      "articleExcerpt": "9月中旬到旭川的美食活動（食べマルシェ）擺攤時也休",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/post-all/",
+      "sourceTitle": "投稿 | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」",
+      "sourceQuote": "2026年：9月19日～21日は食べマルシェ出店の為、お店はお休み／2025年：9月13日～15日",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C52",
+      "articleExcerpt": "燒鳥居酒屋燒屋｜昆布、雞爪調的濃醬新子燒；醬汁偏濃，是用昆布、雞爪、蔗糖、日本酒和本味醂調出來的",
+      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
+      "sourceTitle": "焼鳥居酒屋 焼や",
+      "sourceQuote": "昆布やモミジ、キビ砂糖、男山の日本酒、本みりんなど素材選びにこだわったやや濃いめのタレ",
+      "verdict": "verified",
+      "notes": "「日本酒」：原文是男山（旭川酒廠）的日本酒，只寫日本酒沒有錯。"
+    },
+    {
+      "claimId": "C53",
+      "articleExcerpt": "新子燒用北海道產的半隻嫩雞，以備長炭和在地做的木炭慢慢烤",
+      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
+      "sourceTitle": "焼鳥居酒屋 焼や",
+      "sourceQuote": "北海道産の若鶏半身を備長炭と地元で作られた木炭でじっくり焼き",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C54",
+      "articleExcerpt": "這家先把雞切成幾個部位再烤，所以上桌比整塊烤的快",
+      "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
+      "sourceTitle": "焼鳥居酒屋 焼や",
+      "sourceQuote": "鶏肉は部位ごとに切り分けて焼くので焼き時間は20分ほどで御提供できます。",
+      "verdict": "verified",
+      "notes": "原文「因為切開烤，所以20分鐘左右就能上桌」，隱含比整塊烤快；推論成立。"
+    },
+    {
+      "claimId": "C55",
+      "articleExcerpt": "燒屋…還有大塊玉子燒；店裡的招牌是一大塊的玉子燒，串燒也用炭火烤得外脆內多汁",
       "sourceUrl": "https://www.hotpepper.jp/strJ000265030/food/",
       "sourceTitle": "居酒屋 焼や(居酒屋)のメニュー | ホットペッパーグルメ",
       "sourceQuote": "焼や名物の大きな玉子焼き／炭火の絶妙な火加減で焼き上げる一本一本は、外はカリっと中はジューシー",
@@ -456,26 +501,26 @@
       "notes": ""
     },
     {
-      "claimId": "C51",
-      "articleExcerpt": "燒屋從JR東旭川站走路約7到8分鐘，店在2樓，開車去也有停車場…可以刷卡",
+      "claimId": "C56",
+      "articleExcerpt": "燒屋不在旭川市中心，而是開在旭山動物園附近的東旭川；從JR東旭川站走路約7到8分鐘，店在2樓，開車去也有停車場…可以刷卡",
       "sourceUrl": "https://www.hotpepper.jp/strJ000265030/",
       "sourceTitle": "居酒屋 焼や(永山・末広・春光周辺/居酒屋)＜ネット予約可＞ | ホットペッパーグルメ",
-      "sourceQuote": "北海道旭川市東旭川北１条５－８－２０　2階／JR東旭川駅から徒歩約7～8分です。／駐車場 あり／クレジットカード 利用可",
+      "sourceQuote": "北海道旭川市東旭川北１条５－８－２０　2階／JR東旭川駅から徒歩約7～8分です。／駐車場 あり／クレジットカード 利用可／東旭川駅　動物園近く",
       "verdict": "verified",
-      "notes": "Hot Pepper 店家頁（2025/11/26 更新），地址、時間、公休和新子燒會頁一致；燒屋有官方 Instagram（要登入讀不到）。"
+      "notes": "Hot Pepper 店家頁（2025/11/26 更新），地址、時間、公休和新子燒會頁一致。"
     },
     {
-      "claimId": "C52",
-      "articleExcerpt": "這家可以在Hot Pepper網站上網路訂位，當天晚上9點前都還訂得到",
+      "claimId": "C57",
+      "articleExcerpt": "可以在Hot Pepper網站上網路訂位，當天晚上9點前都還訂得到",
       "sourceUrl": "https://www.hotpepper.jp/strJ000265030/",
       "sourceTitle": "居酒屋 焼や(永山・末広・春光周辺/居酒屋)＜ネット予約可＞ | ホットペッパーグルメ",
-      "sourceQuote": "即予約  来店日の当日21時まで受付 ※曜日、コースによって締切が異なる場合があります。",
+      "sourceQuote": "即予約  来店日の当日21時まで受付",
       "verdict": "verified",
       "notes": ""
     },
     {
-      "claimId": "C53",
-      "articleExcerpt": "燒鳥居酒屋燒屋 地址 東旭川北1条5丁目8-20 2階；營業時間 17:30～24:00（最後點餐23:00）；公休 週日",
+      "claimId": "C58",
+      "articleExcerpt": "燒屋 地址 東旭川北1条5丁目8-20 2階；營業時間 17:30～24:00（最後點餐23:00）；公休 週日",
       "sourceUrl": "https://www.shinkoyaki.com/kaiin/%E7%84%BC%E9%B3%A5%E5%B1%85%E9%85%92%E5%B1%8B-%E7%84%BC%E3%82%84",
       "sourceTitle": "焼鳥居酒屋 焼や",
       "sourceQuote": "●住所／旭川市東旭川北1条5丁目8-20 ●営業時間／17:30〜深夜12:00 ●定休日／日曜日（Hot Pepper：料理L.O. 23:00、2階）",
@@ -483,17 +528,26 @@
       "notes": ""
     },
     {
-      "claimId": "C54",
-      "articleExcerpt": "鳥料理小野木是旭川的雞料理專門店，開在東旭川往旭山動物園的動物園通上，離動物園開車大約5分鐘。…招牌就不只新子燒，還有千鳥炸（千鳥揚げ）、雞肉鍋和雞肉壽喜燒",
+      "claimId": "C59",
+      "articleExcerpt": "鳥料理小野木是旭川的雞料理專門店，開在東旭川往旭山動物園的動物園通上，離動物園開車大約5分鐘…招牌就不只新子燒，還有一道炸物（千鳥揚げ）、雞肉鍋和雞肉壽喜燒",
       "sourceUrl": "http://www.onoki.org/",
       "sourceTitle": "鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
-      "sourceQuote": "千鳥揚げ、新子焼き、鶏鍋、とりスキ焼など鳥料理の専門店…旭川市東旭川北一条六丁目10－27 動物園通り（アクセス：旭山動物園より車で５分）",
+      "sourceQuote": "千鳥揚げ、新子焼き、鶏鍋、とりスキ焼など鳥料理の専門店…動物園通り（アクセス：旭山動物園より車で５分）",
       "verdict": "verified",
-      "notes": ""
+      "notes": "「一道炸物」只取菜名的「揚げ」，沒有多說，成立。"
     },
     {
-      "claimId": "C55",
-      "articleExcerpt": "小野木則是中午11點就開…平日只開到下午3點，週末才開到晚上8點半",
+      "claimId": "C60",
+      "articleExcerpt": "店裡除了吧檯和小上架，還有能坐60個人的大廣間，吃飯時看得到庭園",
+      "sourceUrl": "https://onoki.org/goannai.html",
+      "sourceTitle": "ご案内・鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
+      "sourceQuote": "カウンターやこ上がりをご用意しております。／60名様まで収容可能な大広間、四季折々で違った表情を見せる庭を眺めながらゆっくり、くつろいでいただければ",
+      "verdict": "verified",
+      "notes": "原文在「ご案内」頁，不在首頁（事實表 F1319 的網址寫首頁）。"
+    },
+    {
+      "claimId": "C61",
+      "articleExcerpt": "小野木中午11點就開…不過平日只開到下午3點，週末才開到晚上8點半，所以想在這裡吃晚餐要排在週末",
       "sourceUrl": "http://www.onoki.org/access.html",
       "sourceTitle": "アクセス地図・鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
       "sourceQuote": "平日 １１：００～１５：００（お持ち帰りのみ１８：００まで対応） 週末 １１：００～２０：３０（ラストオーダー１９：３０）",
@@ -501,8 +555,8 @@
       "notes": ""
     },
     {
-      "claimId": "C56",
-      "articleExcerpt": "新子燒和千鳥炸都有一人份的外帶，只買外帶要先打電話訂；在店裡吃完還想帶回去的話，用餐時跟店家說，離開時就會拿到剛做好的",
+      "claimId": "C62",
+      "articleExcerpt": "新子燒和那道炸物都有一人份的外帶，只買外帶要先打電話訂；在店裡吃完還想帶回去的話，用餐時跟店家說，離開時就會拿到剛做好的",
       "sourceUrl": "http://www.onoki.org/omochikaeri.html",
       "sourceTitle": "お持ち帰り、お土産・鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
       "sourceQuote": "お持ち帰りのみのお客様はお電話0166-36-1146にてご予約下さい。お食事後のお土産のお客様は、お食事中にお申し付け頂けましたら、お帰り時に作り立てをお渡し致します。／千鳥揚げ（一人前）／新子焼き（一人前）",
@@ -510,8 +564,8 @@
       "notes": ""
     },
     {
-      "claimId": "C57",
-      "articleExcerpt": "訂位只接受直接打電話或到店，透過代訂服務或AI訂的都不算數…只接受打電話（0166-36-1146）或到店",
+      "claimId": "C63",
+      "articleExcerpt": "訂位只接受直接打電話或到店，透過代訂服務或AI訂的都不算數；只接受打電話（0166-36-1146）或到店",
       "sourceUrl": "http://www.onoki.org/topics.php",
       "sourceTitle": "お知らせ・鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
       "sourceQuote": "直接、当店へお電話いただくか、こちらにお越しいただきご予約されるかの二通りのご予約のみ…AIなどでの予約、代行サービスからの予約は不成立 電話　0166-36-1146",
@@ -519,7 +573,7 @@
       "notes": ""
     },
     {
-      "claimId": "C58",
+      "claimId": "C64",
       "articleExcerpt": "從旭川站附近的平和通買物公園搭40號或47號巴士大約40分鐘，冬天和旅遊旺季路上會更花時間",
       "sourceUrl": "http://www.onoki.org/access.html",
       "sourceTitle": "アクセス地図・鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
@@ -528,16 +582,16 @@
       "notes": ""
     },
     {
-      "claimId": "C59",
-      "articleExcerpt": "小野木 公休 週二、每月第1和第3個週一（週一遇假日照開，另外擇日休），另有不定休",
+      "claimId": "C65",
+      "articleExcerpt": "小野木 公休 週二、每月第1和第3個週一（週一遇假日照開，另外擇日休），另外有不定期公休",
       "sourceUrl": "http://www.onoki.org/topics.php",
       "sourceTitle": "お知らせ・鳥料理　小野木～北海道旭川市～旭山動物園通で千鳥揚げ、新子焼き、すき焼、鳥鍋などの鶏料理専門店",
-      "sourceQuote": "2024年9月より 現在の毎週火曜と第３月曜日に加え 第１月曜日も定休日といたしました なお、月曜日が祝日の場合は営業し 予約状況をみて別日に休業（交通頁：火曜日・第3月曜日・不定休あり）",
+      "sourceQuote": "2024年9月より 現在の毎週火曜と第３月曜日に加え 第１月曜日も定休日といたしました なお、月曜日が祝日の場合は営業し 予約状況をみて別日に休業（交通頁：不定休あり）",
       "verdict": "verified",
-      "notes": "兩處衝突：交通頁只寫週二、第3個週一；2024-09-04 公告加了第1個週一。以較新的公告為準，正文寫法正確（不定休取自交通頁）。"
+      "notes": "以較新的 2024-09 公告為準。"
     },
     {
-      "claimId": "C60",
+      "claimId": "C66",
       "articleExcerpt": "小野木 地址 北海道旭川市東旭川北1条6丁目10-27；旭川站開車30分鐘；有停車場",
       "sourceUrl": "https://www.atca.jp/menberinfo/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E9%B3%A5%E6%96%99%E7%90%86%E5%B0%8F%E9%87%8E%E6%9C%A8/",
       "sourceTitle": "鳥料理　小野木 | 一般社団法人　旭川観光コンベンション協会",
@@ -546,25 +600,52 @@
       "notes": ""
     },
     {
-      "claimId": "C61",
+      "claimId": "C67",
+      "articleExcerpt": "新子燒要等一段時間才上桌，三代目Kan太郎和東旭川的燒鳥居酒屋燒屋大約20分鐘，燒鳥專門銀貓至少30分鐘，忙的時候會等到1小時以上",
+      "sourceUrl": "https://www.ginneko.co.jp/index-tw",
+      "sourceTitle": "焼鳥専門ぎんねこ（繁體中文頁）",
+      "sourceQuote": "下單後開始炭烤，需30分鐘以上，繁忙時段可能需1小時以上。（Kan太郎：約20分かけ／燒屋：焼き時間は20分ほどで御提供できます）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C68",
+      "articleExcerpt": "可以，燒鳥專門銀貓的一人份和燒鳥泥鰍Yoshiya的一份都是半隻雞，所以一個人也點得到一份，這兩家也都有吧檯可以坐",
+      "sourceUrl": "https://www.ginneko.co.jp/",
+      "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店",
+      "sourceQuote": "新子焼き 一人前 2,000円 北海道中札内産生若鶏の半身／30席(カウンター12席…)（Furarito よしや頁：新子 若鶏の半身焼き／カウンター11席）",
+      "verdict": "verified",
+      "notes": ""
+    },
+    {
+      "claimId": "C69",
       "articleExcerpt": "燒鳥爛漫和燒鳥泥鰍Yoshiya都不能刷卡，燒鳥專門銀貓的外帶也只收現金…東旭川的燒鳥居酒屋燒屋可以刷卡",
       "sourceUrl": "https://furari-to.net/shop/s_18.html",
       "sourceTitle": "旭川 5・7小路 ふらりーと | 焼鳥どじょう よしや",
       "sourceQuote": "クレジットカード 不可（爛漫頁同；銀貓繁中頁：外帶僅限現金支付；Hot Pepper 燒屋：クレジットカード 利用可）",
       "verdict": "verified",
-      "notes": "另：Furarito 銀貓頁寫店內「クレジットカード 可」，正文只說外帶收現金，沒有矛盾。"
+      "notes": ""
     },
     {
-      "claimId": "C62",
-      "articleExcerpt": "各家休的日子不一樣。燒鳥專門銀貓新年要配合生雞肉進貨才開店，所以2025年底是12月31日休到1月6日",
+      "claimId": "C70",
+      "articleExcerpt": "燒鳥專門銀貓和三代目Kan太郎年底年初都會休幾天，而且休的日子不一樣",
+      "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/post-all/page/2/",
+      "sourceTitle": "投稿 | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」 - Part 2",
+      "sourceQuote": "Kan太郎：2024年 1/1 ～ 1/5 休（2025年底沒有公告）；銀貓：2025年 12月31日から1月6日まで休",
+      "verdict": "unsupported",
+      "notes": "「都會休」是每年都這樣的說法，但兩家各只查到一年的公告（銀貓 2025、Kan太郎 2024），照「只查到一季的公告，只寫那一季、不寫每年」不能這樣寫。最小改法：「都會休幾天」改成「都休過幾天」，或改成「燒鳥專門銀貓和三代目Kan太郎年底年初休的日子不一樣」。"
+    },
+    {
+      "claimId": "C71",
+      "articleExcerpt": "燒鳥專門銀貓新年要等沒冷凍的肉進貨才開店，所以2025年底是12月31日休到1月6日",
       "sourceUrl": "https://www.ginneko.co.jp/osirase/20251231",
       "sourceTitle": "焼鳥専門ぎんねこ｜昭和25年創業、焼鳥一筋、旭川名物“新子焼き”のお店（年末年始の休業日のお知らせ）",
-      "sourceQuote": "12月31日（水）から1月6日（火）までお休みをいただきます。新年は生のお肉の入荷に合わせて、1月7日（水）13時から営業いたします。",
-      "verdict": "incorrect",
-      "notes": "原文是「生のお肉」（生肉，銀貓也賣豬肉），不是「生雞肉」。最小改法：「生雞肉」改成「生肉」。「各家休的日子不一樣」（潤稿新加）以兩家不同年份的公告推得，可接受。"
+      "sourceQuote": "12月31日（水）から1月6日（火）までお休みをいただきます。新年は生のお肉の入荷に合わせて、1月7日（水）13時から営業いたします。（首頁：北海道産の冷凍していない生のお肉だけを使用）",
+      "verdict": "verified",
+      "notes": "第 1 輪 C62 已解決。「生のお肉」照銀貓官網自己的用法（冷凍していない生のお肉）讀成沒冷凍的肉，成立。"
     },
     {
-      "claimId": "C63",
+      "claimId": "C72",
       "articleExcerpt": "三代目Kan太郎2024年底則是12月29日到31日只交預約好的外帶，1月1日到5日休息",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/post-all/page/2/",
       "sourceTitle": "投稿 | 三代目 かん太郎　- 創業昭和22年　旭川名物「新子焼き」 - Part 2",
@@ -573,7 +654,7 @@
       "notes": ""
     },
     {
-      "claimId": "C64",
+      "claimId": "C73",
       "articleExcerpt": "看更多：旭山動物園｜門票、開放時間與怎麼去",
       "sourceUrl": "https://offpathnotes.com/places/asahikawa/asahiyama-zoo/",
       "sourceTitle": "旭山動物園門票、交通與開放時間，企鵝散步什麼時候有 - 繞路筆記",
@@ -582,46 +663,46 @@
       "notes": ""
     },
     {
-      "claimId": "C65",
+      "claimId": "C74",
       "articleExcerpt": "看更多：旭川美食｜成吉思汗與過年營業",
       "sourceUrl": "https://offpathnotes.com/places/asahikawa/food/",
       "sourceTitle": "旭川美食吃什麼？拉麵、新子燒、成吉思汗去哪吃 - 繞路筆記",
       "sourceQuote": "旭川成吉思汗推薦3選｜厚切、一人份、檸檬鹽，三家各有吃法／12月31日到1月2日，旭川哪些餐廳會休？",
       "verdict": "verified",
-      "notes": "線上版有這兩節；若美食頁改成總覽時拿掉成吉思汗細節或過年表，這行說明要跟著改。"
+      "notes": "美食頁改成總覽時若拿掉這兩塊，說明要跟著改。"
     },
     {
-      "claimId": "C66",
+      "claimId": "C75",
       "articleExcerpt": "看更多：旭川拉麵｜各家湯頭與拉麵村",
       "sourceUrl": "https://offpathnotes.com/places/asahikawa/food/ramen/",
       "sourceTitle": "找不到頁面｜繞路筆記",
       "sourceQuote": "content-production/asahikawa-ramen/reader-preview.md 小標題：旭川拉麵推薦6選｜從醬油雙湯頭到清湯鹽味／旭川拉麵村｜7家拉麵店在同一處",
       "verdict": "verified",
-      "notes": "線上目前 404（還沒上線）；照封包小標題對，說明成立。本頁要等〈旭川拉麵〉上線後才上線，或先拿掉這行。"
+      "notes": "線上目前仍 404；本頁要等〈旭川拉麵〉上線後才上線，或先拿掉這行。"
     },
     {
-      "claimId": "C67",
-      "articleExcerpt": "seoDescription：旭川新子燒是帶翅膀的半隻嫩雞烤過再調味的百年美食",
+      "claimId": "C76",
+      "articleExcerpt": "seoDescription：新子燒是帶翅膀的半隻嫩雞烤過再調味、被文化廳認定為未來百年美食的旭川名物。整理燒鳥小巷5・7小路Furarito的三家、市區的三代目Kan太郎與旭山動物園附近兩家，各家的雞與醬汁怎麼選",
       "sourceUrl": "https://www.bunka.go.jp/seisaku/shokubunka/foodculture/hyakunenfood/jirei/list_sa.html",
       "sourceTitle": "さ 名前別100年フード一覧",
       "sourceQuote": "未来の100年フード部門〜目指せ、100年！〜 令和3年度認定 新子焼き",
-      "verdict": "incorrect",
-      "notes": "同 C8：認定的是「未來的100年美食」部門，寫「百年美食」強度過頭。最小改法：「…烤過再調味、被文化廳認定為未來百年美食的旭川名物」或刪「的百年美食」。"
+      "verdict": "verified",
+      "notes": "第 1 輪 C67 已解決。"
     },
     {
-      "claimId": "C68",
-      "articleExcerpt": "excerpt：一個人也點得到一份，銀貓至少要等30分鐘、不接受訂位，Kan太郎與燒屋約20分鐘上桌，去旭山動物園那天可以在東旭川的小野木吃午餐，燒屋則能網路訂晚餐",
-      "sourceUrl": "https://www.ginneko.co.jp/index-tw",
-      "sourceTitle": "焼鳥専門ぎんねこ（繁體中文頁）",
-      "sourceQuote": "需30分鐘以上／本店無提供預約服務（Kan太郎約20分、燒屋20分ほど；小野木 11:00～；Hot Pepper 燒屋 即予約）",
+      "claimId": "C77",
+      "articleExcerpt": "excerpt：新子燒是旭川的名物，帶翅膀的半隻嫩雞用炭火烤，被日本文化廳認定為「未來的百年美食」。市中心的燒鳥小巷5・7小路Furarito裡有三家在賣，去旭山動物園那天，東旭川的鳥料理小野木中午就開，燒鳥居酒屋燒屋晚上可以網路訂位",
+      "sourceUrl": "https://www.bunka.go.jp/seisaku/shokubunka/foodculture/hyakunenfood/jirei/list_sa.html",
+      "sourceTitle": "さ 名前別100年フード一覧",
+      "sourceQuote": "未来の100年フード部門 令和3年度認定 新子焼き（小野木：11:00～；Hot Pepper 燒屋：即予約、17:30～）",
       "verdict": "verified",
       "notes": ""
     }
   ],
   "summary": {
-    "verified": 60,
-    "incorrect": 6,
-    "unsupported": 2,
+    "verified": 76,
+    "incorrect": 0,
+    "unsupported": 1,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
