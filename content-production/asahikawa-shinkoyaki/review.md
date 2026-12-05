@@ -1,7 +1,7 @@
 # 驗收紀錄：asahikawa-shinkoyaki（2026-12-05，單一料理專頁的樣本）
 
 - 文章：`content-production/asahikawa-shinkoyaki/reader-preview.md`（旭川新子燒去哪吃？燒鳥小巷到旭山動物園6家推薦）
-- SHA-256（換行統一成 LF 後計算）：`a51425a69ca8a7bad881806d03de488c810f3dff26ca640b2a10c6a0b00f8c37`
+- SHA-256（換行統一成 LF 後計算）：`72ba25f89df19e14b47e21a01f0399955328927c0bed71ceac1a39bf9e94b3d9`
 - 起因：Darren 2026-12-04 決定特色美食獨立成頁（AGENTS.md「特色美食獨立成頁、美食頁改成總覽」），從〈旭川美食〉拆出來。研究與拆頁依據在 `content-experiments/food-page-study-2026-12-02/`；作者模型盲測在 `content-experiments/author-compare-2026-12-04/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；流程照 `content-automation/food-writer.md`（草稿）；規格 `spec.md`。
 - 研究：1 位研究者（`reference-review.md`、`names.md`、`research-notes.md`、`gaps.md`）。
@@ -30,3 +30,14 @@
 - 還沒登記成頁型範本（要 Darren 看過線上版、親口說可以）。
 - 新事實在封包 `reference-review.md`，還沒進地點事實表與維護資料庫的到期重查。
 - `gaps.md` 的缺口留給之後重查。
+
+## 2026-12-05 照每家店固定模板重排
+
+- 起因：Darren 2026-12-05 同意料理專頁每家店套同一個模板（AGENTS.md「料理專頁每家店套同一個模板」，`content-automation/food-writer.md`「每家店的固定模板」）。
+- 作者：1 位作者子代理（Opus 5.5）照模板重排並補研究（`template-notes.md`，改前在 `before-template-reader-preview.md`）。
+- 事實查核：1 個事實查核子代理（Opus 5.5，不是作者），重開新事實的來源、逐句比對改前改後，共 2 輪（`fact-check-template-round1.md` 起），最後一輪 83 項 claim 全部 verified；協調者只套用查核者與驗收者給的最小改法，改過的句子都送回複查。
+- 讀者驗收：1 個驗收者子代理（Opus 5.5，只讀成品），逐家確認讀完找得到地址、地圖、怎麼去、營業時間、公休、訂位、付款，並用兩個情境各排一次（`reader-acceptance-template.md`）：`acceptable`。
+- 程式檢查：`fact_tags.py` tags_clear、`check-voice.mjs --final` 通過、`audit_answer_first.py` `mechanical_clear`、`validate-fact-check.mjs` 通過、`heading_review.py` headings_applied。
+- 事實查核結論：`verified`。
+
+`ready_for_user_preview`
