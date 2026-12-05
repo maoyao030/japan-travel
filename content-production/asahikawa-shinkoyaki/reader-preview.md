@@ -171,7 +171,7 @@
 
 看更多：[旭川美食](/places/asahikawa/food/)｜成吉思汗與過年營業
 
-看更多：[旭川拉麵](/places/asahikawa/food/ramen/)｜各家湯頭與拉麵村
+看更多：[旭川拉麵](/places/asahikawa/food-ramen/)｜各家湯頭與拉麵村
 
 ## 延伸資料
 
