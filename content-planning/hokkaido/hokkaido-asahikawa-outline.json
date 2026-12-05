@@ -925,112 +925,86 @@
       "placeId": "asahikawa",
       "targetPath": "/places/asahikawa/food/",
       "primaryQuery": "旭川美食",
-      "secondaryQueries": [
-        "旭川美食推薦",
-        "旭川拉麵村",
-        "旭川成吉思汗大黑屋"
-      ],
-      "h1": "旭川美食推薦，旭川拉麵、成吉思汗與新子燒去哪吃",
+      "secondaryQueries": [],
+      "h1": "旭川美食吃什麼？拉麵、新子燒、成吉思汗去哪吃",
       "mustAnswer": [
-        "旭川拉麵是什麼、拉麵村怎麼去",
-        "成吉思汗大黑屋在哪、要不要預約",
-        "新子燒、鹽荷爾蒙等在地料理",
-        "晚上去哪吃喝",
-        "伴手禮去哪買"
+        "到旭川要吃哪幾樣、各適合哪一餐、代表的店是哪幾家",
+        "旭川拉麵、新子燒、成吉思汗、鹽味豬內臟、炸魷魚腳丼各好在哪、去哪吃（細節連到料理專頁）",
+        "在旭川一天怎麼吃、晚上去哪續攤",
+        "12月31日到1月2日哪些店會休"
       ],
       "headings": [
         {
           "level": 2,
-          "text": "旭川美食推薦，旭川拉麵與百名店",
-          "facts": [
-            "asahikawa:F86",
-            "asahikawa:F103"
-          ],
-          "answers": [
-            0
-          ]
-        },
-        {
-          "level": 3,
-          "text": "旭川拉麵村怎麼去、有哪幾家",
-          "facts": [
-            "asahikawa:F87",
-            "asahikawa:F88",
-            "asahikawa:F89",
-            "asahikawa:F90",
-            "asahikawa:F91",
-            "asahikawa:F92"
-          ],
+          "text": "到旭川要吃哪幾樣？",
+          "facts": [],
           "answers": [
             0
           ]
         },
         {
           "level": 2,
-          "text": "旭川成吉思汗大黑屋怎麼訂位",
-          "facts": [
-            "asahikawa:F93",
-            "asahikawa:F94",
-            "asahikawa:F95"
-          ],
+          "text": "旭川拉麵｜說到醬油拉麵就是旭川",
+          "facts": [],
           "answers": [
             1
           ]
         },
         {
           "level": 2,
-          "text": "旭川的在地料理，新子燒、鹽荷爾蒙與炸花枝腳丼",
-          "facts": [
-            "asahikawa:F96",
-            "asahikawa:F98",
-            "asahikawa:F99"
-          ],
+          "text": "旭川新子燒｜旭川人過聖誕節吃的半隻烤雞",
+          "facts": [],
           "answers": [
-            2
-          ]
-        },
-        {
-          "level": 3,
-          "text": "5・7小路Furarito的新子燒",
-          "facts": [
-            "asahikawa:F97"
-          ],
-          "answers": [
-            2
-          ]
-        },
-        {
-          "level": 3,
-          "text": "旭川醬油炒麵",
-          "facts": [
-            "asahikawa:F100"
-          ],
-          "answers": [
-            2
+            1
           ]
         },
         {
           "level": 2,
-          "text": "旭川晚上去哪吃，三六街與屋台村",
-          "facts": [
-            "asahikawa:F101",
-            "asahikawa:F102",
-            "asahikawa:F104"
-          ],
+          "text": "旭川成吉思汗｜大黑屋從旭川起家，台北也有分店",
+          "facts": [],
           "answers": [
+            1
+          ]
+        },
+        {
+          "level": 2,
+          "text": "旭川鹽味豬內臟｜炭火燒肉七輪屋的薄切蔥鹽內臟",
+          "facts": [],
+          "answers": [
+            1
+          ]
+        },
+        {
+          "level": 2,
+          "text": "旭川炸魷魚腳丼｜甜鹹醬汁配Q彈魷魚腳的蓋飯",
+          "facts": [],
+          "answers": [
+            1
+          ]
+        },
+        {
+          "level": 2,
+          "text": "旭川美食怎麼排進行程？",
+          "facts": [],
+          "answers": [
+            2,
             3
           ]
         },
         {
-          "level": 2,
-          "text": "旭川伴手禮，醬油、地酒與休息站",
-          "facts": [
-            "asahikawa:F103",
-            "asahikawa:F76",
-            "asahikawa:F82"
-          ],
+          "level": 3,
+          "text": "從早餐到宵夜，在旭川一天怎麼吃？",
+          "facts": [],
           "answers": [
-            4
+            2
+          ]
+        },
+        {
+          "level": 3,
+          "text": "12月31日到1月2日，旭川哪些餐廳會休？",
+          "facts": [],
+          "answers": [
+            3
           ]
         }
       ],
@@ -4459,7 +4433,7 @@
     },
     {
       "topicKey": "asahikawa-food-list",
-      "description": "旭川拉麵、成吉思汗、在地料理、鬧區與伴手禮",
+      "description": "旭川要吃哪幾樣的總覽（拉麵、新子燒、成吉思汗、鹽味豬內臟、炸魷魚腳丼）、一天怎麼吃與過年哪些店休",
       "owner": "asahikawa-food",
       "summarizedBy": [
         "asahikawa"
@@ -4725,10 +4699,26 @@
     {
       "from": "asahikawa-food",
       "to": "asahikawa",
-      "section": "旭川美食推薦，先吃旭川拉麵",
-      "purpose": "開頭連回地點主頁",
-      "sentence": "還沒決定旭川要排幾天，可以先看旭川自由行怎麼排。",
-      "anchor": "旭川自由行怎麼排"
+      "section": "開頭",
+      "purpose": "開頭第一次出現的地名連回地點主頁",
+      "sentence": "旭川位在北海道幾乎正中央，是北海道的第二大城。",
+      "anchor": "旭川"
+    },
+    {
+      "from": "asahikawa-food",
+      "to": "asahikawa-stay",
+      "section": "從早餐到宵夜，在旭川一天怎麼吃？",
+      "purpose": "晚上續攤之後住哪，接住宿頁",
+      "sentence": "看更多：旭川住宿｜站前與市中心的飯店比較",
+      "anchor": "旭川住宿"
+    },
+    {
+      "from": "asahikawa-food",
+      "to": "asahikawa",
+      "section": "12月31日到1月2日，旭川哪些餐廳會休？",
+      "purpose": "頁尾連回地點主頁",
+      "sentence": "看更多：旭川｜幾月去與自由行怎麼排",
+      "anchor": "旭川"
     },
     {
       "from": "asahikawa-weather",
@@ -5016,22 +5006,6 @@
       "purpose": "站前各站牌位置在交通頁",
       "sentence": "第一次在站前找車容易繞路，旭川交通整理了站前每個乘車處的位置，也寫了往各地的車在哪一號搭。",
       "anchor": "旭川交通"
-    },
-    {
-      "from": "asahikawa-food",
-      "to": "asahiyama-zoo",
-      "section": "旭川拉麵村怎麼去、有哪幾家",
-      "purpose": "拉麵村和動物園順路",
-      "sentence": "同一天想把動物園排進去，拉麵村開車過去約15分鐘，開園時間、門票與園內怎麼逛，另外整理在旭山動物園那一頁。",
-      "anchor": "旭山動物園"
-    },
-    {
-      "from": "asahikawa-food",
-      "to": "asahikawa-sights",
-      "section": "旭川伴手禮，醬油、地酒與休息站",
-      "purpose": "酒藏參觀在景點頁",
-      "sentence": "除了買酒還想看看酒藏，兩家酒造怎麼參觀、怎麼去，收在旭川景點的酒造一節。",
-      "anchor": "旭川景點"
     },
     {
       "from": "asahikawa-weather",
@@ -5741,25 +5715,25 @@
     {
       "from": "asahikawa-food",
       "to": "asahikawa-ramen",
-      "section": "旭川拉麵｜醬油雙湯頭，湯面一層油保溫",
+      "section": "旭川拉麵｜說到醬油拉麵就是旭川",
       "purpose": "旭川美食總覽頁連到單一料理專頁",
-      "sentence": "看更多：旭川拉麵｜推薦店家、百名店與拉麵村怎麼去",
+      "sentence": "看更多：旭川拉麵｜各家湯頭比較、拉麵村怎麼去",
       "anchor": "旭川拉麵"
     },
     {
       "from": "asahikawa-food",
       "to": "asahikawa-shinkoyaki",
-      "section": "旭川新子燒｜帶翅膀的半隻嫩雞，皮脆肉多汁",
+      "section": "旭川新子燒｜旭川人過聖誕節吃的半隻烤雞",
       "purpose": "旭川美食總覽頁連到單一料理專頁",
-      "sentence": "看更多：旭川新子燒｜推薦店家與新子燒要等多久",
+      "sentence": "看更多：旭川新子燒｜各家的雞、炭和醬汁比較",
       "anchor": "旭川新子燒"
     },
     {
       "from": "asahikawa-food",
       "to": "asahikawa-jingisukan",
-      "section": "旭川成吉思汗｜沒冷凍過的厚切羔羊肉沾祕傳醬汁",
+      "section": "旭川成吉思汗｜大黑屋從旭川起家，台北也有分店",
       "purpose": "旭川美食總覽頁連到單一料理專頁",
-      "sentence": "看更多：旭川成吉思汗｜各家比較、一個人與開車怎麼吃",
+      "sentence": "看更多：旭川成吉思汗｜沒訂到怎麼辦、一個人可以吃嗎",
       "anchor": "旭川成吉思汗"
     }
   ],
