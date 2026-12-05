@@ -2814,3 +2814,27 @@ Darren：「還剩很多TOKEN 今天先一直寫直到把TOKEN 用完」。寫�
   - 這一版上線時網站重建成功但頁面沒換（重建讀到的是後台舊資料），靠下一次推主線才換上；之後上線要在寫入後台後隔一下再推主線，並用新句子確認線上。
 - 測試：`npm test` 通過。
 - 唯一下一步：Darren 看〈旭川美食〉線上版，說哪裡要改，或可以當美食頁範本。
+
+## 2026-12-05 旭川三頁料理專頁上線、〈旭川美食〉改成總覽（Claude Code）
+
+- 起因：Darren 2026-12-04 說「拆吧」「新子燒也拆」，之後說「重點是未來要自動化」「繼續」。
+- 已完成：
+  - 作者模型盲測：三頁各由 Sonnet 5.5、Opus 5.5 寫一版，Darren 挑「拉麵甲、新子燒乙、成吉思汗乙」（Opus、Opus、Sonnet）。紀錄在 `content-experiments/author-compare-2026-12-04/README.md`。
+  - 〈旭川拉麵〉`/places/asahikawa/food-ramen/`、〈旭川新子燒〉`/places/asahikawa/food-shinkoyaki/`、〈旭川成吉思汗〉`/places/asahikawa/food-jingisukan/` 已上線並開放收錄。每頁都過潤稿、事實查核（5、6、5 輪，107、79、79 項全部 verified）、偏好審查、讀者驗收（第 2 次 `acceptable`）、逐塊單獨讀、標題檢查，`gates_clear`。封面：蜂屋的醬油拉麵（維基共享資源，公有領域）、旭川市照片庫的新子燒、大黑屋的成吉思汗（維基共享資源，CC BY-SA 2.0）。
+  - 〈旭川美食〉改成總覽頁（正文 2,568 字）並換上線：三樣料理各一小段加連結行，鹽味豬內臟、炸魷魚腳丼、怎麼排進行程、過年開休留著。事實查核 5 輪（65 項全部 verified）、偏好審查 2 輪、讀者驗收、逐塊單獨讀、標題檢查。蜂屋影片與大黑屋貼文兩則嵌入拿掉，留銀貓影片。
+  - 三頁登記進文章清單、頁面規格、候選登記、旭川群大綱（`parentArticleId: asahikawa-food`）與譯名表（37 筆）；〈旭川美食〉在大綱與清單裡的標題、必答題同步成總覽現況。
+  - 流程：`content-automation/food-writer.md`（草稿）補上這次學到的事；讀者驗收題草稿在 `content-experiments/food-page-study-2026-12-02/06-acceptance-draft.md`。格式檢查放行店家資訊表的「Google 地圖」「官方網站」列與段落裡的 Google 地圖搜尋網址。
+- 已決定：
+  - 料理專頁網址用平的 `/places/<地點>/food-<料理>/`（協調者照住宿專門頁的前例決定，網站路由只有三層）。
+  - 美食頁作者預設 Opus 5.5（協調者照盲測 2 比 1 加潤稿比較判斷）。
+- 尚未完成：
+  - **Darren 還沒看四頁線上版**；兩種美食頁範本要他親口說可以才登記。登記後才寫 `food-page.md`、`food-acceptance.md`、接 `local-writer.md` 分流、選題 Skill 加「數每樣料理有幾家店」。
+  - 維護資料庫（D1）沒登記：雲端沒有 Cloudflare 登入。本機 session 要補四件事：三頁 `ops-article.mjs start`／`accepted`／`published`、`ops-links.mjs register`、`ops-facts.mjs sync`。
+  - 三頁專頁沒有文內照片與嵌入；總覽頁拿掉的蜂屋影片、大黑屋貼文可以改放到專頁。
+  - 旭川新事實仍只在封包，還沒登進 `places/asahikawa/facts.json`。
+  - 別頁還連著舊說法：〈旭川景點〉寫「旭川美食有拉麵村和大黑屋訂位的整理」、〈旭山動物園〉把拉麵村連到旭川美食，現在該連〈旭川拉麵〉；大綱 `spotCoverage`、`experienceLeads` 裡指向旭川美食的節名是舊的。
+  - `gaps.md`：東旭川兩家新子燒店不開車怎麼去回、Kan太郎能不能訂位、銀貓 2026 年底的公告（12-20 前後重查）。
+  - 其他地方的美食頁要不要回頭拆、其他頁型要不要改用 Opus 寫，還沒問 Darren。
+- 測試：`npm test` 246 項通過；CI（帶 Sanity 環境變數）通過，69 頁、站內連結與點擊深度檢查通過。
+- Git：`main` 與 `claude/gifted-curie-guu587` 已推送。
+- 唯一下一步：Darren 看四頁線上版，說哪裡要改，或可以當美食頁的兩種範本。
