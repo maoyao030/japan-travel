@@ -1,7 +1,7 @@
 # 驗收紀錄：asahikawa-jingisukan（2026-12-05，單一料理專頁的樣本）
 
 - 文章：`content-production/asahikawa-jingisukan/reader-preview.md`（旭川成吉思汗推薦，大黑屋怎麼預約、訂不到去哪吃）
-- SHA-256（換行統一成 LF 後計算）：`7f80ae823f9e75c63e0b719d54debf51e41bdbed94c58abc273486004a2aedab`
+- SHA-256（換行統一成 LF 後計算）：`9d1574c1df06d2beec178063492382870f47347eddd571a52ef5c59926770603`
 - 起因：Darren 2026-12-04 決定特色美食獨立成頁（AGENTS.md「特色美食獨立成頁、美食頁改成總覽」），從〈旭川美食〉拆出來。研究與拆頁依據在 `content-experiments/food-page-study-2026-12-02/`；作者模型盲測在 `content-experiments/author-compare-2026-12-04/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；流程照 `content-automation/food-writer.md`（草稿）；規格 `spec.md`。
 - 研究：1 位研究者（`reference-review.md`、`names.md`、`research-notes.md`、`gaps.md`）。
