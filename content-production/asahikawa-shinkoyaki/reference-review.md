@@ -127,6 +127,20 @@
 | F1329 | HOKKAIDO LOVE! 繁中 Furarito 頁：在旭川百年美食街盡情品味名物「新子燒」；全長約 100 公尺、18 間店；1920 年成立的中央市場；新子燒把嫩雞半身豪快烤製，外皮金黃酥脆，咬下去滿溢熱騰騰的肉汁，配在地日本酒。 | （繁中原文）在擁有百年歷史的旭川美食聖地，盡情品味名物「新子燒」／全長約100公尺的巷弄內，18間各具特色的店鋪／這裡的招牌料理「新子燒」將嫩雞後半身豪快地烤製，外皮烤得金黃酥脆，咬下去便滿溢熱騰騰的肉汁 | https://www.visit-hokkaido.jp/tw/spot/detail_12197.html | 2026-12-04 | B（北海道觀光機構繁中頁）；「後半身」是原文用字，正文照 F965 寫半隻 | stable | — | 採用（畫面、譯名） |
 | F1330 | 台灣部落客與 PTT 食記（943 的旅行祕笈 2017、PTT eat2323 2024）提到銀貓之外，同一條 Furarito 的「べてい 燒鳥店」也賣新子燒；銀貓官網歷史頁寫 2025 年 10 月接下已收掉的「べてぃ」店面擴大營業（F988）。 | （PTT 原文）這家店跟上面的焼鳥専門ぎんねこ一樣都是在5・7小路，而且就在ぎんねこ隔壁／（銀貓）2025/10《べてぃ》店舗を引き継ぎ | https://www.ptt.cc/bbs/Japan_Travel/M.1717827593.A.F0F.html | 2026-12-04 | C（個人食記）＋A（F988）；べてい 已收掉，競品舊文仍列 | stable | — | 不採用（已收掉，只當競品過期的證據） |
 
+## 2026-12-05 店家模板補研究（F1650～F1656）
+
+依據：`content-experiments/food-page-study-2026-12-02/07-dish-page-layouts.md` 第 3 節（每家缺的格子）與第 4-2 節（九列資訊表）。Trip.com（tw.trip.com）搜不到這六家的餐券或套餐，不放。
+
+| 編號 | 主張 | 日文原文摘錄 | 來源網址 | 查閱日期 | 適用條件 | 變動類型 | 下次查核 | 採用決定 |
+|---|---|---|---|---|---|---|---|---|
+| F1650 | 燒鳥專門銀貓的 Furarito 店家頁（2026-12-05 重讀）：可以刷卡；沒有停車場；外帶可以打電話預約；電話 0166-22-4604；13:00～22:00（最後點餐21:30），週一休。 | 電話番号 0166-22-4604 営業時間 13:00～22：00（L.O.21：30） 定休日 月曜日 収容人数 ２０人（カウンター１２席、小上がり８名） クレジットカード 可 駐車場 なし 備考 お持ち帰りも承っています（電話予約可） | https://furari-to.net/shop/s_06.html | 2026-12-05 | A（Furarito 商店會的店家頁）；官網繁中頁（F987）寫外帶只收現金，所以寫成「店裡吃可以刷卡，外帶只收現金」；席數 20 和官網 30（F1308）不一致，不用 | shop-hours | 2027-06-05 | 採用（付款、停車） |
+| F1651 | 三代目Kan太郎官網店舗資訊頁：電話 0166-22-5244（頁上電話連結）；住址、營業時間、停車都放在圖片裡，讀取工具讀不到文字；沒有寫訂位方式。 | tel:0166-22-5244／「営業時間」「お車でお越しのお客様」（圖片的替代文字） | https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/access/ | 2026-12-05 | A；訂位方式官網、Hot Pepper 都查不到，食べログ只當核對（F1653），所以訂位寫「出發前打電話問」 | stable | 2027-06-05 | 採用（電話） |
+| F1652 | 好運日本行英文店家頁（三代目Kan太郎）：〒070-0033 旭川市3条通13丁目右1；電話 0166-22-5244；15:30～22:00；週日休；JR旭川站走路12分鐘；可以刷卡；有英文、中文菜單。 | 13 -right 1, 3jodori, Asahikawa City／0166-22-5244／3:30pm - 10:00pm／Closed Every Sunday／From JR Asahikawa Station, walk 12 min.／Credit cards: Accepted／English and Chinese are available | https://cdn.gltjp.com/en/directory/item/13958/ | 2026-12-05 | 平台（好運日本行店家目錄；日文、繁中頁擋讀取工具，讀英文頁）；地址、時間、公休和官方（F1016）一致；走路分鐘、刷卡和食べログ（F1653）一致 | shop-hours | 2027-06-05 | 採用（走路分鐘、付款） |
+| F1653 | 食べログ英文頁（三代目Kan太郎，核對用）：JR旭川站走路約12分鐘；不接受訂位；可以刷卡（VISA、Master、JCB、AMEX、Diners），收 iD、PayPay；有停車場；15:30～22:00（最後點餐21:00），週日休。 | Approximately 12 minutes walk from JR Asahikawa Station／Reservations unavailable／Credit card accepted (VISA, Master, JCB, AMEX, Diners)／QR code payments accepted (PayPay)／Parking: Available | https://tabelog.com/en/hokkaido/A0104/A010401/1003451/ | 2026-12-05 | 平台，只當核對；「不接受訂位」「有停車場」只有這一處，不寫 | shop-hours | 2027-06-05 | 參考（核對走路分鐘與刷卡） |
+| F1654 | Hot Pepper 燒屋（居酒屋 焼や）：可網路訂位，即時訂位到當天21點、申請訂位到前一天17點，訂位頁 /yoyaku/；信用卡 VISA、Master、AMEX、DINERS、JCB、Discover；電子錢包樂天Edy、iD、QUICPay；QR碼支付 PayPay、樂天Pay、d払い、au PAY、支付寶；有停車場；JR東旭川站走路約7～8分鐘。 | ネット予約可／即予約 来店日の当日21時まで受付／リクエスト予約 来店日の前日17時まで受付／VISA､マスター､アメックス､DINERS､JCB､Discover／楽天Edy､iD､QUICPay／PayPay、楽天ペイ、d払い、au PAY、支付宝（Alipay）／JR東旭川駅から徒歩約7～8分です。／駐車場 あり | https://www.hotpepper.jp/strJ000265030/ ；訂位頁 https://www.hotpepper.jp/strJ000265030/yoyaku/ （2026-12-05 打開確認是網路訂位與空位查詢頁） | 2026-12-05 | 平台（Hot Pepper，店家維護）；F1304 補付款細項與訂位網址 | shop-hours | 2027-06-05 | 採用（訂位網址、付款） |
+| F1655 | Hot Pepper 小野木店家頁：不能刷卡、電子錢包不可、QR碼支付不可；有停車場；週三到週五 11:00～15:00、週六日 11:00～20:00；週二與第1、第3個週一休；交通欄空白。 | クレジットカード カード不可／電子マネー 不可／QRコード決済 不可／駐車場 有／水・木・金 11:00 - 15:00 土・日 11:00 - 20:00／火曜と第1・第3月曜日 | https://www.hotpepper.jp/strJ000265012/ | 2026-12-05 | 平台（Hot Pepper）；營業時間和官網（F1320 週末到 20:30）不一致，時間以官網為準；付款和食べログ（F1656）一致 | shop-hours | 2027-06-05 | 採用（付款） |
+| F1656 | 食べログ英文頁（小野木，核對用）：JR石北本線東旭川站走路10分鐘；可以訂位、用電話訂；不能刷卡、電子錢包與QR碼支付都不行；有停車場。 | 10 minutes walk from JR Sekihoku Line "Higashiasahikawa" station／Reservations available. Reservations can be made by phone.／Credit cards not accepted／Electronic money not accepted／QR code payments not accepted／Parking: Available | https://tabelog.com/en/hokkaido/A0104/A010401/1000796/ | 2026-12-05 | 平台，只當核對；東旭川站走路 10 分鐘只有這一處（官網與 Hot Pepper 都沒寫），不寫 | shop-hours | 2027-06-05 | 參考（核對付款） |
+
 ## 每家店的官方日文地址與 Google 地圖網址
 
 地圖網址只是用「日文店名＋官方地址」組成的搜尋網址，沒有打開或讀取 Google 地圖的內容。
