@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-food",
-  "articleSha256": "21fcb79b4ce4db6fa4dc615bf2e84f7d8acc8a1dd3a0e32fad3f23f3e5ef1e3b",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；2026-12-05 總覽第3輪，git diff HEAD 的 5 處詞級修改，見 fact-check-overview-round3.md）",
+  "articleSha256": "9e4cbcb2d8245eabbd57d4f93f2503480cae6f1d5961b96c4bd1c1834a555ec5",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；2026-12-05 總覽第4輪，diff before-overview-revise2-draft-tagged.md，見 fact-check-overview-round4.md）",
   "checkedAt": "2026-12-05",
   "claims": [
     {
@@ -142,12 +142,12 @@
     },
     {
       "claimId": "C16",
-      "articleExcerpt": "另外，這家從2024年第一屆起，連續三屆入選Tabelog的「拉麵 HOKKAIDO 百名店」",
+      "articleExcerpt": "另外，這家從2024年第一屆起，連續三屆入選日本美食評論網站Tabelog的「拉麵 HOKKAIDO 百名店」",
       "sourceUrl": "https://award.tabelog.com/hyakumeiten/ramen_hokkaido/2024/",
       "sourceTitle": "ラーメン HOKKAIDO 百名店 2024｜食べログ",
       "sourceQuote": "初選出 蜂屋 五条創業店 北海道 旭川市（2025、2026 版也在；2026-12-05 重開 2026 版確認）",
       "verdict": "verified",
-      "notes": "第1輪 C16 已改回全名，「第一屆」對 HOKKAIDO 分類成立，解決。用「另外」沒加因果。"
+      "notes": "第4輪：只補「日本美食評論網站」說明 Tabelog，事實不變。第1輪 C16 已改回全名，「第一屆」對 HOKKAIDO 分類成立，解決。用「另外」沒加因果。"
     },
     {
       "claimId": "C17",
@@ -286,12 +286,12 @@
     },
     {
       "claimId": "C32",
-      "articleExcerpt": "不過大黑屋只接開店那一場的預約，每個月下旬才開放下個月，所以日期一確定就先訂",
+      "articleExcerpt": "不過大黑屋只接開店時第一輪入座的預約，每個月下旬才開放下個月，所以日期一確定就先訂",
       "sourceUrl": "https://yoyaku.toreta.in/daikokuya-honten/#/",
       "sourceTitle": "成吉思汗大黒屋 旭川店 予約｜トレタ",
       "sourceQuote": "当月下旬に翌月の予約が可能となります／ご予約は、混雑を避けるためオープン時間のみ",
       "verdict": "verified",
-      "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C34）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：和成吉思汗專頁開頭同一說法（專頁寫「趁開放的時候先訂」）。「日期一確定就先訂」是建議；受「下旬才開放」限制，前句已交代，不矛盾。"
+      "notes": "第4輪：「開店時第一輪入座」對「オープン時間のみ」：只能預約開店那個時段入座，意思相同（專頁寫「開店那一場」）。"
     },
     {
       "claimId": "C33",
@@ -304,12 +304,12 @@
     },
     {
       "claimId": "C34",
-      "articleExcerpt": "看更多：[旭川成吉思汗](/places/asahikawa/food-jingisukan/)｜各家怎麼選、一個人可以吃嗎",
+      "articleExcerpt": "看更多：[旭川成吉思汗](/places/asahikawa/food-jingisukan/)｜沒訂到怎麼辦、一個人可以吃嗎",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "旭川成吉思汗 大黒屋 旭川店",
-      "sourceQuote": "（asahikawa-jingisukan 小標題：旭川成吉思汗怎麼選？／一個人可以吃旭川的成吉思汗嗎？）",
+      "sourceQuote": "（asahikawa-jingisukan 小標題：成吉思汗大黑屋旭川五丁目店沒訂到位怎麼辦？／一個人可以吃旭川的成吉思汗嗎？）",
       "verdict": "verified",
-      "notes": "說明13個全形字，兩件事專頁小標題都有；第1輪 C36 解決。"
+      "notes": "第4輪：說明14個全形字，兩件事專頁 H3 都有。"
     },
     {
       "claimId": "C35",
@@ -349,12 +349,12 @@
     },
     {
       "claimId": "C39",
-      "articleExcerpt": "七輪屋晚上5點才開，週二和不定期會休，遇到公休的話，可以改去大雪地啤酒館，晚餐菜單上也有標「旭川發祥」的鹽味豬內臟",
+      "articleExcerpt": "七輪屋晚上5點才開，週二和不定期會休，遇到公休的話，可以改去旭川站走路約5分鐘的大雪地啤酒館，晚餐菜單上也有標「旭川發祥」的鹽味豬內臟",
       "sourceUrl": "https://ji-beer.com/restaurant/dinner/",
       "sourceTitle": "大雪地ビール館 ディナー",
       "sourceQuote": "旭川発祥 豚塩ホルモン（營業 17:00～22:00；休館：毎週日曜日、12/31、1/1）／七輪屋：定休日：火曜日 他、不定休あり",
       "verdict": "verified",
-      "notes": "備案成立：七輪屋週二休時，大雪地只有週日休，週二晚上有開；菜單上「旭川発祥 豚塩ホルモン」是單點品項（F970）。七輪屋的不定休可能落在週日，那時兩家都休，原文沒說「一定開」，可以。"
+      "notes": "第4輪：補「旭川站走路約5分鐘」，對 access 頁「旭川駅から徒歩5分」（F971）。其餘同第2輪。 備案成立：七輪屋週二休時，大雪地只有週日休，週二晚上有開；菜單上「旭川発祥 豚塩ホルモン」是單點品項（F970）。七輪屋的不定休可能落在週日，那時兩家都休，原文沒說「一定開」，可以。"
     },
     {
       "claimId": "C40",
@@ -412,33 +412,42 @@
     },
     {
       "claimId": "C46",
-      "articleExcerpt": "早上9:30立食蕎麥麵屋天勇就開了，可以先吃一碗炸魷魚腳丼當早餐。……下午1點燒鳥專門銀貓開門（週一公休），就可以接著吃新子燒",
+      "articleExcerpt": "早上9:30燒鳥小巷5・7小路Furarito裡的立食蕎麥麵屋天勇就開了，可以先吃一碗炸魷魚腳丼當早餐。……下午1點燒鳥專門銀貓開門（週一公休），就可以接著吃新子燒",
       "sourceUrl": "https://furari-to.net/shop/s_06.html",
       "sourceTitle": "焼鳥専門 ぎんねこ｜ふらりーと",
       "sourceQuote": "13:00～22:00（最後點餐21:30）、月曜定休（天勇 s_23：月～土曜日 9：30～21：00）",
       "verdict": "verified",
-      "notes": "銀貓一句改短，拿掉等候時間（新子燒一節已寫），事實不變。"
+      "notes": "第4輪：只補天勇在小巷裡（s_23）。銀貓一句改短，拿掉等候時間（新子燒一節已寫），事實不變。"
     },
     {
       "claimId": "C47",
-      "articleExcerpt": "中午到燒鳥小巷5・7小路Furarito的蜂屋五條創業店吃拉麵（週四公休）",
+      "articleExcerpt": "中午到同一條小巷的蜂屋五條創業店吃拉麵（週四公休）",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（PDF）",
       "sourceQuote": "●蜂屋 五条創業店 旭川市５条通７丁目右6号 0166-22-3343 木曜日（Furarito s_14：営業時間 10：30〜19：50）",
       "verdict": "verified",
-      "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C48）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：刪掉梅光軒半句；週四對官方手冊 F1000。蜂屋在 Furarito 內（s_14）。"
+      "notes": "第4輪：「同一條小巷」指 Furarito，蜂屋在 Furarito 內（s_14）。沒變，沿用總覽第1輪紀錄（第1輪 C48）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：刪掉梅光軒半句；週四對官方手冊 F1000。蜂屋在 Furarito 內（s_14）。"
     },
     {
       "claimId": "C48",
-      "articleExcerpt": "晚上訂成吉思汗大黑屋開店那一場吃烤羊肉，吃完再走去Furarito，或是去僅次於札幌薄野、北海道第二大的鬧區三六街續攤",
+      "articleExcerpt": "去旭山動物園那天，午餐可以排在動物園附近、中午11點就開的鳥料理小野木吃新子燒",
+      "sourceUrl": "http://www.onoki.org/access.html",
+      "sourceTitle": "アクセス｜鳥料理 小野木",
+      "sourceQuote": "平日 １１：００～１５：００…週末 １１：００～２０：３０／旭山動物園より車で５分（首頁 F1319：千鳥揚げ、新子焼き…旭川市東旭川北一条六丁目10－27 動物園通り）",
+      "verdict": "verified",
+      "notes": "第4輪：11點開對官網；「動物園附近」對「旭山動物園より車で５分」與「動物園通り」。強度和新子燒專頁一致：專頁正文就寫「小野木中午11點就開，所以去旭山動物園那天，午餐可以排在這裡」，並沒有只推薦給開車的人（只推薦給開車的人的是燒屋那句）。這頁沒寫怎麼去，也沒說走路到得了，沒有超出專頁。"
+    },
+    {
+      "claimId": "C49",
+      "articleExcerpt": "晚上訂成吉思汗大黑屋開店時第一輪入座的位子吃烤羊肉，吃完再走去Furarito，或是去僅次於札幌薄野、北海道第二大的鬧區三六街續攤",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
       "sourceQuote": "すすきのに次ぐ北海道第２の繁華街であるさんろく街",
       "verdict": "verified",
-      "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C49）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：併句，刪掉約1,000家；強度和舊版 C104 同。"
+      "notes": "第4輪：「開店時第一輪入座」同上一條（F447）。沒變，沿用總覽第1輪紀錄（第1輪 C49）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：併句，刪掉約1,000家；強度和舊版 C104 同。"
     },
     {
-      "claimId": "C49",
+      "claimId": "C50",
       "articleExcerpt": "一個人的話，大黑屋有吧檯可以坐，或是去5條通8丁目的小吃街Harete屋台村（旭川はれて屋台村），25家小攤位的座位多是ㄈ字形吧檯",
       "sourceUrl": "https://www.asahikawaharete.com/",
       "sourceTitle": "旭川はれて屋台村",
@@ -447,7 +456,7 @@
       "notes": "拿掉「歡迎一個人」，改寫吧檯；「多是」不比原文強。"
     },
     {
-      "claimId": "C50",
+      "claimId": "C51",
       "articleExcerpt": "最後還想吃一碗拉麵的話，山頭火旭川本店（らーめん山頭火 旭川本店）跟菅原拉麵本店都開到22:00，21:30前要點餐",
       "sourceUrl": "https://www.santouka.co.jp/shop-jp/hokkaido/area01-001",
       "sourceTitle": "山頭火 旭川本店｜店舗情報",
@@ -456,7 +465,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C51）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：只補日文原名（原本在已刪的 H3），和店家官網名稱一致。拉麵村在郊外那一句已刪。"
     },
     {
-      "claimId": "C51",
+      "claimId": "C52",
       "articleExcerpt": "看更多：[旭川住宿](/places/asahikawa/stay/)｜站前與市中心的飯店比較",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -465,25 +474,34 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C52）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C107）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C52",
-      "articleExcerpt": "旭川的店過年各自排休，表上標了年份的是那一年的營業時間。另外，表上的拉麵屋天金四條店（らーめんや天金 4条店）是市區的拉麵店",
-      "sourceUrl": "https://www.tenkin-asahikawa.jp/index.html",
-      "sourceTitle": "らーめんや天金",
-      "sourceQuote": "4条店 旭川市4条通9丁目1704-31…営業時間 11:00-20:30",
-      "verdict": "verified",
-      "notes": "第3輪（詞級修改）：拆成兩句加「另外、表上的」，事實不變。補的一句對：天金4條店在市區4條通9丁目，日文原名照官網。年份標示同第1輪 C53。"
-    },
-    {
       "claimId": "C53",
-      "articleExcerpt": "過年表：成吉思汗大黑屋｜12月31日到1月2日休息；蜂屋五條創業店｜12月31日、1月1日休息；大雪地啤酒館｜12月31日、1月1日休息；拉麵屋天金四條店｜2025年底：12月31日11:00～15:00，1月1日休息，1月2日11:00～17:00",
-      "sourceUrl": "https://www.tenkin-asahikawa.jp/index.html",
-      "sourceTitle": "らーめんや天金",
-      "sourceQuote": "4条店 12月31日 11:00-15:00 1月1日 休業 1月2日 11:00-17:00／大黒屋：年末年始休業期間 12月31日～1月2日／蜂屋（ふらりーと）：定休日 12月31日、1月1日／大雪地：12/31と1/1",
+      "articleExcerpt": "旭川的店過年各自排休。寫「每年」的是店家固定的休法，標年份的是那一年的公告；拉麵屋天金四條店（らーめんや天金 4条店）是市區的拉麵店",
+      "sourceUrl": "https://ji-beer.com/restaurant/access/",
+      "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
+      "sourceQuote": "※年末年始は12/31と1/1が休館日とさせていただきます（大黒屋旭川店頁：年末年始休業期間 12月31日～1月2日；Furarito s_14：定休日 12月31日、1月1日）",
       "verdict": "verified",
-      "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C54）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：表格各列沒變，沿用舊編號 C120。注意：天金四條店的介紹 H3 已刪，這張表是正文第一次也是唯一一次提到它，沒有日文原名，讀者不知道是哪一家拉麵店（不是事實錯，交協調者判斷要不要補「（らーめんや天金 4条店）」或在表上寫「拉麵屋天金四條店（拉麵）」）。"
+      "notes": "第4輪：表前的說明句和表格一致：寫「每年」的三列來源都是常設規定，不是單年公告；標年份的四列（菅原、山頭火、天金、Kan太郎）加上銀貓，都是單次公告。天金4條店在4條通9丁目（F1007）。"
     },
     {
       "claimId": "C54",
+      "articleExcerpt": "過年表：成吉思汗大黑屋｜每年12月31日到1月2日休息；蜂屋五條創業店｜每年12月31日、1月1日休息；大雪地啤酒館｜每年12月31日、1月1日休息；拉麵屋天金四條店｜2025年底：12月31日11:00～15:00，1月1日休息，1月2日11:00～17:00",
+      "sourceUrl": "https://ji-beer.com/restaurant/access/",
+      "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
+      "sourceQuote": "※年末年始は12/31と1/1が休館日とさせていただきます（大黒屋旭川店頁：年末年始休業期間 12月31日～1月2日；Furarito s_14：定休日 12月31日、1月1日；天金：4条店 12月31日 11:00-15:00 1月1日 休業 1月2日 11:00-17:00）",
+      "verdict": "verified",
+      "notes": "第4輪：2026-12-05 重開。大雪地 access 頁在休館日欄寫「年末年始は12/31と1/1が休館日」，是常設規定；大黑屋旭川店頁的店家資訊欄「年末年始休業期間 12月31日～1月2日」沒有年份，是常設欄位；蜂屋的 Furarito 店家頁把12/31、1/1列在「定休日」（今天 curl 讀不到，沿用 12-02 讀取的 F929）。三列都不是單年公告，寫「每年」可以。天金那列仍標2025年底。"
+    },
+    {
+      "claimId": "C55",
+      "articleExcerpt": "過年表：燒鳥專門銀貓｜2025年底：12月31日到1月6日休息",
+      "sourceUrl": "https://www.ginneko.co.jp/osirase",
+      "sourceTitle": "お知らせ｜焼鳥専門 ぎんねこ",
+      "sourceQuote": "12月31日（水）から1月6日（火）までお休みをいただきます。",
+      "verdict": "verified",
+      "notes": "第4輪：借用新子燒專頁 F1310（已驗）；只有 2025～2026 這一次公告，有標年份。銀貓公告頁今天 curl 讀不到內容（要 JavaScript），沿用專頁 12-04 的查核。"
+    },
+    {
+      "claimId": "C56",
       "articleExcerpt": "過年表：菅原拉麵本店｜2026年底：12月29日到1月1日休息，1月2日到1月4日11:00～17:00，湯用完就收",
       "sourceUrl": "https://enfood.jp/sugawara/?p=1675",
       "sourceTitle": "年末年始の営業日のお知らせ｜すがわら",
@@ -492,7 +510,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C55）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C118）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C55",
+      "claimId": "C57",
       "articleExcerpt": "過年表：山頭火旭川本店｜2025年底：12月31日、1月1日休息，1月2日11:00～18:30，湯用完就收",
       "sourceUrl": "https://www.santouka.co.jp/?attachment_id=19605",
       "sourceTitle": "2025-2026 国内店舗年始年末営業時間一覧｜らーめん山頭火",
@@ -501,7 +519,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C56）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C119）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C56",
+      "claimId": "C58",
       "articleExcerpt": "過年表：三代目Kan太郎｜2024年底：12月29日到31日只交預約好的外帶，1月1日到1月5日休息",
       "sourceUrl": "https://xn--u8jzhz21j11bjven2pfmag16el48d.jp/post-all/page/2/",
       "sourceTitle": "年末年始のお知らせ（2024年12月22日）｜三代目 かん太郎",
@@ -510,16 +528,25 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C57）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C121）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C57",
-      "articleExcerpt": "1月2日成吉思汗大黑屋還在休，想吃成吉思汗烤羊肉的話，晚餐可以改去大雪地啤酒館，不過大雪地啤酒館週日公休",
+      "claimId": "C59",
+      "articleExcerpt": "1月2日成吉思汗大黑屋還在休，想吃成吉思汗烤羊肉的話，晚餐可以改去大雪地啤酒館，2027年1月2日是星期六，有開",
       "sourceUrl": "https://ji-beer.com/restaurant/access/",
       "sourceTitle": "大雪地ビール館 店舗概要／アクセス",
-      "sourceQuote": "「毎週日曜日」を休館日…12/31と1/1（大黒屋：年末年始休業期間 12月31日～1月2日）",
+      "sourceQuote": "「毎週日曜日」を休館日…※年末年始は12/31と1/1が休館日（大黒屋：年末年始休業期間 12月31日～1月2日）",
       "verdict": "verified",
-      "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C58）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：併句：刪掉「三家裡只有大黑屋還在休」的比較，留下的事實都在；1月2日大雪地不在休館日內。"
+      "notes": "第4輪：2027-01-02 用日曆算過是星期六；大雪地只休週日與12/31、1/1，所以照常設規定那天有開。和成吉思汗專頁「這天是星期六，大雪地啤酒館有開」一致。"
     },
     {
-      "claimId": "C58",
+      "claimId": "C60",
+      "articleExcerpt": "2025年底想在燒鳥專門銀貓吃新子燒，要排在12月30日以前",
+      "sourceUrl": "https://www.ginneko.co.jp/osirase",
+      "sourceTitle": "お知らせ｜焼鳥専門 ぎんねこ",
+      "sourceQuote": "12月31日（水）から1月6日（火）までお休みをいただきます。（定休：月曜日）",
+      "verdict": "verified",
+      "notes": "第4輪：事實對：2025-12-30 是星期二，不是週一公休日，31日起休。有標年份，沒有寫成每年。不過今天是 2026-12-05，2025年底已經過了，這句是對已經過去的時段給建議，見 round4 的「不是事實錯」。"
+    },
+    {
+      "claimId": "C61",
       "articleExcerpt": "12月31日和1月1日晚上，表上的店都休息或只開到下午，所以這兩晚的晚餐先問住的飯店附近哪裡有開",
       "sourceUrl": "https://www.tenkin-asahikawa.jp/index.html",
       "sourceTitle": "らーめんや天金",
@@ -528,7 +555,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C59）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：只把「哪些店」改「哪裡」；逐列對過：12/31 晚上最晚的是天金到15:00、Kan太郎只交外帶，成立。"
     },
     {
-      "claimId": "C59",
+      "claimId": "C62",
       "articleExcerpt": "看更多：[旭川](/places/asahikawa/)｜幾月去與自由行怎麼排",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -537,7 +564,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C60）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C109）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C60",
+      "claimId": "C63",
       "articleExcerpt": "延伸資料4條",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -546,16 +573,16 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C61）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C110）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C61",
-      "articleExcerpt": "資料來源清單（第2輪補回まっぷる 43037、三代目かん太郎「新子焼きとは」、大黒屋の歴史）",
-      "sourceUrl": "https://daikoku-jgs.com/free/history",
-      "sourceTitle": "大黒屋の歴史｜成吉思汗大黒屋",
+      "claimId": "C64",
+      "articleExcerpt": "資料來源清單（第4輪補銀貓公告頁、小野木首頁與交通頁）",
+      "sourceUrl": "https://www.ginneko.co.jp/osirase",
+      "sourceTitle": "お知らせ｜焼鳥専門 ぎんねこ",
       "sourceQuote": "（清單比對：正文所有事實編號的來源網址 vs 清單）",
       "verdict": "verified",
-      "notes": "腳本重跑：正文每個事實編號（含新的 F1406、F1010、F1122）在 reference-review.md 的來源網址都在清單上，第1輪 C62 解決。台北那句另見大黑屋一條的備註（可加台灣官網，不擋）。"
+      "notes": "第4輪：腳本重跑：正文每個事實編號（含新的 F1310、F1319、F1320）在 reference-review.md 的來源網址都在清單上。"
     },
     {
-      "claimId": "C62",
+      "claimId": "C65",
       "articleExcerpt": "seoDescription：旭川拉麵以醬油雙湯頭為主；新子燒是帶翅膀的半隻嫩雞整塊烤，全日本只有旭川有30家以上在賣；台北也有分店的成吉思汗大黑屋從旭川起家，厚切羔羊肉烤好沾醬汁吃",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（PDF）",
@@ -564,17 +591,17 @@
       "notes": "第1輪 C63 的先後順序已改成「烤好沾醬汁」，解決。其餘每段都對得上正文與來源。"
     },
     {
-      "claimId": "C63",
-      "articleExcerpt": "excerpt：旭川位在北海道幾乎正中央，拉麵以醬油雙湯頭為主。帶翅膀的半隻嫩雞整塊烤成的新子燒，旭川市內有30家以上在賣，全日本只有旭川有這麼多家；台北也有分店的成吉思汗大黑屋，也是從旭川起家的",
-      "sourceUrl": "https://do-hoku.com/category/asahikawa/",
-      "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
-      "sourceQuote": "旭川市は北海道のほぼ中心に位置している（文化庁：旭川市では30店舗以上の焼き鳥屋、居酒屋等で食べる事が出来ます；Guidemap：30軒以上あるのは旭川だけ）",
+      "claimId": "C66",
+      "articleExcerpt": "excerpt：旭川是北海道的第二大城，到這裡要吃的拉麵以醬油雙湯頭為主。帶翅膀的半隻嫩雞整塊烤成的新子燒，旭川市內有30家以上在賣，全日本只有旭川有這麼多家；台北也有分店的成吉思汗大黑屋，也是從旭川起家的",
+      "sourceUrl": "https://www.visit-hokkaido.jp/area/detail_1204.html",
+      "sourceTitle": "北海道はやわかり｜HOKKAIDO LOVE!",
+      "sourceQuote": "第2の都市・旭川（atca：「醤油と言えば旭川ラーメン」；文化庁：30店舗以上の焼き鳥屋、居酒屋等；Guidemap：30軒以上あるのは旭川だけ）",
       "verdict": "verified",
-      "notes": "「也是從旭川起家的」的「也」承接新子燒（戰後在旭川出現），不是無依據的比較。"
+      "notes": "第4輪：第一句改成「第二大城」，對 F920；其餘同第2輪。"
     }
   ],
   "summary": {
-    "verified": 63,
+    "verified": 66,
     "incorrect": 0,
     "unsupported": 0,
     "outdated": 0,
