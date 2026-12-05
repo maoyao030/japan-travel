@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-ramen",
-  "articleSha256": "c0c20fea1995b0135689610452ab459c1318ddd1ad2b48f852bfea9cc34dd80d",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非潤稿者；Opus 線第 4 輪確認，見 fact-check-round4.md）",
-  "checkedAt": "2026-12-04",
+  "articleSha256": "6ac237de911d7172776c5117aedcefce7cff842ef82cb13ae49ba3a90048758b",
+  "checker": "事實查核 agent（非作者、非潤稿者），Opus 線第 5 輪確認，見 fact-check-round5.md",
+  "checkedAt": "2026-12-05",
   "claims": [
     {
       "claimId": "C1",
@@ -435,7 +435,7 @@
       "sourceTitle": "天金について｜らーめんや天金",
       "sourceQuote": "トンコツをベースにした深いコクのあるスープ／（Tabelog 2024、2025、2026 名單）らーめんや天金 四条店 北海道 旭川市",
       "verdict": "verified",
-      "notes": "第4輪：連三屆重開三屆名單確認（2023 版 404）。「拉麵百名店」是「ラーメン HOKKAIDO 百名店」的簡稱，同一頁百名店一節有全名，可以。"
+      "notes": "第4輪：連三屆重開三屆名單確認（2023 版 404）。「拉麵百名店」是「ラーメン HOKKAIDO 百名店」的簡稱，同一頁百名店一節有全名，可以。 第5輪：H3 改為「連續三屆入選百名店的豬骨湯」，百名店由 Tabelog 2024／2025／2026 三份名單撐，豬骨湯由官網「トンコツをベースにした深いコクのあるスープ」撐。"
     },
     {
       "claimId": "C51",
@@ -448,12 +448,12 @@
     },
     {
       "claimId": "C53",
-      "articleExcerpt": "麵是含水量低的中粗捲麵，很容易沾湯，叉燒沒有肥肉卻很濕潤，筍乾脆脆的；H3 後半「沒肥肉卻濕潤的叉燒」",
-      "sourceUrl": "https://news.livedoor.com/article/detail/14317951/",
-      "sourceTitle": "旭川ラーメン｜GoTrip!（livedoor ニュース）",
-      "sourceQuote": "脂身のない、それでいてしっとりとしているチャーシューは、スープのウマミや脂をまとい（2018年2月18日、らーめんや天金 四条店）",
-      "verdict": "unsupported",
-      "notes": "GoTrip! 確實寫四條店的叉燒「脂身のない、それでいてしっとり」，但這是 2018 年一篇媒體文章，只有這一個來源；店家官網現在寫的是「しっかりと歯ごたえのある本格チャーシュー」（有咬勁），沒有寫沒肥肉或濕潤。作者把官網的說法換成 8 年前的單一媒體說法，還拿來當 H3 賣點，來源撐不起。最小改法：正文改回官網的「叉燒則有咬勁」；H3 後半換掉，例如「連續三屆入選百名店的豬骨湯」。麵、筍乾兩項仍對官網，成立。"
+      "articleExcerpt": "麵是含水量低的中粗捲麵，很容易沾湯，叉燒則有咬勁，筍乾脆脆的；H3「拉麵屋天金四條店｜連續三屆入選百名店的豬骨湯」",
+      "sourceUrl": "https://www.tenkin-asahikawa.jp/about.html",
+      "sourceTitle": "天金について｜らーめんや天金",
+      "sourceQuote": "スープに絡みやすい、加水率の低い中太の縮れ麺／しっかりと歯ごたえのある本格チャーシュー／コリっとした食感がクセになるメンマ",
+      "verdict": "verified",
+      "notes": "第5輪：協調者照第4輪最小改法改成「叉燒則有咬勁」，H3 拿掉叉燒改成豬骨湯（commit cd1b595），對得上官網原文；不再依賴 GoTrip! 2018。"
     },
     {
       "claimId": "C54",
@@ -970,9 +970,9 @@
     }
   ],
   "summary": {
-    "verified": 106,
+    "verified": 107,
     "incorrect": 0,
-    "unsupported": 1,
+    "unsupported": 0,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
