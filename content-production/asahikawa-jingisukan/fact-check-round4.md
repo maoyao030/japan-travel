@@ -3,7 +3,7 @@
 查核者：事實查核 agent（Opus 5.5，不是作者、不是潤稿者）。
 範圍：`before-revise3-draft-tagged.md` → `draft-tagged.md` 的 diff，只查改過與新增的句子。`reader-preview.md` 和去掉標記的 `draft-tagged.md` 一致。
 
-結果：83 條裡有 78 條 verified，1 條 unsupported。刪掉 C52、C74、C75、C76，因為對應的句子已經刪掉。新增 C82、C83。
+結果：79 條裡有 78 條 verified，1 條 unsupported。刪掉 C52、C74、C75、C76，因為對應的句子已經刪掉。新增 C82、C83。
 
 ## 沒通過的 1 條
 

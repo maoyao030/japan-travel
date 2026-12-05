@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-jingisukan",
-  "articleSha256": "c9da2d60c6809980d8a58eb51c7813a7cacc6b2dc3ecf969c07ffc3ea0d3b6cc",
-  "checker": "事實查核 agent（Opus 5.5；不是作者、不是潤稿者）第 4 輪：對 before-revise3-draft-tagged.md 做 diff，只複查改過與新增的句子，其餘沿用第 3 輪",
+  "articleSha256": "18a8713935a4952abdc492b51a0486a8b9484bf3787a6665f8a9792ab4e46026",
+  "checker": "事實查核 agent（Opus 5.5；不是作者、不是潤稿者）第 5 輪：git diff 確認只改 C83 一句與兩個連結網址，其餘沿用第 4 輪",
   "checkedAt": "2026-12-05",
   "claims": [
     {
@@ -655,12 +655,12 @@
     },
     {
       "claimId": "C77",
-      "articleExcerpt": "看更多：[旭川美食](/places/asahikawa/food/)｜到旭川還有哪幾樣要吃／看更多：[旭川拉麵](/places/asahikawa/food/ramen/)｜拉麵怎麼選、拉麵村怎麼去／看更多：[旭川新子燒](/places/asahikawa/food/shinkoyaki/)｜帶翅膀的烤嫩雞去哪吃",
+      "articleExcerpt": "看更多：[旭川美食](/places/asahikawa/food/)｜到旭川還有哪幾樣要吃／看更多：[旭川拉麵](/places/asahikawa/food-ramen/)｜拉麵怎麼選、拉麵村怎麼去／看更多：[旭川新子燒](/places/asahikawa/food-shinkoyaki/)｜帶翅膀的烤嫩雞去哪吃",
       "sourceUrl": "https://offpathnotes.com/places/asahikawa/food/",
       "sourceTitle": "旭川美食吃什麼？拉麵、新子燒、成吉思汗去哪吃",
       "sourceQuote": "（封包 H 樹）asahikawa-ramen：## 旭川拉麵怎麼選？／### 從旭川站怎麼去旭川拉麵村？；asahikawa-shinkoyaki：## 新子燒是什麼？／## 旭川新子燒怎麼選？",
       "verdict": "verified",
-      "notes": "三條說明在對應頁的小標題裡都有。注意：2026-12-04 線上 /food/ramen/ 與 /food/shinkoyaki/ 都回 404，這頁上線前兩頁要先上線，否則拿掉連結行。"
+      "notes": "三條說明在對應頁的小標題裡都有。注意：2026-12-04 線上 /food/ramen/ 與 /food/shinkoyaki/ 都回 404，這頁上線前兩頁要先上線，否則拿掉連結行。 第5輪：拉麵、新子燒連結網址改成 /places/asahikawa/food-ramen/、food-shinkoyaki/（路由只有三層），連結文字與說明沒動，非事實變動。"
     },
     {
       "claimId": "C78",
@@ -709,18 +709,18 @@
     },
     {
       "claimId": "C83",
-      "articleExcerpt": "7、8月開店那一場是14:30，9月是15:00，都在下午，所以白天要去其他景點的那天，就很難把大黑屋排進去。",
+      "articleExcerpt": "7、8月開店那一場是14:30，9月是15:00，都在下午，所以白天要去其他景點的那天，就不容易趕上能預約的開店那一場。",
       "sourceUrl": "https://www.instagram.com/jingisukan_daikokuya_asahikawa/",
       "sourceTitle": "大黒屋旭川五丁目店 Instagram（2026年開店時間公告）",
       "sourceQuote": "7/1〜8/31 14:30〜（夏季）；toreta お願い：9月15:00、10月16:00、11月17:00",
-      "verdict": "unsupported",
-      "notes": "時間正確（7、8月14:30、9月15:00）。但「很難把大黑屋排進去」過強：只有預約限開店那一場，其他時段可現場等候，店開到23:30，本文自己在「沒訂到位怎麼辦」也這樣寫。最小改法：「…所以白天要去其他景點的那天，就不容易趕上能預約的開店那一場」。"
+      "verdict": "verified",
+      "notes": "第5輪：已改成「就不容易趕上能預約的開店那一場」，只講預約那一場，和現場等候不衝突；時間 7、8月14:30、9月15:00 與 IG 公告、toreta 說明相符。"
     }
   ],
   "summary": {
-    "verified": 78,
+    "verified": 79,
     "incorrect": 0,
-    "unsupported": 1,
+    "unsupported": 0,
     "outdated": 0,
     "unreachable": 0,
     "not-stated": 0
