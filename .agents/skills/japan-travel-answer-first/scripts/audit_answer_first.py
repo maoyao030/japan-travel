@@ -140,7 +140,8 @@ def audit(markdown: str, article_type: str = "place-entry", reference_review: st
             cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
             if table_header is None:
                 table_header = cells
-            if LINK_CELL in table_header or cells[0] == LINK_CELL:
+            # 美食頁的店家資訊表（2026-12-05）：「Google 地圖」「官方網站」各自一列，和「連結」列同一種用途。
+            if LINK_CELL in table_header or cells[0] in (LINK_CELL, "Google 地圖", "官方網站"):
                 reader_links += len(urls)
                 urls = []
         else:
