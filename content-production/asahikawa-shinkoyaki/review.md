@@ -1,7 +1,7 @@
 # 驗收紀錄：asahikawa-shinkoyaki（2026-12-05，單一料理專頁的樣本）
 
 - 文章：`content-production/asahikawa-shinkoyaki/reader-preview.md`（旭川新子燒去哪吃？燒鳥小巷到旭山動物園6家推薦）
-- SHA-256（換行統一成 LF 後計算）：`72ba25f89df19e14b47e21a01f0399955328927c0bed71ceac1a39bf9e94b3d9`
+- SHA-256（換行統一成 LF 後計算）：`61d4376917e112c6c220441dce92b76711454b6ed06e398f8cb3e0730f9f225d`
 - 起因：Darren 2026-12-04 決定特色美食獨立成頁（AGENTS.md「特色美食獨立成頁、美食頁改成總覽」），從〈旭川美食〉拆出來。研究與拆頁依據在 `content-experiments/food-page-study-2026-12-02/`；作者模型盲測在 `content-experiments/author-compare-2026-12-04/`。
 - 規則：寫作 Skill `references/core-style.md`、`preference-review.md`、`sentence-rhythm.md`、`heading-style.md`；流程照 `content-automation/food-writer.md`（草稿）；規格 `spec.md`。
 - 研究：1 位研究者（`reference-review.md`、`names.md`、`research-notes.md`、`gaps.md`）。
