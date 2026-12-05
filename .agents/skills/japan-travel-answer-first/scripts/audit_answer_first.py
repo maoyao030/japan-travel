@@ -149,7 +149,9 @@ def audit(markdown: str, article_type: str = "place-entry", reference_review: st
         # 住宿頁與住宿專門頁的訂房行（Darren 2026-11-16、11-17）：連結文字是「官網」或「○○官網」的，
         # 是讓讀者去訂房的連結，和 Trip.com、Agoda 一樣可以留在正文。
         official = set(OFFICIAL_LINK.findall(line))
-        booking = [url for url in urls if BOOKING_URL.match(url) or url in official]
+        # 美食頁只有一家店的料理寫在段落裡（2026-12-05）：Google 地圖的搜尋網址是帶讀者去店的連結，可以留在正文。
+        booking = [url for url in urls if BOOKING_URL.match(url) or url in official
+                   or url.startswith("https://www.google.com/maps/search/")]
         reader_links += len(booking)
         urls = [url for url in urls if url not in booking]
         inline_links += len(urls)
