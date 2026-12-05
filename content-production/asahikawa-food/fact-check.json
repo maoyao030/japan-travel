@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "articleId": "asahikawa-food",
-  "articleSha256": "9e4cbcb2d8245eabbd57d4f93f2503480cae6f1d5961b96c4bd1c1834a555ec5",
-  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；2026-12-05 總覽第4輪，diff before-overview-revise2-draft-tagged.md，見 fact-check-overview-round4.md）",
+  "articleSha256": "64d751d5437bc4f688cc79f61b1a2efc9e62a7c7cf6eea810af59479579401e4",
+  "checker": "事實查核 agent（Claude Opus 5.5，非作者、非研究者；2026-12-05 總覽第5輪，git diff 6006742 只刪一句，見 fact-check-overview-round5.md）",
   "checkedAt": "2026-12-05",
   "claims": [
     {
@@ -538,15 +538,6 @@
     },
     {
       "claimId": "C60",
-      "articleExcerpt": "2025年底想在燒鳥專門銀貓吃新子燒，要排在12月30日以前",
-      "sourceUrl": "https://www.ginneko.co.jp/osirase",
-      "sourceTitle": "お知らせ｜焼鳥専門 ぎんねこ",
-      "sourceQuote": "12月31日（水）から1月6日（火）までお休みをいただきます。（定休：月曜日）",
-      "verdict": "verified",
-      "notes": "第4輪：事實對：2025-12-30 是星期二，不是週一公休日，31日起休。有標年份，沒有寫成每年。不過今天是 2026-12-05，2025年底已經過了，這句是對已經過去的時段給建議，見 round4 的「不是事實錯」。"
-    },
-    {
-      "claimId": "C61",
       "articleExcerpt": "12月31日和1月1日晚上，表上的店都休息或只開到下午，所以這兩晚的晚餐先問住的飯店附近哪裡有開",
       "sourceUrl": "https://www.tenkin-asahikawa.jp/index.html",
       "sourceTitle": "らーめんや天金",
@@ -555,7 +546,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C59）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：只把「哪些店」改「哪裡」；逐列對過：12/31 晚上最晚的是天金到15:00、Kan太郎只交外帶，成立。"
     },
     {
-      "claimId": "C62",
+      "claimId": "C61",
       "articleExcerpt": "看更多：[旭川](/places/asahikawa/)｜幾月去與自由行怎麼排",
       "sourceUrl": "https://daikoku-jgs.com/free/asahikawa",
       "sourceTitle": "▶旭川店 - 【公式】成吉思汗 大黒屋",
@@ -564,7 +555,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C60）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C109）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C63",
+      "claimId": "C62",
       "articleExcerpt": "延伸資料4條",
       "sourceUrl": "https://do-hoku.com/category/asahikawa/",
       "sourceTitle": "きた北海道観光ポータルサイト » 旭川市",
@@ -573,7 +564,7 @@
       "notes": "沒變，沿用總覽第1輪紀錄（第1輪 C61）；第2輪 diff before-overview-revise1-draft-tagged.md 確認一字未動。 第1輪備註：沒變的句子，沿用 2026-12-04 修改輪紀錄（舊編號 C110）；總覽輪 diff 確認一字未動。"
     },
     {
-      "claimId": "C64",
+      "claimId": "C63",
       "articleExcerpt": "資料來源清單（第4輪補銀貓公告頁、小野木首頁與交通頁）",
       "sourceUrl": "https://www.ginneko.co.jp/osirase",
       "sourceTitle": "お知らせ｜焼鳥専門 ぎんねこ",
@@ -582,7 +573,7 @@
       "notes": "第4輪：腳本重跑：正文每個事實編號（含新的 F1310、F1319、F1320）在 reference-review.md 的來源網址都在清單上。"
     },
     {
-      "claimId": "C65",
+      "claimId": "C64",
       "articleExcerpt": "seoDescription：旭川拉麵以醬油雙湯頭為主；新子燒是帶翅膀的半隻嫩雞整塊烤，全日本只有旭川有30家以上在賣；台北也有分店的成吉思汗大黑屋從旭川起家，厚切羔羊肉烤好沾醬汁吃",
       "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/kankou/2703/d055227_d/fil/Guidemap_Japanese.pdf",
       "sourceTitle": "旭川観光ガイドマップ 日本語版（PDF）",
@@ -591,7 +582,7 @@
       "notes": "第1輪 C63 的先後順序已改成「烤好沾醬汁」，解決。其餘每段都對得上正文與來源。"
     },
     {
-      "claimId": "C66",
+      "claimId": "C65",
       "articleExcerpt": "excerpt：旭川是北海道的第二大城，到這裡要吃的拉麵以醬油雙湯頭為主。帶翅膀的半隻嫩雞整塊烤成的新子燒，旭川市內有30家以上在賣，全日本只有旭川有這麼多家；台北也有分店的成吉思汗大黑屋，也是從旭川起家的",
       "sourceUrl": "https://www.visit-hokkaido.jp/area/detail_1204.html",
       "sourceTitle": "北海道はやわかり｜HOKKAIDO LOVE!",
@@ -601,7 +592,7 @@
     }
   ],
   "summary": {
-    "verified": 66,
+    "verified": 65,
     "incorrect": 0,
     "unsupported": 0,
     "outdated": 0,
